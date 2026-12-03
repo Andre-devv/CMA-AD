@@ -1,0 +1,2 @@
+cma_linear_pr_auc: runs 335 | threshold above every test score in 10.7% of runs, on 10 of 67 entities
+cma_linear_ap: runs 335 | threshold above every test score in 9.0% of runs, on 6 of 67 entities

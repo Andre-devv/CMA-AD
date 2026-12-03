@@ -1,0 +1,158 @@
+entities 67 | runs 10580
+
+=== T main: means over entities (seeds averaged) ===
+  cma_linear_pr_auc      n=67 VUS 0.423 PR 0.409 F1 0.413
+  zero_iter_linear       n=67 VUS 0.388 PR 0.371 F1 0.406
+  uniform                n=67 VUS 0.375 PR 0.369 F1 0.454
+  greedy_forward         n=67 VUS 0.351 PR 0.340 F1 0.409
+  random_k_subset        n=67 VUS 0.368 PR 0.358 F1 0.412
+  best_single            n=67 VUS 0.339 PR 0.329 F1 0.437
+  ga_rf_pr_auc           n=48 VUS 0.375 PR 0.347 F1 0.371
+  ga_rf_ap               n=48 VUS 0.367 PR 0.341 F1 0.379
+  CMA - zero_iter_linear   VUS +0.036 [+0.005,+0.069] p=0.0027 W/L 46/21 n=67 Holm 0.0027 | median +0.013
+  CMA - uniform            VUS +0.048 [+0.020,+0.079] p=0.0011 W/L 45/22 n=67 Holm 0.0022 | median +0.013
+  CMA - greedy_forward     VUS +0.072 [+0.035,+0.111] p=0.0000 W/L 49/17 n=67 Holm 0.0001 | median +0.034
+  CMA - random_k_subset    VUS +0.055 [+0.028,+0.086] p=0.0003 W/L 47/20 n=67 Holm 0.0009 | median +0.010
+  CMA - best_single        VUS +0.084 [+0.050,+0.122] p=0.0000 W/L 49/17 n=67 Holm 0.0001 | median +0.039
+  CMA - zero_iter_linear   PR +0.038 [+0.011,+0.068] p=0.0002 W/L 49/17 n=67 | F1 +0.007 [-0.051,+0.060] p=0.6025 W/L 29/32 n=67
+  CMA - uniform            PR +0.040 [+0.013,+0.068] p=0.0001 W/L 48/17 n=67 | F1 -0.042 [-0.106,+0.015] p=0.4810 W/L 27/35 n=67
+  CMA - greedy_forward     PR +0.070 [+0.033,+0.109] p=0.0001 W/L 48/17 n=67 | F1 +0.004 [-0.056,+0.060] p=0.8669 W/L 26/29 n=67
+  CMA - random_k_subset    PR +0.052 [+0.028,+0.078] p=0.0000 W/L 51/16 n=67 | F1 +0.001 [-0.043,+0.042] p=0.7930 W/L 30/37 n=67
+  CMA - best_single        PR +0.081 [+0.043,+0.122] p=0.0000 W/L 50/16 n=67 | F1 -0.025 [-0.094,+0.042] p=0.6836 W/L 28/31 n=67
+  CMA on GA-48: VUS 0.435 PR 0.432 F1 0.454
+  CMA - GA(pr_auc) vus: +0.061 [+0.020,+0.107] p=0.0203 W/L 29/19 n=48 Holm(3) 0.0236
+  CMA - GA(pr_auc) ap: +0.086 [+0.039,+0.138] p=0.0019 W/L 33/15 n=48 Holm(3) 0.0057
+  CMA - GA(pr_auc) f1: +0.083 [+0.014,+0.153] p=0.0118 W/L 31/15 n=48 Holm(3) 0.0236
+  GA(ap) VUS 0.367 ; CMA - GA(ap) VUS +0.068 [+0.023,+0.121] p=0.0684 W/L 28/20 n=48
+  GA failures: 19 {'TSB-AD-M': np.int64(12), 'WADI': np.int64(4), 'SWAT': np.int64(3)}
+
+=== T weight share (test-quality ranking of detectors per entity) ===
+  greedy_forward_pr_auc  VUS 0.397 top3 54% worse half 32%
+  cma_linear_pr_auc      VUS 0.423 top3 49% worse half 35%
+  best_single_pr_auc     VUS 0.373 top3 63% worse half 21%
+  zero_iter_linear       VUS 0.388 top3 33% worse half 47%
+  uniform                VUS 0.375 top3 30% worse half 50%
+  random_k_subset        VUS 0.368 top3 30% worse half 51%
+  pool: best detector test PR-AUC 0.479, median 0.305, detectors below the anomaly rate (worse than random) per entity 2.1
+
+=== T selection (same objective) ===
+  best_single            size 1.0 VUS 0.339 PR 0.329 F1 0.437
+  greedy_forward         size 1.6 VUS 0.351 PR 0.340 F1 0.409
+  best_single_ap         size 1.0 VUS 0.392 PR 0.368 F1 0.370
+  greedy_forward_ap      size 2.4 VUS 0.421 PR 0.405 F1 0.418
+  cma_linear_ap          size 3.7 VUS 0.429 PR 0.410 F1 0.407
+  best_single_pr_auc     size 1.0 VUS 0.373 PR 0.362 F1 0.404
+  greedy_forward_pr_auc  size 2.2 VUS 0.397 PR 0.390 F1 0.438
+  cma_linear_pr_auc      size 3.6 VUS 0.423 PR 0.409 F1 0.413
+  CMA(pr_auc) - greedy_forward(pr_auc) vus: +0.026 [+0.010,+0.043] p=0.0010 W/L 40/26 n=67 median +0.003
+  CMA(pr_auc) - greedy_forward(pr_auc) ap: +0.019 [-0.001,+0.041] p=0.0707 W/L 37/26 n=67 median +0.000
+  CMA(pr_auc) - greedy_forward(pr_auc) f1: -0.026 [-0.083,+0.025] p=0.4629 W/L 29/27 n=67 median +0.000
+  CMA(pr_auc) - best_single(pr_auc) vus: +0.050 [+0.023,+0.080] p=0.0005 W/L 46/20 n=67 median +0.005
+  CMA(pr_auc) - best_single(pr_auc) ap: +0.047 [+0.018,+0.079] p=0.0052 W/L 41/23 n=67 median +0.002
+  CMA(pr_auc) - best_single(pr_auc) f1: +0.009 [-0.051,+0.068] p=0.2816 W/L 33/23 n=67 median +0.000
+  CMA(ap) - greedy_forward(ap) vus: +0.008 [-0.003,+0.020] p=0.1813 W/L 33/34 n=67 median -0.000
+  CMA(ap) - greedy_forward(ap) ap: +0.005 [-0.012,+0.020] p=0.2882 W/L 34/28 n=67 median +0.000
+  CMA(ap) - greedy_forward(ap) f1: -0.011 [-0.063,+0.032] p=0.8133 W/L 27/31 n=67 median +0.000
+  CMA(ap) - best_single(ap) vus: +0.038 [+0.018,+0.060] p=0.0001 W/L 47/20 n=67 median +0.012
+  CMA(ap) - best_single(ap) ap: +0.042 [+0.017,+0.072] p=0.0049 W/L 43/21 n=67 median +0.002
+  CMA(ap) - best_single(ap) f1: +0.037 [-0.016,+0.087] p=0.0877 W/L 33/27 n=67 median +0.000
+  CMA(range_pr_auc) - greedy_forward(range_pr_auc) vus: +0.017 [-0.001,+0.038] p=0.0495 W/L 41/25 n=67 median +0.001
+  CMA(range_pr_auc) - greedy_forward(range_pr_auc) ap: +0.010 [-0.011,+0.031] p=0.3994 W/L 34/30 n=67 median +0.000
+  CMA(range_pr_auc) - greedy_forward(range_pr_auc) f1: -0.000 [-0.038,+0.037] p=0.9966 W/L 29/25 n=67 median +0.000
+  CMA(range_pr_auc) - best_single(range_pr_auc) vus: +0.040 [+0.013,+0.072] p=0.0002 W/L 49/17 n=67 median +0.004
+  CMA(range_pr_auc) - best_single(range_pr_auc) ap: +0.037 [+0.009,+0.067] p=0.0248 W/L 40/25 n=67 median +0.001
+  CMA(range_pr_auc) - best_single(range_pr_auc) f1: +0.031 [-0.022,+0.085] p=0.2305 W/L 33/23 n=67 median +0.000
+  CMA(profiled_sigmoid_f1) - greedy_forward(profiled_sigmoid_f1) vus: +0.005 [-0.011,+0.020] p=0.0924 W/L 40/25 n=67 median +0.001
+  CMA(profiled_sigmoid_f1) - greedy_forward(profiled_sigmoid_f1) ap: +0.004 [-0.009,+0.017] p=0.2087 W/L 38/26 n=67 median +0.000
+  CMA(profiled_sigmoid_f1) - greedy_forward(profiled_sigmoid_f1) f1: +0.016 [-0.010,+0.046] p=0.3159 W/L 26/25 n=67 median +0.000
+  CMA(profiled_sigmoid_f1) - best_single(profiled_sigmoid_f1) vus: +0.022 [+0.008,+0.038] p=0.0220 W/L 41/24 n=67 median +0.002
+  CMA(profiled_sigmoid_f1) - best_single(profiled_sigmoid_f1) ap: +0.024 [+0.006,+0.046] p=0.0303 W/L 40/25 n=67 median +0.001
+  CMA(profiled_sigmoid_f1) - best_single(profiled_sigmoid_f1) f1: +0.007 [-0.030,+0.043] p=0.4202 W/L 26/25 n=67 median +0.000
+  CMA(f1) - greedy_forward(f1) vus: +0.031 [+0.010,+0.055] p=0.0249 W/L 40/27 n=67 median +0.005
+  CMA(f1) - greedy_forward(f1) ap: +0.039 [+0.013,+0.071] p=0.0252 W/L 41/25 n=67 median +0.004
+  CMA(f1) - greedy_forward(f1) f1: -0.000 [-0.055,+0.056] p=0.3498 W/L 26/34 n=67 median -0.000
+  CMA(f1) - best_single(f1) vus: +0.036 [+0.012,+0.063] p=0.0082 W/L 43/24 n=67 median +0.008
+  CMA(f1) - best_single(f1) ap: +0.045 [+0.014,+0.079] p=0.0102 W/L 43/24 n=67 median +0.006
+  CMA(f1) - best_single(f1) f1: +0.011 [-0.047,+0.072] p=0.4837 W/L 25/36 n=67 median -0.001
+
+=== why the tie (exact PR-AUC objective, CMA-ES per seed) ===
+  sizes: greedy 2.2 CMA 3.6 | identical sets 18% | CMA main = best single pick 44%
+  |VUS diff|>0.10: vs best single 18%, vs greedy 12%
+  CMA vs greedy: better on 40 by 0.055, worse on 26 by 0.018
+  best single  mean test rank 3.5 | among top3 63%
+  greedy main  mean test rank 3.5 | among top3 63%
+  CMA main     mean test rank 4.2 | among top3 51%
+  best single share of CMA gain over uniform (VUS): -5%
+  best single detector inside CMA ensemble: 86%
+  equal weights on CMA set minus CMA weights (PR-AUC): -0.008 [-0.022,+0.007] p=0.005
+  train PR-AUC: CMA 0.592 greedy 0.553 best single 0.500 | CMA>=greedy on 54/67
+  profile cma_linear_pr_auc      detectors>0.01 3.6 largest 0.62 top2 0.83 effective 2.4
+  profile cma_linear_ap          detectors>0.01 3.7 largest 0.58 top2 0.83 effective 2.4
+  profile greedy_forward_pr_auc  detectors>0.01 2.2 largest 0.57 top2 0.88 effective 2.2
+  profile greedy_forward_ap      detectors>0.01 2.4 largest 0.53 top2 0.85 effective 2.4
+
+=== transfer train->test ===
+  rank corr train-test detector PR-AUC 0.45 | same best detector 36%
+
+=== fitness ablation (linear) ===
+  range_pr_auc         VUS 0.432 PR 0.407 F1 0.414 wall 31.6s evals 1548
+  pr_auc               VUS 0.423 PR 0.409 F1 0.413 wall 11.8s evals 1582
+  ap                   VUS 0.429 PR 0.410 F1 0.407 wall 16.1s evals 1902
+  profiled_sigmoid_f1  VUS 0.400 PR 0.391 F1 0.417 wall 32.0s evals 1879
+  f1                   VUS 0.385 PR 0.380 F1 0.444 wall 37.3s evals 396
+  ap - f1 VUS +0.044 [+0.023,+0.067] p=0.0006 W/L 41/26 n=67 Holm 0.0028 | F1 -0.037 [-0.077,+0.000] p=0.1149 W/L 26/35 n=67
+  range_pr_auc - ap VUS +0.003 [-0.015,+0.022] p=0.3116 W/L 42/25 n=67 Holm 0.9347 | F1 +0.008 [-0.029,+0.045] p=0.2872 W/L 37/22 n=67
+  pr_auc - ap VUS -0.006 [-0.018,+0.006] p=0.9552 W/L 37/30 n=67 Holm 1.0000 | F1 +0.006 [-0.032,+0.040] p=0.2381 W/L 34/23 n=67
+  ap - profiled_sigmoid_f1 VUS +0.029 [+0.002,+0.058] p=0.6439 W/L 27/40 n=67 Holm 1.0000 | F1 -0.011 [-0.051,+0.028] p=0.1275 W/L 21/39 n=67
+  range_pr_auc - pr_auc VUS +0.009 [-0.008,+0.028] p=0.0752 W/L 39/27 n=67 Holm 0.3009 | F1 +0.002 [-0.035,+0.043] p=0.4882 W/L 25/29 n=67
+
+=== encodings ===
+  polynomial-ap minus linear: VUS -0.000 [-0.000,+0.000] p=0.1592 W/L 30/24 n=67 | PR -0.000 [-0.000,+0.000] p=0.8519 W/L 10/10 n=67 | evals x3.2
+  threshold-ap minus linear: VUS +0.001 [-0.007,+0.009] p=0.6439 W/L 34/33 n=67 | PR +0.001 [-0.009,+0.012] p=0.8416 W/L 31/31 n=67 | evals x2.4
+  polynomial-range_pr_auc minus linear: VUS +0.003 [-0.002,+0.008] p=0.0453 W/L 40/22 n=67 | PR -0.004 [-0.012,+0.003] p=0.8800 W/L 29/29 n=67 | evals x3.9
+  threshold-range_pr_auc minus linear: VUS +0.008 [-0.010,+0.023] p=0.0198 W/L 39/28 n=67 | PR +0.014 [-0.003,+0.031] p=0.0251 W/L 37/25 n=67 | evals x2.6
+  polynomial-profiled_sigmoid_f1 minus linear: VUS +0.011 [+0.004,+0.020] p=0.0002 W/L 46/17 n=67 | PR +0.008 [-0.000,+0.017] p=0.0147 W/L 38/18 n=67 | evals x3.2
+  threshold-profiled_sigmoid_f1 minus linear: VUS +0.006 [-0.011,+0.024] p=0.9552 W/L 29/38 n=67 | PR +0.004 [-0.015,+0.025] p=0.4190 W/L 36/30 n=67 | evals x2.4
+  polynomial-f1 minus linear: VUS +0.000 [-0.001,+0.002] p=0.5791 W/L 27/29 n=67 | PR +0.001 [-0.001,+0.003] p=0.3859 W/L 25/15 n=67 | evals x15.1
+  threshold-f1 minus linear: VUS -0.003 [-0.015,+0.005] p=0.8858 W/L 29/38 n=67 | PR -0.004 [-0.014,+0.005] p=0.6907 W/L 32/32 n=67 | evals x2.4
+  polynomial linear part identical to linear (same seed): 100% of runs
+
+=== cap and budget (AP surrogate) ===
+  sizes: ap 3.7 cap 4.7 10gen 4.8
+  ap - cma_linear_ap_cap vus: +0.005 [-0.013,+0.023] p=0.2402 W/L 32/35 n=67
+  ap - cma_linear_ap_cap ap: -0.005 [-0.029,+0.015] p=0.2101 W/L 35/26 n=67
+  ap - cma_linear_ap_cap f1: -0.039 [-0.084,+0.001] p=0.4150 W/L 27/32 n=67
+  ap - cma_linear_ap_10gen vus: -0.004 [-0.017,+0.004] p=0.6710 W/L 29/37 n=67
+  ap - cma_linear_ap_10gen ap: -0.004 [-0.018,+0.005] p=0.6615 W/L 29/30 n=67
+  ap - cma_linear_ap_10gen f1: -0.009 [-0.025,+0.006] p=0.2961 W/L 24/33 n=67
+
+=== GA meta-learners (AP fitness), 48 entities ===
+  same failing entities: True 48
+  ga_rf_ap   VUS 0.367 PR 0.341 F1 0.379 time 48.7s | CMA-GA PR +0.093 Holm 0.0085 | VUS +0.075 [+0.027,+0.129] Holm 0.0269
+  ga_svm_ap  VUS 0.338 PR 0.328 F1 0.363 time 81.1s | CMA-GA PR +0.106 Holm 0.0014 | VUS +0.103 [+0.053,+0.159] Holm 0.0005
+  ga_gbm_ap  VUS 0.331 PR 0.300 F1 0.374 time 46.4s | CMA-GA PR +0.134 Holm 0.0014 | VUS +0.110 [+0.062,+0.164] Holm 0.0007
+  ga_lr_ap   VUS 0.354 PR 0.348 F1 0.426 time 1.8s | CMA-GA PR +0.086 Holm 0.0085 | VUS +0.087 [+0.034,+0.145] Holm 0.0036
+  CMA(ap) on 48: VUS 0.441 PR 0.434 F1 0.446 time 19.1s
+  RF - GBM PR +0.041 [+0.018,+0.066] p=0.0004 W/L 33/13 n=48 | RF - LR VUS +0.013 [-0.031,+0.059] p=0.5315 W/L 25/23 n=48 PR -0.007 [-0.054,+0.039] p=0.9070 W/L 26/22 n=48 | RF - SVM VUS +0.029 [-0.003,+0.063] p=0.0737 W/L 26/21 n=48
+
+=== efficiency ===
+  cma_linear_ap          wall 16.1s evals 1902 peak RSS 2245 MB
+  cma_linear_pr_auc      wall 11.8s evals 1582 peak RSS 1403 MB
+  ga_rf_ap               wall 48.7s evals nan peak RSS nan MB
+  greedy_forward_pr_auc  wall 0.1s evals 28 peak RSS 1409 MB
+  uniform                wall 0.0s evals 0 peak RSS 2288 MB
+
+=== convergence (AP surrogate, decoded mean per generation) ===
+  test PR-AUC by gen: {1: np.float64(0.386), 2: np.float64(0.395), 3: np.float64(0.406), 5: np.float64(0.413), 10: np.float64(0.41), 15: np.float64(0.407), 20: np.float64(0.408), 30: np.float64(0.407), 50: np.float64(0.409), 75: np.float64(0.409), 100: np.float64(0.41), 150: np.float64(0.41), 200: np.float64(0.41)}
+  train by gen: {1: np.float64(0.417), 2: np.float64(0.438), 3: np.float64(0.463), 5: np.float64(0.502), 10: np.float64(0.526), 15: np.float64(0.534), 20: np.float64(0.54), 30: np.float64(0.541), 50: np.float64(0.542), 75: np.float64(0.543), 100: np.float64(0.543), 150: np.float64(0.543), 200: np.float64(0.544)}
+  gen10 - gen200: -0.001 [-0.009,+0.011] p=0.465
+  gen20 - gen200: -0.003 [-0.008,+0.001] p=0.639
+  gen50 - gen200: -0.002 [-0.004,-0.000] p=0.914
+  stall rule N=20: median stop gen 43 | cost mean -0.002 worst entity -0.056
+
+=== interpretability ===
+  seed weight correlation median 1.00
+  size vs VUS across entities rho 0.37 | within entity mean rho 0.04
+  corr_final vs detector score corr: +0.01 [-0.02,+0.04]
+  seed reproducibility of corr_final 0.30 | median condition number 6.2e+05
+  between-entity corr_final similarity 0.01

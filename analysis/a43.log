@@ -1,0 +1,1837 @@
+Dataset(
+	Dataset=044_UCR_Anomaly_DISTORTEDPowerDemand1-train,
+	n_entities=1,
+	n_features=1,
+	n_exogenous=0,
+	total_time=901,
+	anomaly_percentage=0.0,
+)
+Dataset(
+	Dataset=044_UCR_Anomaly_DISTORTEDPowerDemand1-test,
+	n_entities=1,
+	n_features=1,
+	n_exogenous=0,
+	total_time=2094,
+	anomaly_percentage=1.6236867239732569,
+)
+Dataset(
+	Dataset=044_UCR_Anomaly_DISTORTEDPowerDemand1-train,
+	n_entities=1,
+	n_features=1,
+	n_exogenous=0,
+	total_time=901,
+	anomaly_percentage=0.0,
+)
+Dataset(
+	Dataset=044_UCR_Anomaly_DISTORTEDPowerDemand1-test,
+	n_entities=1,
+	n_features=1,
+	n_exogenous=0,
+	total_time=2094,
+	anomaly_percentage=1.6236867239732569,
+)
+Dataset(
+	Dataset=044_UCR_Anomaly_DISTORTEDPowerDemand1-train,
+	n_entities=1,
+	n_features=1,
+	n_exogenous=0,
+	total_time=901,
+	anomaly_percentage=0.0,
+)
+Dataset(
+	Dataset=044_UCR_Anomaly_DISTORTEDPowerDemand1-test,
+	n_entities=1,
+	n_features=1,
+	n_exogenous=0,
+	total_time=2094,
+	anomaly_percentage=1.6236867239732569,
+)
+Dataset(
+	Dataset=044_UCR_Anomaly_DISTORTEDPowerDemand1-train,
+	n_entities=1,
+	n_features=1,
+	n_exogenous=0,
+	total_time=901,
+	anomaly_percentage=0.0,
+)
+Dataset(
+	Dataset=044_UCR_Anomaly_DISTORTEDPowerDemand1-test,
+	n_entities=1,
+	n_features=1,
+	n_exogenous=0,
+	total_time=2094,
+	anomaly_percentage=1.6236867239732569,
+)
+Dataset(
+	Dataset=044_UCR_Anomaly_DISTORTEDPowerDemand1-train,
+	n_entities=1,
+	n_features=1,
+	n_exogenous=0,
+	total_time=901,
+	anomaly_percentage=0.0,
+)
+Dataset(
+	Dataset=044_UCR_Anomaly_DISTORTEDPowerDemand1-test,
+	n_entities=1,
+	n_features=1,
+	n_exogenous=0,
+	total_time=2094,
+	anomaly_percentage=1.6236867239732569,
+)
+Dataset(
+	Dataset=044_UCR_Anomaly_DISTORTEDPowerDemand1-train,
+	n_entities=1,
+	n_features=1,
+	n_exogenous=0,
+	total_time=901,
+	anomaly_percentage=0.0,
+)
+Dataset(
+	Dataset=044_UCR_Anomaly_DISTORTEDPowerDemand1-test,
+	n_entities=1,
+	n_features=1,
+	n_exogenous=0,
+	total_time=2094,
+	anomaly_percentage=1.6236867239732569,
+)
+Dataset(
+	Dataset=044_UCR_Anomaly_DISTORTEDPowerDemand1-train,
+	n_entities=1,
+	n_features=1,
+	n_exogenous=0,
+	total_time=901,
+	anomaly_percentage=0.0,
+)
+Dataset(
+	Dataset=044_UCR_Anomaly_DISTORTEDPowerDemand1-test,
+	n_entities=1,
+	n_features=1,
+	n_exogenous=0,
+	total_time=2094,
+	anomaly_percentage=1.6236867239732569,
+)
+Dataset(
+	Dataset=044_UCR_Anomaly_DISTORTEDPowerDemand1-train,
+	n_entities=1,
+	n_features=1,
+	n_exogenous=0,
+	total_time=901,
+	anomaly_percentage=0.0,
+)
+Dataset(
+	Dataset=044_UCR_Anomaly_DISTORTEDPowerDemand1-test,
+	n_entities=1,
+	n_features=1,
+	n_exogenous=0,
+	total_time=2094,
+	anomaly_percentage=1.6236867239732569,
+)
+Dataset(
+	Dataset=044_UCR_Anomaly_DISTORTEDPowerDemand1-train,
+	n_entities=1,
+	n_features=1,
+	n_exogenous=0,
+	total_time=901,
+	anomaly_percentage=0.0,
+)
+Dataset(
+	Dataset=044_UCR_Anomaly_DISTORTEDPowerDemand1-test,
+	n_entities=1,
+	n_features=1,
+	n_exogenous=0,
+	total_time=2094,
+	anomaly_percentage=1.6236867239732569,
+)
+Dataset(
+	Dataset=044_UCR_Anomaly_DISTORTEDPowerDemand1-train,
+	n_entities=1,
+	n_features=1,
+	n_exogenous=0,
+	total_time=901,
+	anomaly_percentage=0.0,
+)
+Dataset(
+	Dataset=044_UCR_Anomaly_DISTORTEDPowerDemand1-test,
+	n_entities=1,
+	n_features=1,
+	n_exogenous=0,
+	total_time=2094,
+	anomaly_percentage=1.6236867239732569,
+)
+Dataset(
+	Dataset=044_UCR_Anomaly_DISTORTEDPowerDemand1-train,
+	n_entities=1,
+	n_features=1,
+	n_exogenous=0,
+	total_time=901,
+	anomaly_percentage=0.0,
+)
+Dataset(
+	Dataset=044_UCR_Anomaly_DISTORTEDPowerDemand1-test,
+	n_entities=1,
+	n_features=1,
+	n_exogenous=0,
+	total_time=2094,
+	anomaly_percentage=1.6236867239732569,
+)
+Dataset(
+	Dataset=044_UCR_Anomaly_DISTORTEDPowerDemand1-train,
+	n_entities=1,
+	n_features=1,
+	n_exogenous=0,
+	total_time=901,
+	anomaly_percentage=0.0,
+)
+Dataset(
+	Dataset=044_UCR_Anomaly_DISTORTEDPowerDemand1-test,
+	n_entities=1,
+	n_features=1,
+	n_exogenous=0,
+	total_time=2094,
+	anomaly_percentage=1.6236867239732569,
+)
+Dataset(
+	Dataset=044_UCR_Anomaly_DISTORTEDPowerDemand1-train,
+	n_entities=1,
+	n_features=1,
+	n_exogenous=0,
+	total_time=901,
+	anomaly_percentage=0.0,
+)
+Dataset(
+	Dataset=044_UCR_Anomaly_DISTORTEDPowerDemand1-test,
+	n_entities=1,
+	n_features=1,
+	n_exogenous=0,
+	total_time=2094,
+	anomaly_percentage=1.6236867239732569,
+)
+Dataset(
+	Dataset=044_UCR_Anomaly_DISTORTEDPowerDemand1-train,
+	n_entities=1,
+	n_features=1,
+	n_exogenous=0,
+	total_time=901,
+	anomaly_percentage=0.0,
+)
+Dataset(
+	Dataset=044_UCR_Anomaly_DISTORTEDPowerDemand1-test,
+	n_entities=1,
+	n_features=1,
+	n_exogenous=0,
+	total_time=2094,
+	anomaly_percentage=1.6236867239732569,
+)
+Dataset(
+	Dataset=046_UCR_Anomaly_DISTORTEDPowerDemand3-train,
+	n_entities=1,
+	n_features=1,
+	n_exogenous=0,
+	total_time=1601,
+	anomaly_percentage=0.0,
+)
+Dataset(
+	Dataset=046_UCR_Anomaly_DISTORTEDPowerDemand3-test,
+	n_entities=1,
+	n_features=1,
+	n_exogenous=0,
+	total_time=1394,
+	anomaly_percentage=0.5738880918220948,
+)
+Dataset(
+	Dataset=046_UCR_Anomaly_DISTORTEDPowerDemand3-train,
+	n_entities=1,
+	n_features=1,
+	n_exogenous=0,
+	total_time=1601,
+	anomaly_percentage=0.0,
+)
+Dataset(
+	Dataset=046_UCR_Anomaly_DISTORTEDPowerDemand3-test,
+	n_entities=1,
+	n_features=1,
+	n_exogenous=0,
+	total_time=1394,
+	anomaly_percentage=0.5738880918220948,
+)
+Dataset(
+	Dataset=046_UCR_Anomaly_DISTORTEDPowerDemand3-train,
+	n_entities=1,
+	n_features=1,
+	n_exogenous=0,
+	total_time=1601,
+	anomaly_percentage=0.0,
+)
+Dataset(
+	Dataset=046_UCR_Anomaly_DISTORTEDPowerDemand3-test,
+	n_entities=1,
+	n_features=1,
+	n_exogenous=0,
+	total_time=1394,
+	anomaly_percentage=0.5738880918220948,
+)
+Dataset(
+	Dataset=046_UCR_Anomaly_DISTORTEDPowerDemand3-train,
+	n_entities=1,
+	n_features=1,
+	n_exogenous=0,
+	total_time=1601,
+	anomaly_percentage=0.0,
+)
+Dataset(
+	Dataset=046_UCR_Anomaly_DISTORTEDPowerDemand3-test,
+	n_entities=1,
+	n_features=1,
+	n_exogenous=0,
+	total_time=1394,
+	anomaly_percentage=0.5738880918220948,
+)
+Dataset(
+	Dataset=046_UCR_Anomaly_DISTORTEDPowerDemand3-train,
+	n_entities=1,
+	n_features=1,
+	n_exogenous=0,
+	total_time=1601,
+	anomaly_percentage=0.0,
+)
+Dataset(
+	Dataset=046_UCR_Anomaly_DISTORTEDPowerDemand3-test,
+	n_entities=1,
+	n_features=1,
+	n_exogenous=0,
+	total_time=1394,
+	anomaly_percentage=0.5738880918220948,
+)
+Dataset(
+	Dataset=046_UCR_Anomaly_DISTORTEDPowerDemand3-train,
+	n_entities=1,
+	n_features=1,
+	n_exogenous=0,
+	total_time=1601,
+	anomaly_percentage=0.0,
+)
+Dataset(
+	Dataset=046_UCR_Anomaly_DISTORTEDPowerDemand3-test,
+	n_entities=1,
+	n_features=1,
+	n_exogenous=0,
+	total_time=1394,
+	anomaly_percentage=0.5738880918220948,
+)
+Dataset(
+	Dataset=046_UCR_Anomaly_DISTORTEDPowerDemand3-train,
+	n_entities=1,
+	n_features=1,
+	n_exogenous=0,
+	total_time=1601,
+	anomaly_percentage=0.0,
+)
+Dataset(
+	Dataset=046_UCR_Anomaly_DISTORTEDPowerDemand3-test,
+	n_entities=1,
+	n_features=1,
+	n_exogenous=0,
+	total_time=1394,
+	anomaly_percentage=0.5738880918220948,
+)
+Dataset(
+	Dataset=046_UCR_Anomaly_DISTORTEDPowerDemand3-train,
+	n_entities=1,
+	n_features=1,
+	n_exogenous=0,
+	total_time=1601,
+	anomaly_percentage=0.0,
+)
+Dataset(
+	Dataset=046_UCR_Anomaly_DISTORTEDPowerDemand3-test,
+	n_entities=1,
+	n_features=1,
+	n_exogenous=0,
+	total_time=1394,
+	anomaly_percentage=0.5738880918220948,
+)
+Dataset(
+	Dataset=046_UCR_Anomaly_DISTORTEDPowerDemand3-train,
+	n_entities=1,
+	n_features=1,
+	n_exogenous=0,
+	total_time=1601,
+	anomaly_percentage=0.0,
+)
+Dataset(
+	Dataset=046_UCR_Anomaly_DISTORTEDPowerDemand3-test,
+	n_entities=1,
+	n_features=1,
+	n_exogenous=0,
+	total_time=1394,
+	anomaly_percentage=0.5738880918220948,
+)
+Dataset(
+	Dataset=046_UCR_Anomaly_DISTORTEDPowerDemand3-train,
+	n_entities=1,
+	n_features=1,
+	n_exogenous=0,
+	total_time=1601,
+	anomaly_percentage=0.0,
+)
+Dataset(
+	Dataset=046_UCR_Anomaly_DISTORTEDPowerDemand3-test,
+	n_entities=1,
+	n_features=1,
+	n_exogenous=0,
+	total_time=1394,
+	anomaly_percentage=0.5738880918220948,
+)
+Dataset(
+	Dataset=046_UCR_Anomaly_DISTORTEDPowerDemand3-train,
+	n_entities=1,
+	n_features=1,
+	n_exogenous=0,
+	total_time=1601,
+	anomaly_percentage=0.0,
+)
+Dataset(
+	Dataset=046_UCR_Anomaly_DISTORTEDPowerDemand3-test,
+	n_entities=1,
+	n_features=1,
+	n_exogenous=0,
+	total_time=1394,
+	anomaly_percentage=0.5738880918220948,
+)
+Dataset(
+	Dataset=046_UCR_Anomaly_DISTORTEDPowerDemand3-train,
+	n_entities=1,
+	n_features=1,
+	n_exogenous=0,
+	total_time=1601,
+	anomaly_percentage=0.0,
+)
+Dataset(
+	Dataset=046_UCR_Anomaly_DISTORTEDPowerDemand3-test,
+	n_entities=1,
+	n_features=1,
+	n_exogenous=0,
+	total_time=1394,
+	anomaly_percentage=0.5738880918220948,
+)Dataset(
+	Dataset=045_UCR_Anomaly_DISTORTEDPowerDemand2-train,
+	n_entities=1,
+	n_features=1,
+	n_exogenous=0,
+	total_time=1401,
+	anomaly_percentage=0.0,
+)
+Dataset(
+	Dataset=045_UCR_Anomaly_DISTORTEDPowerDemand2-test,
+	n_entities=1,
+	n_features=1,
+	n_exogenous=0,
+	total_time=1594,
+	anomaly_percentage=2.3212045169385194,
+)
+Dataset(
+	Dataset=045_UCR_Anomaly_DISTORTEDPowerDemand2-train,
+	n_entities=1,
+	n_features=1,
+	n_exogenous=0,
+	total_time=1401,
+	anomaly_percentage=0.0,
+)
+Dataset(
+	Dataset=045_UCR_Anomaly_DISTORTEDPowerDemand2-test,
+	n_entities=1,
+	n_features=1,
+	n_exogenous=0,
+	total_time=1594,
+	anomaly_percentage=2.3212045169385194,
+)
+Dataset(
+	Dataset=045_UCR_Anomaly_DISTORTEDPowerDemand2-train,
+	n_entities=1,
+	n_features=1,
+	n_exogenous=0,
+	total_time=1401,
+	anomaly_percentage=0.0,
+)
+Dataset(
+	Dataset=045_UCR_Anomaly_DISTORTEDPowerDemand2-test,
+	n_entities=1,
+	n_features=1,
+	n_exogenous=0,
+	total_time=1594,
+	anomaly_percentage=2.3212045169385194,
+)
+Dataset(
+	Dataset=045_UCR_Anomaly_DISTORTEDPowerDemand2-train,
+	n_entities=1,
+	n_features=1,
+	n_exogenous=0,
+	total_time=1401,
+	anomaly_percentage=0.0,
+)
+Dataset(
+	Dataset=045_UCR_Anomaly_DISTORTEDPowerDemand2-test,
+	n_entities=1,
+	n_features=1,
+	n_exogenous=0,
+	total_time=1594,
+	anomaly_percentage=2.3212045169385194,
+)
+Dataset(
+	Dataset=045_UCR_Anomaly_DISTORTEDPowerDemand2-train,
+	n_entities=1,
+	n_features=1,
+	n_exogenous=0,
+	total_time=1401,
+	anomaly_percentage=0.0,
+)
+Dataset(
+	Dataset=045_UCR_Anomaly_DISTORTEDPowerDemand2-test,
+	n_entities=1,
+	n_features=1,
+	n_exogenous=0,
+	total_time=1594,
+	anomaly_percentage=2.3212045169385194,
+)
+Dataset(
+	Dataset=045_UCR_Anomaly_DISTORTEDPowerDemand2-train,
+	n_entities=1,
+	n_features=1,
+	n_exogenous=0,
+	total_time=1401,
+	anomaly_percentage=0.0,
+)
+Dataset(
+	Dataset=045_UCR_Anomaly_DISTORTEDPowerDemand2-test,
+	n_entities=1,
+	n_features=1,
+	n_exogenous=0,
+	total_time=1594,
+	anomaly_percentage=2.3212045169385194,
+)
+Dataset(
+	Dataset=045_UCR_Anomaly_DISTORTEDPowerDemand2-train,
+	n_entities=1,
+	n_features=1,
+	n_exogenous=0,
+	total_time=1401,
+	anomaly_percentage=0.0,
+)
+Dataset(
+	Dataset=045_UCR_Anomaly_DISTORTEDPowerDemand2-test,
+	n_entities=1,
+	n_features=1,
+	n_exogenous=0,
+	total_time=1594,
+	anomaly_percentage=2.3212045169385194,
+)
+Dataset(
+	Dataset=045_UCR_Anomaly_DISTORTEDPowerDemand2-train,
+	n_entities=1,
+	n_features=1,
+	n_exogenous=0,
+	total_time=1401,
+	anomaly_percentage=0.0,
+)
+Dataset(
+	Dataset=045_UCR_Anomaly_DISTORTEDPowerDemand2-test,
+	n_entities=1,
+	n_features=1,
+	n_exogenous=0,
+	total_time=1594,
+	anomaly_percentage=2.3212045169385194,
+)
+Dataset(
+	Dataset=045_UCR_Anomaly_DISTORTEDPowerDemand2-train,
+	n_entities=1,
+	n_features=1,
+	n_exogenous=0,
+	total_time=1401,
+	anomaly_percentage=0.0,
+)
+Dataset(
+	Dataset=045_UCR_Anomaly_DISTORTEDPowerDemand2-test,
+	n_entities=1,
+	n_features=1,
+	n_exogenous=0,
+	total_time=1594,
+	anomaly_percentage=2.3212045169385194,
+)
+Dataset(
+	Dataset=045_UCR_Anomaly_DISTORTEDPowerDemand2-train,
+	n_entities=1,
+	n_features=1,
+	n_exogenous=0,
+	total_time=1401,
+	anomaly_percentage=0.0,
+)
+Dataset(
+	Dataset=045_UCR_Anomaly_DISTORTEDPowerDemand2-test,
+	n_entities=1,
+	n_features=1,
+	n_exogenous=0,
+	total_time=1594,
+	anomaly_percentage=2.3212045169385194,
+)
+Dataset(
+	Dataset=045_UCR_Anomaly_DISTORTEDPowerDemand2-train,
+	n_entities=1,
+	n_features=1,
+	n_exogenous=0,
+	total_time=1401,
+	anomaly_percentage=0.0,
+)
+Dataset(
+	Dataset=045_UCR_Anomaly_DISTORTEDPowerDemand2-test,
+	n_entities=1,
+	n_features=1,
+	n_exogenous=0,
+	total_time=1594,
+	anomaly_percentage=2.3212045169385194,
+)
+Dataset(
+	Dataset=045_UCR_Anomaly_DISTORTEDPowerDemand2-train,
+	n_entities=1,
+	n_features=1,
+	n_exogenous=0,
+	total_time=1401,
+	anomaly_percentage=0.0,
+)
+Dataset(
+	Dataset=045_UCR_Anomaly_DISTORTEDPowerDemand2-test,
+	n_entities=1,
+	n_features=1,
+	n_exogenous=0,
+	total_time=1594,
+	anomaly_percentage=2.3212045169385194,
+)
+Dataset(
+	Dataset=045_UCR_Anomaly_DISTORTEDPowerDemand2-train,
+	n_entities=1,
+	n_features=1,
+	n_exogenous=0,
+	total_time=1401,
+	anomaly_percentage=0.0,
+)
+Dataset(
+	Dataset=045_UCR_Anomaly_DISTORTEDPowerDemand2-test,
+	n_entities=1,
+	n_features=1,
+	n_exogenous=0,
+	total_time=1594,
+	anomaly_percentage=2.3212045169385194,
+)
+Dataset(
+	Dataset=045_UCR_Anomaly_DISTORTEDPowerDemand2-train,
+	n_entities=1,
+	n_features=1,
+	n_exogenous=0,
+	total_time=1401,
+	anomaly_percentage=0.0,
+)
+Dataset(
+	Dataset=045_UCR_Anomaly_DISTORTEDPowerDemand2-test,
+	n_entities=1,
+	n_features=1,
+	n_exogenous=0,
+	total_time=1594,
+	anomaly_percentage=2.3212045169385194,
+)
+Dataset(
+	Dataset=152_UCR_Anomaly_PowerDemand1-train,
+	n_entities=1,
+	n_features=1,
+	n_exogenous=0,
+	total_time=901,
+	anomaly_percentage=0.0,
+)
+Dataset(
+	Dataset=152_UCR_Anomaly_PowerDemand1-test,
+	n_entities=1,
+	n_features=1,
+	n_exogenous=0,
+	total_time=2094,
+	anomaly_percentage=1.6236867239732569,
+)
+Dataset(
+	Dataset=152_UCR_Anomaly_PowerDemand1-train,
+	n_entities=1,
+	n_features=1,
+	n_exogenous=0,
+	total_time=901,
+	anomaly_percentage=0.0,
+)
+Dataset(
+	Dataset=152_UCR_Anomaly_PowerDemand1-test,
+	n_entities=1,
+	n_features=1,
+	n_exogenous=0,
+	total_time=2094,
+	anomaly_percentage=1.6236867239732569,
+)
+Dataset(
+	Dataset=152_UCR_Anomaly_PowerDemand1-train,
+	n_entities=1,
+	n_features=1,
+	n_exogenous=0,
+	total_time=901,
+	anomaly_percentage=0.0,
+)
+Dataset(
+	Dataset=152_UCR_Anomaly_PowerDemand1-test,
+	n_entities=1,
+	n_features=1,
+	n_exogenous=0,
+	total_time=2094,
+	anomaly_percentage=1.6236867239732569,
+)
+Dataset(
+	Dataset=152_UCR_Anomaly_PowerDemand1-train,
+	n_entities=1,
+	n_features=1,
+	n_exogenous=0,
+	total_time=901,
+	anomaly_percentage=0.0,
+)
+Dataset(
+	Dataset=152_UCR_Anomaly_PowerDemand1-test,
+	n_entities=1,
+	n_features=1,
+	n_exogenous=0,
+	total_time=2094,
+	anomaly_percentage=1.6236867239732569,
+)
+Dataset(
+	Dataset=152_UCR_Anomaly_PowerDemand1-train,
+	n_entities=1,
+	n_features=1,
+	n_exogenous=0,
+	total_time=901,
+	anomaly_percentage=0.0,
+)
+Dataset(
+	Dataset=152_UCR_Anomaly_PowerDemand1-test,
+	n_entities=1,
+	n_features=1,
+	n_exogenous=0,
+	total_time=2094,
+	anomaly_percentage=1.6236867239732569,
+)
+Dataset(
+	Dataset=152_UCR_Anomaly_PowerDemand1-train,
+	n_entities=1,
+	n_features=1,
+	n_exogenous=0,
+	total_time=901,
+	anomaly_percentage=0.0,
+)
+Dataset(
+	Dataset=152_UCR_Anomaly_PowerDemand1-test,
+	n_entities=1,
+	n_features=1,
+	n_exogenous=0,
+	total_time=2094,
+	anomaly_percentage=1.6236867239732569,
+)
+Dataset(
+	Dataset=152_UCR_Anomaly_PowerDemand1-train,
+	n_entities=1,
+	n_features=1,
+	n_exogenous=0,
+	total_time=901,
+	anomaly_percentage=0.0,
+)
+Dataset(
+	Dataset=152_UCR_Anomaly_PowerDemand1-test,
+	n_entities=1,
+	n_features=1,
+	n_exogenous=0,
+	total_time=2094,
+	anomaly_percentage=1.6236867239732569,
+)
+Dataset(
+	Dataset=152_UCR_Anomaly_PowerDemand1-train,
+	n_entities=1,
+	n_features=1,
+	n_exogenous=0,
+	total_time=901,
+	anomaly_percentage=0.0,
+)
+Dataset(
+	Dataset=152_UCR_Anomaly_PowerDemand1-test,
+	n_entities=1,
+	n_features=1,
+	n_exogenous=0,
+	total_time=2094,
+	anomaly_percentage=1.6236867239732569,
+)
+Dataset(
+	Dataset=152_UCR_Anomaly_PowerDemand1-train,
+	n_entities=1,
+	n_features=1,
+	n_exogenous=0,
+	total_time=901,
+	anomaly_percentage=0.0,
+)
+Dataset(
+	Dataset=152_UCR_Anomaly_PowerDemand1-test,
+	n_entities=1,
+	n_features=1,
+	n_exogenous=0,
+	total_time=2094,
+	anomaly_percentage=1.6236867239732569,
+)
+Dataset(
+	Dataset=152_UCR_Anomaly_PowerDemand1-train,
+	n_entities=1,
+	n_features=1,
+	n_exogenous=0,
+	total_time=901,
+	anomaly_percentage=0.0,
+)
+Dataset(
+	Dataset=152_UCR_Anomaly_PowerDemand1-test,
+	n_entities=1,
+	n_features=1,
+	n_exogenous=0,
+	total_time=2094,
+	anomaly_percentage=1.6236867239732569,
+)
+Dataset(
+	Dataset=152_UCR_Anomaly_PowerDemand1-train,
+	n_entities=1,
+	n_features=1,
+	n_exogenous=0,
+	total_time=901,
+	anomaly_percentage=0.0,
+)
+Dataset(
+	Dataset=152_UCR_Anomaly_PowerDemand1-test,
+	n_entities=1,
+	n_features=1,
+	n_exogenous=0,
+	total_time=2094,
+	anomaly_percentage=1.6236867239732569,
+)
+Dataset(
+	Dataset=152_UCR_Anomaly_PowerDemand1-train,
+	n_entities=1,
+	n_features=1,
+	n_exogenous=0,
+	total_time=901,
+	anomaly_percentage=0.0,
+)
+Dataset(
+	Dataset=152_UCR_Anomaly_PowerDemand1-test,
+	n_entities=1,
+	n_features=1,
+	n_exogenous=0,
+	total_time=2094,
+	anomaly_percentage=1.6236867239732569,
+)
+Dataset(
+	Dataset=152_UCR_Anomaly_PowerDemand1-train,
+	n_entities=1,
+	n_features=1,
+	n_exogenous=0,
+	total_time=901,
+	anomaly_percentage=0.0,
+)Dataset(
+	Dataset=047_UCR_Anomaly_DISTORTEDPowerDemand4-train,
+	n_entities=1,
+	n_features=1,
+	n_exogenous=0,
+	total_time=1801,
+	anomaly_percentage=0.0,
+)
+Dataset(
+	Dataset=047_UCR_Anomaly_DISTORTEDPowerDemand4-test,
+	n_entities=1,
+	n_features=1,
+	n_exogenous=0,
+	total_time=1194,
+	anomaly_percentage=0.6700167504187605,
+)
+Dataset(
+	Dataset=047_UCR_Anomaly_DISTORTEDPowerDemand4-train,
+	n_entities=1,
+	n_features=1,
+	n_exogenous=0,
+	total_time=1801,
+	anomaly_percentage=0.0,
+)
+Dataset(
+	Dataset=047_UCR_Anomaly_DISTORTEDPowerDemand4-test,
+	n_entities=1,
+	n_features=1,
+	n_exogenous=0,
+	total_time=1194,
+	anomaly_percentage=0.6700167504187605,
+)
+Dataset(
+	Dataset=047_UCR_Anomaly_DISTORTEDPowerDemand4-train,
+	n_entities=1,
+	n_features=1,
+	n_exogenous=0,
+	total_time=1801,
+	anomaly_percentage=0.0,
+)
+Dataset(
+	Dataset=047_UCR_Anomaly_DISTORTEDPowerDemand4-test,
+	n_entities=1,
+	n_features=1,
+	n_exogenous=0,
+	total_time=1194,
+	anomaly_percentage=0.6700167504187605,
+)
+Dataset(
+	Dataset=047_UCR_Anomaly_DISTORTEDPowerDemand4-train,
+	n_entities=1,
+	n_features=1,
+	n_exogenous=0,
+	total_time=1801,
+	anomaly_percentage=0.0,
+)
+Dataset(
+	Dataset=047_UCR_Anomaly_DISTORTEDPowerDemand4-test,
+	n_entities=1,
+	n_features=1,
+	n_exogenous=0,
+	total_time=1194,
+	anomaly_percentage=0.6700167504187605,
+)
+Dataset(
+	Dataset=047_UCR_Anomaly_DISTORTEDPowerDemand4-train,
+	n_entities=1,
+	n_features=1,
+	n_exogenous=0,
+	total_time=1801,
+	anomaly_percentage=0.0,
+)
+Dataset(
+	Dataset=047_UCR_Anomaly_DISTORTEDPowerDemand4-test,
+	n_entities=1,
+	n_features=1,
+	n_exogenous=0,
+	total_time=1194,
+	anomaly_percentage=0.6700167504187605,
+)
+Dataset(
+	Dataset=047_UCR_Anomaly_DISTORTEDPowerDemand4-train,
+	n_entities=1,
+	n_features=1,
+	n_exogenous=0,
+	total_time=1801,
+	anomaly_percentage=0.0,
+)
+Dataset(
+	Dataset=047_UCR_Anomaly_DISTORTEDPowerDemand4-test,
+	n_entities=1,
+	n_features=1,
+	n_exogenous=0,
+	total_time=1194,
+	anomaly_percentage=0.6700167504187605,
+)
+Dataset(
+	Dataset=047_UCR_Anomaly_DISTORTEDPowerDemand4-train,
+	n_entities=1,
+	n_features=1,
+	n_exogenous=0,
+	total_time=1801,
+	anomaly_percentage=0.0,
+)
+Dataset(
+	Dataset=047_UCR_Anomaly_DISTORTEDPowerDemand4-test,
+	n_entities=1,
+	n_features=1,
+	n_exogenous=0,
+	total_time=1194,
+	anomaly_percentage=0.6700167504187605,
+)
+Dataset(
+	Dataset=047_UCR_Anomaly_DISTORTEDPowerDemand4-train,
+	n_entities=1,
+	n_features=1,
+	n_exogenous=0,
+	total_time=1801,
+	anomaly_percentage=0.0,
+)
+Dataset(
+	Dataset=047_UCR_Anomaly_DISTORTEDPowerDemand4-test,
+	n_entities=1,
+	n_features=1,
+	n_exogenous=0,
+	total_time=1194,
+	anomaly_percentage=0.6700167504187605,
+)
+Dataset(
+	Dataset=047_UCR_Anomaly_DISTORTEDPowerDemand4-train,
+	n_entities=1,
+	n_features=1,
+	n_exogenous=0,
+	total_time=1801,
+	anomaly_percentage=0.0,
+)
+Dataset(
+	Dataset=047_UCR_Anomaly_DISTORTEDPowerDemand4-test,
+	n_entities=1,
+	n_features=1,
+	n_exogenous=0,
+	total_time=1194,
+	anomaly_percentage=0.6700167504187605,
+)
+Dataset(
+	Dataset=047_UCR_Anomaly_DISTORTEDPowerDemand4-train,
+	n_entities=1,
+	n_features=1,
+	n_exogenous=0,
+	total_time=1801,
+	anomaly_percentage=0.0,
+)
+Dataset(
+	Dataset=047_UCR_Anomaly_DISTORTEDPowerDemand4-test,
+	n_entities=1,
+	n_features=1,
+	n_exogenous=0,
+	total_time=1194,
+	anomaly_percentage=0.6700167504187605,
+)
+Dataset(
+	Dataset=047_UCR_Anomaly_DISTORTEDPowerDemand4-train,
+	n_entities=1,
+	n_features=1,
+	n_exogenous=0,
+	total_time=1801,
+	anomaly_percentage=0.0,
+)
+Dataset(
+	Dataset=047_UCR_Anomaly_DISTORTEDPowerDemand4-test,
+	n_entities=1,
+	n_features=1,
+	n_exogenous=0,
+	total_time=1194,
+	anomaly_percentage=0.6700167504187605,
+)
+Dataset(
+	Dataset=047_UCR_Anomaly_DISTORTEDPowerDemand4-train,
+	n_entities=1,
+	n_features=1,
+	n_exogenous=0,
+	total_time=1801,
+	anomaly_percentage=0.0,
+)
+Dataset(
+	Dataset=047_UCR_Anomaly_DISTORTEDPowerDemand4-test,
+	n_entities=1,
+	n_features=1,
+	n_exogenous=0,
+	total_time=1194,
+	anomaly_percentage=0.6700167504187605,
+)
+Dataset(
+	Dataset=047_UCR_Anomaly_DISTORTEDPowerDemand4-train,
+	n_entities=1,
+	n_features=1,
+	n_exogenous=0,
+	total_time=1801,
+	anomaly_percentage=0.0,
+)
+Dataset(
+	Dataset=047_UCR_Anomaly_DISTORTEDPowerDemand4-test,
+	n_entities=1,
+	n_features=1,
+	n_exogenous=0,
+	total_time=1194,
+	anomaly_percentage=0.6700167504187605,
+)
+Dataset(
+	Dataset=047_UCR_Anomaly_DISTORTEDPowerDemand4-train,
+	n_entities=1,
+	n_features=1,
+	n_exogenous=0,
+	total_time=1801,
+	anomaly_percentage=0.0,
+)
+Dataset(
+	Dataset=047_UCR_Anomaly_DISTORTEDPowerDemand4-test,
+	n_entities=1,
+	n_features=1,
+	n_exogenous=0,
+	total_time=1194,
+	anomaly_percentage=0.6700167504187605,
+)
+Dataset(
+	Dataset=155_UCR_Anomaly_PowerDemand4-train,
+	n_entities=1,
+	n_features=1,
+	n_exogenous=0,
+	total_time=1801,
+	anomaly_percentage=0.0,
+)
+Dataset(
+	Dataset=155_UCR_Anomaly_PowerDemand4-test,
+	n_entities=1,
+	n_features=1,
+	n_exogenous=0,
+	total_time=1194,
+	anomaly_percentage=0.6700167504187605,
+)
+Dataset(
+	Dataset=155_UCR_Anomaly_PowerDemand4-train,
+	n_entities=1,
+	n_features=1,
+	n_exogenous=0,
+	total_time=1801,
+	anomaly_percentage=0.0,
+)
+Dataset(
+	Dataset=155_UCR_Anomaly_PowerDemand4-test,
+	n_entities=1,
+	n_features=1,
+	n_exogenous=0,
+	total_time=1194,
+	anomaly_percentage=0.6700167504187605,
+)
+Dataset(
+	Dataset=155_UCR_Anomaly_PowerDemand4-train,
+	n_entities=1,
+	n_features=1,
+	n_exogenous=0,
+	total_time=1801,
+	anomaly_percentage=0.0,
+)
+Dataset(
+	Dataset=155_UCR_Anomaly_PowerDemand4-test,
+	n_entities=1,
+	n_features=1,
+	n_exogenous=0,
+	total_time=1194,
+	anomaly_percentage=0.6700167504187605,
+)
+Dataset(
+	Dataset=155_UCR_Anomaly_PowerDemand4-train,
+	n_entities=1,
+	n_features=1,
+	n_exogenous=0,
+	total_time=1801,
+	anomaly_percentage=0.0,
+)
+Dataset(
+	Dataset=155_UCR_Anomaly_PowerDemand4-test,
+	n_entities=1,
+	n_features=1,
+	n_exogenous=0,
+	total_time=1194,
+	anomaly_percentage=0.6700167504187605,
+)
+Dataset(
+	Dataset=155_UCR_Anomaly_PowerDemand4-train,
+	n_entities=1,
+	n_features=1,
+	n_exogenous=0,
+	total_time=1801,
+	anomaly_percentage=0.0,
+)
+Dataset(
+	Dataset=155_UCR_Anomaly_PowerDemand4-test,
+	n_entities=1,
+	n_features=1,
+	n_exogenous=0,
+	total_time=1194,
+	anomaly_percentage=0.6700167504187605,
+)
+Dataset(
+	Dataset=155_UCR_Anomaly_PowerDemand4-train,
+	n_entities=1,
+	n_features=1,
+	n_exogenous=0,
+	total_time=1801,
+	anomaly_percentage=0.0,
+)
+Dataset(
+	Dataset=155_UCR_Anomaly_PowerDemand4-test,
+	n_entities=1,
+	n_features=1,
+	n_exogenous=0,
+	total_time=1194,
+	anomaly_percentage=0.6700167504187605,
+)
+Dataset(
+	Dataset=155_UCR_Anomaly_PowerDemand4-train,
+	n_entities=1,
+	n_features=1,
+	n_exogenous=0,
+	total_time=1801,
+	anomaly_percentage=0.0,
+)
+Dataset(
+	Dataset=155_UCR_Anomaly_PowerDemand4-test,
+	n_entities=1,
+	n_features=1,
+	n_exogenous=0,
+	total_time=1194,
+	anomaly_percentage=0.6700167504187605,
+)
+Dataset(
+	Dataset=155_UCR_Anomaly_PowerDemand4-train,
+	n_entities=1,
+	n_features=1,
+	n_exogenous=0,
+	total_time=1801,
+	anomaly_percentage=0.0,
+)
+Dataset(
+	Dataset=155_UCR_Anomaly_PowerDemand4-test,
+	n_entities=1,
+	n_features=1,
+	n_exogenous=0,
+	total_time=1194,
+	anomaly_percentage=0.6700167504187605,
+)
+Dataset(
+	Dataset=155_UCR_Anomaly_PowerDemand4-train,
+	n_entities=1,
+	n_features=1,
+	n_exogenous=0,
+	total_time=1801,
+	anomaly_percentage=0.0,
+)
+Dataset(
+	Dataset=155_UCR_Anomaly_PowerDemand4-test,
+	n_entities=1,
+	n_features=1,
+	n_exogenous=0,
+	total_time=1194,
+	anomaly_percentage=0.6700167504187605,
+)
+Dataset(
+	Dataset=155_UCR_Anomaly_PowerDemand4-train,
+	n_entities=1,
+	n_features=1,
+	n_exogenous=0,
+	total_time=1801,
+	anomaly_percentage=0.0,
+)
+Dataset(
+	Dataset=155_UCR_Anomaly_PowerDemand4-test,
+	n_entities=1,
+	n_features=1,
+	n_exogenous=0,
+	total_time=1194,
+	anomaly_percentage=0.6700167504187605,
+)
+Dataset(
+	Dataset=155_UCR_Anomaly_PowerDemand4-train,
+	n_entities=1,
+	n_features=1,
+	n_exogenous=0,
+	total_time=1801,
+	anomaly_percentage=0.0,
+)
+Dataset(
+	Dataset=155_UCR_Anomaly_PowerDemand4-test,
+	n_entities=1,
+	n_features=1,
+	n_exogenous=0,
+	total_time=1194,
+	anomaly_percentage=0.6700167504187605,
+)
+Dataset(
+	Dataset=155_UCR_Anomaly_PowerDemand4-train,
+	n_entities=1,
+	n_features=1,
+	n_exogenous=0,
+	total_time=1801,
+	anomaly_percentage=0.0,
+)
+Dataset(
+	Dataset=155_UCR_Anomaly_PowerDemand4-test,
+	n_entities=1,
+	n_features=1,
+	n_exogenous=0,
+	total_time=1194,
+	anomaly_percentage=0.6700167504187605,
+)
+Dataset(
+	Dataset=155_UCR_Anomaly_PowerDemand4-train,
+	n_entities=1,
+	n_features=1,
+	n_exogenous=0,
+	total_time=1801,
+	anomaly_percentage=0.0,
+)entities audited: 32 {'SKAB': np.int64(8), 'SMD': np.int64(8), 'UCR-Ind': np.int64(8), 'TSB-AD-M': np.int64(8)}
+
+[1] split and labels
+                 holdout             old
+ds                                      
+SKAB       471.0 / 0.102   941.0 / 0.118
+SMD       1185.5 / 0.112  2370.5 / 0.104
+TSB-AD-M  1122.5 / 0.118  2244.0 / 0.109
+UCR-Ind    751.0 / 0.111  1501.0 / 0.107
+
+[2] degenerate scores  holdout: constant train columns 0, constant test columns 0, non-finite 0, largest value 26.9 | old design: constant train columns 32
+
+[3] label-only control (random mode): median lift per detector (should be ~1)
+         lift_LOF  lift_KNN  lift_CBLOF  lift_IFOR  lift_RM  lift_RNN  lift_AE  lift_HBOS  lift_LODA  lift_MCD
+holdout      1.14      1.06        1.09       1.01     1.03      1.01     1.07       0.99       1.08      1.07
+old          1.02      1.00        1.04       1.03     1.04      0.99     1.02       1.04       1.01      1.08
+
+[4] real injection modes: median lift of the best detector, by mode
+mode     contextual  cutoff  noise  scale  speedup  spike
+holdout        3.71    1.75   2.78   5.90     1.38   3.49
+old            4.20    4.70   4.43   4.86     3.36   6.84
+
+[5] which detector is best: on injected labels vs on real test labels (share of runs, real modes)
+       holdout: injected  old: injected  real test (holdout models)  real test (old models)
+AE                  0.15           0.05                        0.12                    0.12
+CBLOF               0.05           0.01                        0.12                    0.16
+HBOS                0.06           0.00                        0.00                    0.00
+IFOR                0.02           0.00                        0.03                    0.03
+KNN                 0.13           0.64                        0.31                    0.31
+LODA                0.03           0.00                        0.00                    0.00
+LOF                 0.06           0.20                        0.03                    0.03
+MCD                 0.41           0.07                        0.25                    0.22
+RM                  0.05           0.00                        0.06                    0.06
+RNN                 0.05           0.05                        0.06                    0.06
+mean rank on injected minus mean rank on real (negative = favoured by the injection):
+          LOF   KNN  CBLOF  IFOR    RM   RNN    AE  HBOS  LODA   MCD
+holdout -0.23 -0.46  -0.08  0.12  1.06  0.31  0.38 -0.09 -0.67 -0.33
+old     -2.13 -1.94   0.55  0.50  1.27  0.38  0.46  1.01 -0.51  0.43
+
+[6] does injected quality predict real quality? rank correlation across the ten detectors, per run, averaged per entity
+  holdout  rho +0.169 CI[+0.088,+0.257] | best injected detector is also best on real: 18% | n=32
+  old      rho +0.146 CI[+0.058,+0.232] | best injected detector is also best on real: 22% | n=32
+  holdout minus old: +0.023 CI[-0.043,+0.087] p=0.4768
+  by dataset: {'SKAB': (np.float64(0.49), np.float64(0.39)), 'SMD': (np.float64(0.08), np.float64(0.04)), 'TSB-AD-M': (np.float64(0.12), np.float64(0.1)), 'UCR-Ind': (np.float64(-0.02), np.float64(0.05))} (holdout, old)
+  by mode   : {'spike': (np.float64(0.27), np.float64(0.24)), 'scale': (np.float64(0.26), np.float64(0.14)), 'noise': (np.float64(0.09), np.float64(0.09)), 'cutoff': (np.float64(0.18), np.float64(0.12)), 'contextual': (np.float64(0.13), np.float64(0.2)), 'speedup': (np.float64(0.07), np.float64(0.09))} (holdout, old)
+
+Dataset(
+	Dataset=155_UCR_Anomaly_PowerDemand4-test,
+	n_entities=1,
+	n_features=1,
+	n_exogenous=0,
+	total_time=1194,
+	anomaly_percentage=0.6700167504187605,
+)
+Dataset(
+	Dataset=155_UCR_Anomaly_PowerDemand4-train,
+	n_entities=1,
+	n_features=1,
+	n_exogenous=0,
+	total_time=1801,
+	anomaly_percentage=0.0,
+)
+Dataset(
+	Dataset=155_UCR_Anomaly_PowerDemand4-test,
+	n_entities=1,
+	n_features=1,
+	n_exogenous=0,
+	total_time=1194,
+	anomaly_percentage=0.6700167504187605,
+)
+Dataset(
+	Dataset=154_UCR_Anomaly_PowerDemand3-train,
+	n_entities=1,
+	n_features=1,
+	n_exogenous=0,
+	total_time=1601,
+	anomaly_percentage=0.0,
+)
+Dataset(
+	Dataset=154_UCR_Anomaly_PowerDemand3-test,
+	n_entities=1,
+	n_features=1,
+	n_exogenous=0,
+	total_time=1394,
+	anomaly_percentage=0.5738880918220948,
+)
+Dataset(
+	Dataset=154_UCR_Anomaly_PowerDemand3-train,
+	n_entities=1,
+	n_features=1,
+	n_exogenous=0,
+	total_time=1601,
+	anomaly_percentage=0.0,
+)
+Dataset(
+	Dataset=154_UCR_Anomaly_PowerDemand3-test,
+	n_entities=1,
+	n_features=1,
+	n_exogenous=0,
+	total_time=1394,
+	anomaly_percentage=0.5738880918220948,
+)
+Dataset(
+	Dataset=154_UCR_Anomaly_PowerDemand3-train,
+	n_entities=1,
+	n_features=1,
+	n_exogenous=0,
+	total_time=1601,
+	anomaly_percentage=0.0,
+)
+Dataset(
+	Dataset=154_UCR_Anomaly_PowerDemand3-test,
+	n_entities=1,
+	n_features=1,
+	n_exogenous=0,
+	total_time=1394,
+	anomaly_percentage=0.5738880918220948,
+)
+Dataset(
+	Dataset=154_UCR_Anomaly_PowerDemand3-train,
+	n_entities=1,
+	n_features=1,
+	n_exogenous=0,
+	total_time=1601,
+	anomaly_percentage=0.0,
+)
+Dataset(
+	Dataset=154_UCR_Anomaly_PowerDemand3-test,
+	n_entities=1,
+	n_features=1,
+	n_exogenous=0,
+	total_time=1394,
+	anomaly_percentage=0.5738880918220948,
+)
+Dataset(
+	Dataset=154_UCR_Anomaly_PowerDemand3-train,
+	n_entities=1,
+	n_features=1,
+	n_exogenous=0,
+	total_time=1601,
+	anomaly_percentage=0.0,
+)
+Dataset(
+	Dataset=154_UCR_Anomaly_PowerDemand3-test,
+	n_entities=1,
+	n_features=1,
+	n_exogenous=0,
+	total_time=1394,
+	anomaly_percentage=0.5738880918220948,
+)
+Dataset(
+	Dataset=154_UCR_Anomaly_PowerDemand3-train,
+	n_entities=1,
+	n_features=1,
+	n_exogenous=0,
+	total_time=1601,
+	anomaly_percentage=0.0,
+)
+Dataset(
+	Dataset=154_UCR_Anomaly_PowerDemand3-test,
+	n_entities=1,
+	n_features=1,
+	n_exogenous=0,
+	total_time=1394,
+	anomaly_percentage=0.5738880918220948,
+)
+Dataset(
+	Dataset=154_UCR_Anomaly_PowerDemand3-train,
+	n_entities=1,
+	n_features=1,
+	n_exogenous=0,
+	total_time=1601,
+	anomaly_percentage=0.0,
+)
+Dataset(
+	Dataset=154_UCR_Anomaly_PowerDemand3-test,
+	n_entities=1,
+	n_features=1,
+	n_exogenous=0,
+	total_time=1394,
+	anomaly_percentage=0.5738880918220948,
+)
+Dataset(
+	Dataset=154_UCR_Anomaly_PowerDemand3-train,
+	n_entities=1,
+	n_features=1,
+	n_exogenous=0,
+	total_time=1601,
+	anomaly_percentage=0.0,
+)
+Dataset(
+	Dataset=154_UCR_Anomaly_PowerDemand3-test,
+	n_entities=1,
+	n_features=1,
+	n_exogenous=0,
+	total_time=1394,
+	anomaly_percentage=0.5738880918220948,
+)
+Dataset(
+	Dataset=154_UCR_Anomaly_PowerDemand3-train,
+	n_entities=1,
+	n_features=1,
+	n_exogenous=0,
+	total_time=1601,
+	anomaly_percentage=0.0,
+)
+Dataset(
+	Dataset=154_UCR_Anomaly_PowerDemand3-test,
+	n_entities=1,
+	n_features=1,
+	n_exogenous=0,
+	total_time=1394,
+	anomaly_percentage=0.5738880918220948,
+)
+Dataset(
+	Dataset=154_UCR_Anomaly_PowerDemand3-train,
+	n_entities=1,
+	n_features=1,
+	n_exogenous=0,
+	total_time=1601,
+	anomaly_percentage=0.0,
+)
+Dataset(
+	Dataset=154_UCR_Anomaly_PowerDemand3-test,
+	n_entities=1,
+	n_features=1,
+	n_exogenous=0,
+	total_time=1394,
+	anomaly_percentage=0.5738880918220948,
+)
+Dataset(
+	Dataset=154_UCR_Anomaly_PowerDemand3-train,
+	n_entities=1,
+	n_features=1,
+	n_exogenous=0,
+	total_time=1601,
+	anomaly_percentage=0.0,
+)
+Dataset(
+	Dataset=154_UCR_Anomaly_PowerDemand3-test,
+	n_entities=1,
+	n_features=1,
+	n_exogenous=0,
+	total_time=1394,
+	anomaly_percentage=0.5738880918220948,
+)
+Dataset(
+	Dataset=154_UCR_Anomaly_PowerDemand3-train,
+	n_entities=1,
+	n_features=1,
+	n_exogenous=0,
+	total_time=1601,
+	anomaly_percentage=0.0,
+)
+Dataset(
+	Dataset=154_UCR_Anomaly_PowerDemand3-test,
+	n_entities=1,
+	n_features=1,
+	n_exogenous=0,
+	total_time=1394,
+	anomaly_percentage=0.5738880918220948,
+)
+Dataset(
+	Dataset=154_UCR_Anomaly_PowerDemand3-train,
+	n_entities=1,
+	n_features=1,
+	n_exogenous=0,
+	total_time=1601,
+	anomaly_percentage=0.0,
+)
+Dataset(
+	Dataset=154_UCR_Anomaly_PowerDemand3-test,
+	n_entities=1,
+	n_features=1,
+	n_exogenous=0,
+	total_time=1394,
+	anomaly_percentage=0.5738880918220948,
+)
+Dataset(
+	Dataset=154_UCR_Anomaly_PowerDemand3-train,
+	n_entities=1,
+	n_features=1,
+	n_exogenous=0,
+	total_time=1601,
+	anomaly_percentage=0.0,
+)
+Dataset(
+	Dataset=154_UCR_Anomaly_PowerDemand3-test,
+	n_entities=1,
+	n_features=1,
+	n_exogenous=0,
+	total_time=1394,
+	anomaly_percentage=0.5738880918220948,
+)
+
+Dataset(
+	Dataset=152_UCR_Anomaly_PowerDemand1-test,
+	n_entities=1,
+	n_features=1,
+	n_exogenous=0,
+	total_time=2094,
+	anomaly_percentage=1.6236867239732569,
+)
+Dataset(
+	Dataset=152_UCR_Anomaly_PowerDemand1-train,
+	n_entities=1,
+	n_features=1,
+	n_exogenous=0,
+	total_time=901,
+	anomaly_percentage=0.0,
+)
+Dataset(
+	Dataset=152_UCR_Anomaly_PowerDemand1-test,
+	n_entities=1,
+	n_features=1,
+	n_exogenous=0,
+	total_time=2094,
+	anomaly_percentage=1.6236867239732569,
+)
+
+Dataset(
+	Dataset=046_UCR_Anomaly_DISTORTEDPowerDemand3-train,
+	n_entities=1,
+	n_features=1,
+	n_exogenous=0,
+	total_time=1601,
+	anomaly_percentage=0.0,
+)
+Dataset(
+	Dataset=046_UCR_Anomaly_DISTORTEDPowerDemand3-test,
+	n_entities=1,
+	n_features=1,
+	n_exogenous=0,
+	total_time=1394,
+	anomaly_percentage=0.5738880918220948,
+)
+Dataset(
+	Dataset=046_UCR_Anomaly_DISTORTEDPowerDemand3-train,
+	n_entities=1,
+	n_features=1,
+	n_exogenous=0,
+	total_time=1601,
+	anomaly_percentage=0.0,
+)
+Dataset(
+	Dataset=046_UCR_Anomaly_DISTORTEDPowerDemand3-test,
+	n_entities=1,
+	n_features=1,
+	n_exogenous=0,
+	total_time=1394,
+	anomaly_percentage=0.5738880918220948,
+)
+Dataset(
+	Dataset=153_UCR_Anomaly_PowerDemand2-train,
+	n_entities=1,
+	n_features=1,
+	n_exogenous=0,
+	total_time=1401,
+	anomaly_percentage=0.0,
+)
+Dataset(
+	Dataset=153_UCR_Anomaly_PowerDemand2-test,
+	n_entities=1,
+	n_features=1,
+	n_exogenous=0,
+	total_time=1594,
+	anomaly_percentage=2.3212045169385194,
+)
+Dataset(
+	Dataset=153_UCR_Anomaly_PowerDemand2-train,
+	n_entities=1,
+	n_features=1,
+	n_exogenous=0,
+	total_time=1401,
+	anomaly_percentage=0.0,
+)
+Dataset(
+	Dataset=153_UCR_Anomaly_PowerDemand2-test,
+	n_entities=1,
+	n_features=1,
+	n_exogenous=0,
+	total_time=1594,
+	anomaly_percentage=2.3212045169385194,
+)
+Dataset(
+	Dataset=153_UCR_Anomaly_PowerDemand2-train,
+	n_entities=1,
+	n_features=1,
+	n_exogenous=0,
+	total_time=1401,
+	anomaly_percentage=0.0,
+)
+Dataset(
+	Dataset=153_UCR_Anomaly_PowerDemand2-test,
+	n_entities=1,
+	n_features=1,
+	n_exogenous=0,
+	total_time=1594,
+	anomaly_percentage=2.3212045169385194,
+)
+Dataset(
+	Dataset=153_UCR_Anomaly_PowerDemand2-train,
+	n_entities=1,
+	n_features=1,
+	n_exogenous=0,
+	total_time=1401,
+	anomaly_percentage=0.0,
+)
+Dataset(
+	Dataset=153_UCR_Anomaly_PowerDemand2-test,
+	n_entities=1,
+	n_features=1,
+	n_exogenous=0,
+	total_time=1594,
+	anomaly_percentage=2.3212045169385194,
+)
+Dataset(
+	Dataset=153_UCR_Anomaly_PowerDemand2-train,
+	n_entities=1,
+	n_features=1,
+	n_exogenous=0,
+	total_time=1401,
+	anomaly_percentage=0.0,
+)
+Dataset(
+	Dataset=153_UCR_Anomaly_PowerDemand2-test,
+	n_entities=1,
+	n_features=1,
+	n_exogenous=0,
+	total_time=1594,
+	anomaly_percentage=2.3212045169385194,
+)
+Dataset(
+	Dataset=153_UCR_Anomaly_PowerDemand2-train,
+	n_entities=1,
+	n_features=1,
+	n_exogenous=0,
+	total_time=1401,
+	anomaly_percentage=0.0,
+)
+Dataset(
+	Dataset=153_UCR_Anomaly_PowerDemand2-test,
+	n_entities=1,
+	n_features=1,
+	n_exogenous=0,
+	total_time=1594,
+	anomaly_percentage=2.3212045169385194,
+)
+Dataset(
+	Dataset=153_UCR_Anomaly_PowerDemand2-train,
+	n_entities=1,
+	n_features=1,
+	n_exogenous=0,
+	total_time=1401,
+	anomaly_percentage=0.0,
+)
+Dataset(
+	Dataset=153_UCR_Anomaly_PowerDemand2-test,
+	n_entities=1,
+	n_features=1,
+	n_exogenous=0,
+	total_time=1594,
+	anomaly_percentage=2.3212045169385194,
+)
+Dataset(
+	Dataset=153_UCR_Anomaly_PowerDemand2-train,
+	n_entities=1,
+	n_features=1,
+	n_exogenous=0,
+	total_time=1401,
+	anomaly_percentage=0.0,
+)
+Dataset(
+	Dataset=153_UCR_Anomaly_PowerDemand2-test,
+	n_entities=1,
+	n_features=1,
+	n_exogenous=0,
+	total_time=1594,
+	anomaly_percentage=2.3212045169385194,
+)
+Dataset(
+	Dataset=153_UCR_Anomaly_PowerDemand2-train,
+	n_entities=1,
+	n_features=1,
+	n_exogenous=0,
+	total_time=1401,
+	anomaly_percentage=0.0,
+)
+Dataset(
+	Dataset=153_UCR_Anomaly_PowerDemand2-test,
+	n_entities=1,
+	n_features=1,
+	n_exogenous=0,
+	total_time=1594,
+	anomaly_percentage=2.3212045169385194,
+)
+Dataset(
+	Dataset=153_UCR_Anomaly_PowerDemand2-train,
+	n_entities=1,
+	n_features=1,
+	n_exogenous=0,
+	total_time=1401,
+	anomaly_percentage=0.0,
+)
+Dataset(
+	Dataset=153_UCR_Anomaly_PowerDemand2-test,
+	n_entities=1,
+	n_features=1,
+	n_exogenous=0,
+	total_time=1594,
+	anomaly_percentage=2.3212045169385194,
+)
+Dataset(
+	Dataset=153_UCR_Anomaly_PowerDemand2-train,
+	n_entities=1,
+	n_features=1,
+	n_exogenous=0,
+	total_time=1401,
+	anomaly_percentage=0.0,
+)
+Dataset(
+	Dataset=153_UCR_Anomaly_PowerDemand2-test,
+	n_entities=1,
+	n_features=1,
+	n_exogenous=0,
+	total_time=1594,
+	anomaly_percentage=2.3212045169385194,
+)
+Dataset(
+	Dataset=153_UCR_Anomaly_PowerDemand2-train,
+	n_entities=1,
+	n_features=1,
+	n_exogenous=0,
+	total_time=1401,
+	anomaly_percentage=0.0,
+)
+Dataset(
+	Dataset=153_UCR_Anomaly_PowerDemand2-test,
+	n_entities=1,
+	n_features=1,
+	n_exogenous=0,
+	total_time=1594,
+	anomaly_percentage=2.3212045169385194,
+)
+Dataset(
+	Dataset=153_UCR_Anomaly_PowerDemand2-train,
+	n_entities=1,
+	n_features=1,
+	n_exogenous=0,
+	total_time=1401,
+	anomaly_percentage=0.0,
+)
+Dataset(
+	Dataset=153_UCR_Anomaly_PowerDemand2-test,
+	n_entities=1,
+	n_features=1,
+	n_exogenous=0,
+	total_time=1594,
+	anomaly_percentage=2.3212045169385194,
+)
+Dataset(
+	Dataset=153_UCR_Anomaly_PowerDemand2-train,
+	n_entities=1,
+	n_features=1,
+	n_exogenous=0,
+	total_time=1401,
+	anomaly_percentage=0.0,
+)
+Dataset(
+	Dataset=153_UCR_Anomaly_PowerDemand2-test,
+	n_entities=1,
+	n_features=1,
+	n_exogenous=0,
+	total_time=1594,
+	anomaly_percentage=2.3212045169385194,
+)

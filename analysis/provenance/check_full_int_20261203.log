@@ -1,0 +1,88 @@
+abstract.tex                                                      7/7   [a48.log,a50.log,a54.log,a49.log,a57.log,a81.log]
+abstract_de.tex                                                   0/0   [a48.log,a50.log,a54.log,a49.log,a57.log,a81.log]
+01_introduction.tex                                               0/2   [a48.log,a50.log,a54.log,a49.log,a57.log,a81.log,a63.log,a64.log]
+      missing: 1.4 1.2
+03_problem_definition.tex                                          0/0   [a48.log,a50.log,a81.log,a64.log]
+06_results.tex           \chapter{Experiments and Results}       25/28  [a48.log,a50.log,a58.log,a63.log,a64.log,a66.log,a81.log,a91.log,a92.log,a62.log]
+      missing: 3.11 4.4 2.5
+06_results.tex           \section{With Real Labels              106/106 [a48.log,a64.log,a63.log,a53.log,a56.log,a52.log,case_study.log,a79.log,a80.log,a62.log,a86.log,a68.log,a68b.log]
+06_results.tex           \subsection{Transfer and the Number      3/3   [a51_transfer_diag_v2.log,a48.log,a68.log,a68b.log]
+06_results.tex           \section{CMA-ES Is Fast                  3/3   [a48.log,a57.log,a88_summary.log,a77.log,a77b.log]
+06_results.tex           \section{The Weights Are Readable       25/25  [a48.log,a57.log,a89.log,a72.log,a61.log,a77.log,a49.log]
+06_results.tex           \section{Injected Labels Do Not Beat    67/68  [a50.log,a54.log,a63.log,a64.log,a82.log,a81.log,a86.log,a90.log]
+      missing: 2.5
+06_results.tex           \section{Why the Injected Labels        30/30  [a50.log,a54.log,a55.log,a43.log,a63.log,a64.log,a82.log,a81.log,a70.log,a85.log,a65.log]
+06_results.tex           \section{Real Labels Bring              18/19  [a49.log,a48.log,a52_prequential_v2.log,a51_transfer_diag_v2.log]
+      missing: 95%
+06_results.tex           \section{The Fitness Function Matters   27/27  [a48.log,a52.log,a49.log,a13.log,a66.log,a53_labelfree_v2.log,a54_cross_series_v2.log,a75.log,a76.log]
+07_discussion.tex                                                 1/1   [a48.log,a50.log,a49.log,a52.log,a54.log,a59.log,a60.log,a63.log,a64.log,a81.log,a51_transfer_diag_v2.log,a89.log,a72.log]
+A_appendix.tex           \section{Overview of the Tested          0/0   [a48.log]
+A_appendix.tex           \section{Multi-Copy Input}              21/21  [a63.log]
+A_appendix.tex           \section{Label-Free Signals             58/59  [a53_labelfree_v2.log]
+      missing: 95%
+A_appendix.tex           \section{Output Blend                   17/19  [a69.log]
+      missing: 95% 95%
+A_appendix.tex           \section{Injection Rate}                68/70  [a90.log,a102.log]
+      missing: 95% 95%
+A_appendix.tex           \section{GA-Ens Meta-Learners}          29/31  [a48.log]
+      missing: 95% 95%
+A_appendix.tex           \section{The Oracle Ensemble}           26/26  [a49.log,a61.log,a48.log]
+A_appendix.tex           \section{Strength of the L1             26/27  [a75.log]
+      missing: 95%
+A_appendix.tex           \section{Target Size and Weight Cap}    74/75  [a76.log]
+      missing: 95%
+A_appendix.tex           \section{Warm Start}                    37/40  [a77.log,a77b.log]
+      missing: 0.2 95% 0.2
+A_appendix.tex           \section{Detailed Results}              25/25  [a48.log,a79.log]
+A_appendix.tex           \label{tab:results-events}              21/21  [a51_transfer_diag_v2.log,a68.log,a68b.log]
+A_appendix.tex           \label{tab:app-memory}                  22/22  [a88_summary.log,a100.log,a82.log]
+A_appendix.tex           \label{tab:results-modes}               38/39  [a82.log,a49.log]
+      missing: 95%
+A_appendix.tex           \label{tab:results-ceiling-splits}      32/32  [a49.log,a100.log]
+A_appendix.tex           \label{tab:results-reopt}               54/54  [a52_prequential_v2.log]
+A_appendix.tex           \label{tab:results-ablation}            20/20  [a48.log,a52.log]
+A_appendix.tex           \label{tab:results-objective-behavior}  20/20  [a52.log,a66.log,a48.log]
+
+matched 900 of 920
+abstract.tex                                                      3/3  
+abstract_de.tex                                                  10/10 
+01_introduction.tex                                               5/7  
+      missing: 1070 140
+03_problem_definition.tex                                          6/7  
+      missing: 60
+06_results.tex           \chapter{Experiments and Results}       62/65 
+      missing: 1000 10000 503
+06_results.tex           \section{With Real Labels               14/16 
+      missing: 2560 256
+06_results.tex           \subsection{Transfer and the Number      2/2  
+06_results.tex           \section{CMA-ES Is Fast                  8/9  
+      missing: 1580
+06_results.tex           \section{The Weights Are Readable        2/2  
+06_results.tex           \section{Injected Labels Do Not Beat    10/11 
+      missing: 256
+06_results.tex           \section{Why the Injected Labels        19/19 
+06_results.tex           \section{Real Labels Bring               1/1  
+06_results.tex           \section{The Fitness Function Matters    5/5  
+07_discussion.tex                                                 5/5  
+A_appendix.tex           \section{Overview of the Tested          2/2  
+A_appendix.tex           \section{Multi-Copy Input}               5/5  
+A_appendix.tex           \section{Label-Free Signals              1/1  
+A_appendix.tex           \section{Output Blend                    4/4  
+A_appendix.tex           \section{Injection Rate}                 2/3  
+      missing: 50
+A_appendix.tex           \section{GA-Ens Meta-Learners}           6/6  
+A_appendix.tex           \section{The Oracle Ensemble}            2/2  
+A_appendix.tex           \section{Strength of the L1              3/3  
+A_appendix.tex           \section{Target Size and Weight Cap}    13/13 
+A_appendix.tex           \section{Warm Start}                     7/8  
+      missing: 66
+A_appendix.tex           \section{Detailed Results}               0/0  
+A_appendix.tex           \label{tab:results-events}              10/10 
+A_appendix.tex           \label{tab:app-memory}                   0/0  
+A_appendix.tex           \label{tab:results-modes}                4/4  
+A_appendix.tex           \label{tab:results-ceiling-splits}       6/6  
+A_appendix.tex           \label{tab:results-reopt}                3/3  
+A_appendix.tex           \label{tab:results-ablation}             5/5  
+A_appendix.tex           \label{tab:results-objective-behavior}   5/5  
+
+integers (and German decimals) matched 230 of 242

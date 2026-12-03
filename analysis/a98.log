@@ -1,0 +1,10 @@
+Zero-iteration         minus uniform +0.0054 [-0.0020, +0.0129] W/L 70/50 p=0.083 Holm=0.17
+Best single            minus uniform -0.0066 [-0.0209, +0.0075] W/L 56/64 p=0.23 Holm=0.23
+CMA-ES                 minus uniform -0.0161 [-0.0265, -0.0060] W/L 46/74 p=0.00076 Holm=0.0023
+Greedy forward         minus uniform -0.0219 [-0.0332, -0.0110] W/L 45/75 p=7.7e-05 Holm=0.00038
+GES with replacement   minus uniform -0.0218 [-0.0332, -0.0107] W/L 49/71 p=0.00036 Holm=0.0014
+GA-Ens                 minus uniform -0.1322 [-0.1628, -0.1031] W/L 25/95 p=1.5e-13 Holm=9.1e-13
+47 -0.0021318963251151213 0.04284462998566121
+shared mean gain Injected labels -0.002 [-0.016  0.012]
+shared mean gain Real labels 0.043 [0.02 0.07]
+entities better with real labels 33 of 47

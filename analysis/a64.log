@@ -1,0 +1,75 @@
+check best_single_pr_auc: recomputed - stored VUS-PR max |diff| 0.00e+00, mean +0.00e+00 (n=67)
+
+######## REAL LABELS: 67 entities ########
+
+== VUS ==  oracle (best single on test) 0.495 | random detector 0.326 | Globally Best (LOO) 0.410 | GB picks {'KNN': 67}
+  method                     mean    rho       rho 95% CI >= oracle    n
+  oracle (single, test)     0.495   1.00  [+1.00,+1.00]      100%   67
+  Globally Best (LOO)       0.410   0.49  [+0.30,+0.65]       39%   67
+  random detector           0.326   0.00  [+0.00,+0.00]        0%   67
+  cma_linear_pr_auc         0.423   0.57  [+0.39,+0.77]       31%   67
+  cma_linear_ap             0.429   0.61  [+0.42,+0.80]       24%   67
+  greedy_forward_pr_auc     0.397   0.42  [+0.25,+0.61]       30%   67
+  greedy_forward            0.351   0.15  [-0.01,+0.31]       10%   67
+  best_single_pr_auc        0.373   0.28  [+0.11,+0.46]       30%   67
+  best_single               0.339   0.07  [-0.05,+0.21]       12%   67
+  uniform                   0.375   0.29  [+0.18,+0.41]        9%   67
+  zero_iter_linear          0.388   0.36  [+0.23,+0.50]       12%   67
+  random_k_subset           0.368   0.25  [+0.17,+0.34]        4%   67
+  ga_rf_pr_auc              0.375   0.39  [+0.17,+0.62]       27%   48
+  cma_linear_pr_auc - Globally Best: +0.014 [-0.032,+0.056] W/L 44/23 p=0.0061
+  cma_linear_pr_auc - oracle (single): -0.072 [-0.112,-0.035] W/L 21/46 p=0.0003
+  Holm over the five main-table comparisons (thesis tab:results-main): greedy_forward_pr_auc 0.0030, zero_iter_linear 0.0030, uniform 0.0030, best_single_pr_auc 0.0020, random_k_subset 0.0015
+  Holm over the same five plus Globally Best: greedy_forward_pr_auc 0.0041, zero_iter_linear 0.0054, uniform 0.0041, best_single_pr_auc 0.0025, random_k_subset 0.0017, globally_best 0.0061
+
+== AP ==  oracle (best single on test) 0.479 | random detector 0.305 | Globally Best (LOO) 0.365 | GB picks {'KNN': 67}
+  method                     mean    rho       rho 95% CI >= oracle    n
+  oracle (single, test)     0.479   1.00  [+1.00,+1.00]      100%   67
+  Globally Best (LOO)       0.365   0.35  [+0.11,+0.55]       22%   67
+  random detector           0.305   0.00  [+0.00,+0.00]        0%   67
+  cma_linear_pr_auc         0.409   0.60  [+0.42,+0.80]       34%   67
+  cma_linear_ap             0.410   0.61  [+0.42,+0.80]       27%   67
+  greedy_forward_pr_auc     0.390   0.49  [+0.30,+0.70]       36%   67
+  greedy_forward            0.340   0.20  [+0.02,+0.39]       12%   67
+  best_single_pr_auc        0.362   0.33  [+0.16,+0.52]       24%   67
+  best_single               0.329   0.14  [-0.02,+0.31]       12%   67
+  uniform                   0.369   0.37  [+0.24,+0.52]       12%   67
+  zero_iter_linear          0.371   0.38  [+0.24,+0.53]       16%   67
+  random_k_subset           0.358   0.30  [+0.21,+0.41]        3%   67
+  ga_rf_pr_auc              0.347   0.29  [+0.06,+0.54]       21%   48
+  cma_linear_pr_auc - Globally Best: +0.044 [-0.010,+0.097] W/L 44/23 p=0.0021
+  cma_linear_pr_auc - oracle (single): -0.069 [-0.112,-0.031] W/L 23/44 p=0.0018
+
+check proxy invariance on 018_Daphnet_id_1_HumanActivity_tr_9693_1st_20732: max |VUS diff| between two runs 0.00e+00
+
+######## PROXY LABELS (six informative modes pooled): 120 entities ########
+
+== VUS ==  oracle (best single on test) 0.525 | random detector 0.372 | Globally Best (LOO) 0.449 | GB picks {'MCD': 120}
+  method                     mean    rho       rho 95% CI >= oracle    n
+  oracle (single, test)     0.525   1.00  [+1.00,+1.00]      100%  120
+  Globally Best (LOO)       0.449   0.51  [+0.37,+0.63]       23%  120
+  random detector           0.372   0.00  [+0.00,+0.00]        0%  120
+  cma_linear                0.374   0.01  [-0.09,+0.12]        4%  120
+  greedy_forward_ap         0.382   0.07  [-0.00,+0.14]        2%  120
+  best_single_ap            0.425   0.35  [+0.28,+0.41]        0%  120
+  uniform                   0.389   0.11  [+0.01,+0.22]        6%  120
+  zero_iter_linear          0.394   0.15  [+0.03,+0.27]       10%  120
+  random_k_subset           0.379   0.05  [-0.04,+0.14]        2%  120
+  ga                        0.257  -0.75  [-0.92,-0.62]        3%  120
+  cma_linear - Globally Best: -0.075 [-0.114,-0.041] W/L 62/58 p=0.1131
+  cma_linear - oracle (single): -0.151 [-0.185,-0.120] W/L 5/115 p=0.0000
+
+== AP ==  oracle (best single on test) 0.515 | random detector 0.340 | Globally Best (LOO) 0.436 | GB picks {'MCD': 120}
+  method                     mean    rho       rho 95% CI >= oracle    n
+  oracle (single, test)     0.515   1.00  [+1.00,+1.00]      100%  120
+  Globally Best (LOO)       0.436   0.55  [+0.43,+0.66]       27%  120
+  random detector           0.340   0.00  [+0.00,+0.00]        0%  120
+  cma_linear                0.364   0.14  [+0.02,+0.26]        2%  120
+  greedy_forward_ap         0.374   0.20  [+0.10,+0.29]        2%  120
+  best_single_ap            0.416   0.44  [+0.38,+0.49]        0%  120
+  uniform                   0.375   0.20  [+0.09,+0.32]       11%  120
+  zero_iter_linear          0.366   0.15  [+0.02,+0.29]       15%  120
+  random_k_subset           0.359   0.11  [+0.00,+0.22]        9%  120
+  ga                        0.191  -0.85  [-1.00,-0.72]        4%  120
+  cma_linear - Globally Best: -0.072 [-0.113,-0.033] W/L 61/59 p=0.0626
+  cma_linear - oracle (single): -0.151 [-0.184,-0.120] W/L 3/117 p=0.0000

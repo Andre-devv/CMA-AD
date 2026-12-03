@@ -1,0 +1,2 @@
+cma_linear_ap        per seed {42: np.float64(0.365), 43: np.float64(0.378), 44: np.float64(0.372), 45: np.float64(0.367), 46: np.float64(0.388)} | five-seed mean 0.374 | seeds 43-46 0.376
+cma_linear_pr_auc    per seed {42: np.float64(0.393), 43: np.float64(0.37), 44: np.float64(0.363), 45: np.float64(0.369), 46: np.float64(0.369)} | five-seed mean 0.373 | seeds 43-46 0.368

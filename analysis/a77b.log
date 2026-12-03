@@ -1,0 +1,2 @@
+warm start without search minus cold CMA-ES (200 generations): +0.009 [-0.030,+0.050] p=0.306 (means 0.438, 0.429)
+warm start without search minus uniform average: +0.063 [+0.021,+0.106] p=0.009 (means 0.438, 0.375)

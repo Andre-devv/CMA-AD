@@ -1,0 +1,78 @@
+multi-copy entity-runs 600 entities 120 per family {'SKAB': 34, 'SMD': 28, 'TSB-AD-M': 47, 'UCR-Ind': 11}
+
+== means (VUS / PR-AUC / F1); single-mode arms pooled over six informative modes ==
+  multi-copy CMA-ES              0.396 / 0.385 / 0.310
+  CMA-ES single-mode (6 modes)   0.374 / 0.364 / 0.296
+  CMA-ES single-mode (5 copy modes) 0.372 / 0.361 / 0.298
+  CMA-ES random control          0.391 / 0.375 / 0.219
+  uniform                        0.389 / 0.375 / 0.298
+  zero-iteration                 0.394 / 0.366 / 0.302
+  best single, AP (6 modes)      0.425 / 0.416 / 0.294
+  greedy forward, AP (6 modes)   0.382 / 0.374 / 0.293
+
+== multi-copy minus comparator, Holm over the six comparators ==
+  [vus]
+    - uniform                            +0.007 [-0.004,+0.017] W/L 67/53 p=0.0912 Holm 0.365
+    - zero-iteration                     +0.001 [-0.011,+0.014] W/L 62/58 p=0.9145 Holm 1.000
+    - CMA-ES single-mode (5 copy modes)  +0.024 [+0.013,+0.036] W/L 66/54 p=0.0061 Holm 0.030
+    - CMA-ES random control              +0.005 [-0.001,+0.012] W/L 60/59 p=0.4658 Holm 1.000
+    - best single (AP)                   -0.029 [-0.049,-0.012] W/L 63/57 p=0.3846 Holm 1.000
+    - greedy forward (AP)                +0.014 [+0.006,+0.021] W/L 68/52 p=0.0050 Holm 0.030
+  [ap]
+    - uniform                            +0.010 [-0.002,+0.022] W/L 64/56 p=0.2439 Holm 0.488
+    - zero-iteration                     +0.019 [+0.001,+0.038] W/L 65/55 p=0.1432 Holm 0.430
+    - CMA-ES single-mode (5 copy modes)  +0.024 [+0.012,+0.036] W/L 67/53 p=0.0018 Holm 0.011
+    - CMA-ES random control              +0.010 [+0.003,+0.017] W/L 64/55 p=0.0612 Holm 0.245
+    - best single (AP)                   -0.031 [-0.053,-0.011] W/L 63/57 p=0.4367 Holm 0.488
+    - greedy forward (AP)                +0.011 [+0.001,+0.020] W/L 67/53 p=0.0086 Holm 0.043
+  [f1]
+    - uniform                            +0.013 [-0.000,+0.026] W/L 63/57 p=0.0754 Holm 0.226
+    - zero-iteration                     +0.008 [-0.006,+0.023] W/L 52/68 p=0.8751 Holm 0.875
+    - CMA-ES single-mode (5 copy modes)  +0.013 [-0.001,+0.027] W/L 57/63 p=0.1843 Holm 0.369
+    - CMA-ES random control              +0.092 [+0.068,+0.117] W/L 77/15 p=0.0000 Holm 0.000
+    - best single (AP)                   +0.017 [+0.000,+0.033] W/L 64/56 p=0.0546 Holm 0.218
+    - greedy forward (AP)                +0.018 [+0.005,+0.031] W/L 61/59 p=0.0301 Holm 0.151
+
+  multi-copy vs each single copy mode (VUS):
+    - scale       +0.028 [+0.015,+0.042] p=0.0021
+    - noise       +0.027 [+0.014,+0.041] p=0.0076
+    - cutoff      +0.011 [+0.002,+0.020] p=0.1288
+    - contextual  +0.029 [+0.014,+0.045] p=0.0121
+    - speedup     +0.025 [+0.014,+0.037] p=0.0008
+
+== per family (VUS), Holm over 4 families ==
+  MC - uniform                  SKAB      n=34 +0.043 W/L 27/7 Holm 0.000
+  MC - uniform                  SMD       n=28 -0.030 W/L 8/20 Holm 0.095
+  MC - uniform                  TSB-AD-M  n=47 +0.004 W/L 29/18 Holm 0.892
+  MC - uniform                  UCR-Ind   n=11 -0.000 W/L 3/8 Holm 0.892
+  MC - CMA-ES single-mode (5)   SKAB      n=34 +0.085 W/L 29/5 Holm 0.000
+  MC - CMA-ES single-mode (5)   SMD       n=28 -0.001 W/L 14/14 Holm 1.000
+  MC - CMA-ES single-mode (5)   TSB-AD-M  n=47 +0.001 W/L 19/28 Holm 1.000
+  MC - CMA-ES single-mode (5)   UCR-Ind   n=11 -0.001 W/L 4/7 Holm 1.000
+
+== which copy sets the minimum (final candidate, per entity-run) ==
+  n=600 {'speedup': '54%', 'cutoff': '26%', 'noise': '11%', 'scale': '5%', 'contextual': '4%'}
+
+== weights: effective number of detectors, seed consistency of the top detector ==
+  multi-copy                   n_eff 2.24 | share of seeds agreeing on top detector 0.81 | entities with same top in all seeds 50%
+  single-mode (5 copy modes)   n_eff 2.37 | share of seeds agreeing on top detector 0.63 | entities with same top in all seeds 4%
+  SKAB      multi-copy top detector share {'MCD': 1.0}
+  SMD       multi-copy top detector share {'MCD': 0.4, 'AE': 0.31, 'RM': 0.09}
+  TSB-AD-M  multi-copy top detector share {'LODA': 0.26, 'LOF': 0.25, 'MCD': 0.14}
+  UCR-Ind   multi-copy top detector share {'LOF': 0.82, 'KNN': 0.05, 'CBLOF': 0.05}
+
+== chain: weights vs real test quality (Spearman over ten detectors, mean per entity) ==
+  cma_linear     w~real +0.05 [+0.01,+0.09] n=120 | weight on 3 best (real) 38% | on worse half 45% | chance 30%
+  cma_multicopy  w~real +0.08 [+0.04,+0.12] n=120 | weight on 3 best (real) 44% | on worse half 38% | chance 30%
+
+== gap closure rho (a64 detector quality; random detector = pool mean, oracle = best single detector on test) ==
+  [vus] multi-copy CMA-ES              rho +0.16 [+0.08,+0.24]
+  [vus] CMA-ES single-mode (6 modes)   rho +0.01 [-0.09,+0.12]
+  [ap] multi-copy CMA-ES              rho +0.26 [+0.17,+0.35]
+  [ap] CMA-ES single-mode (6 modes)   rho +0.14 [+0.02,+0.26]
+
+== per family: detector best on the real test anomalies (a64 VUS-PR per detector) vs the multi-copy main detector ==
+  SKAB      n=34 real best {'MCD': 19, 'KNN': 7, 'LOF': 4} | multi-copy main MCD in 100% of runs, its mean real rank 2.3 of 10
+  SMD       n=28 real best {'AE': 8, 'MCD': 8, 'CBLOF': 4} | multi-copy main MCD in 40% of runs, its mean real rank 3.9 of 10
+  TSB-AD-M  n=47 real best {'KNN': 13, 'HBOS': 12, 'LOF': 6} | multi-copy main LODA in 26% of runs, its mean real rank 7.3 of 10
+  UCR-Ind   n=11 real best {'KNN': 5, 'RNN': 2, 'CBLOF': 2} | multi-copy main LOF in 82% of runs, its mean real rank 4.6 of 10

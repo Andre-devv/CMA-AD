@@ -1,0 +1,22 @@
+== (1) minus uniform per mode (VUS-PR, 120 entities), Holm over six modes ==
+  best_single_pr_auc   spike       0.387 minus uniform -0.001 [-0.020, +0.018] W/L 52/68 p=0.36 Holm=1
+  best_single_pr_auc   scale       0.402 minus uniform +0.013 [-0.006, +0.034] W/L 60/60 p=0.65 Holm=1
+  best_single_pr_auc   noise       0.358 minus uniform -0.031 [-0.049, -0.013] W/L 45/75 p=0.0004 Holm=0.0024
+  best_single_pr_auc   cutoff      0.383 minus uniform -0.006 [-0.021, +0.007] W/L 59/61 p=0.45 Holm=1
+  best_single_pr_auc   contextual  0.403 minus uniform +0.014 [-0.006, +0.035] W/L 58/62 p=0.9 Holm=1
+  best_single_pr_auc   speedup     0.361 minus uniform -0.028 [-0.044, -0.013] W/L 49/71 p=0.0016 Holm=0.0078
+  cma_linear_pr_auc    spike       0.381 minus uniform -0.008 [-0.017, +0.002] W/L 56/64 p=0.27 Holm=0.54
+  cma_linear_pr_auc    scale       0.369 minus uniform -0.020 [-0.033, -0.007] W/L 54/66 p=0.013 Holm=0.039
+  cma_linear_pr_auc    noise       0.369 minus uniform -0.020 [-0.034, -0.007] W/L 53/67 p=0.0081 Holm=0.032
+  cma_linear_pr_auc    cutoff      0.369 minus uniform -0.020 [-0.032, -0.008] W/L 50/70 p=0.0047 Holm=0.024
+  cma_linear_pr_auc    contextual  0.367 minus uniform -0.023 [-0.035, -0.010] W/L 51/69 p=0.0016 Holm=0.0095
+  cma_linear_pr_auc    speedup     0.382 minus uniform -0.007 [-0.021, +0.007] W/L 61/59 p=0.51 Holm=0.54
+
+runs 3600 entities 120
+== (2) per mode: injected-vs-real detector agreement and the detector best single picks (entity means) ==
+  spike       rho +0.20 [+0.13,+0.27] | pick is test-best 15% top-3 37% (chance 10%/30%) | picked real AP 0.368 vs median detector 0.328 | most picked {'LOF': 0.31, 'RNN': 0.21, 'MCD': 0.16}
+  scale       rho +0.20 [+0.14,+0.25] | pick is test-best 14% top-3 42% (chance 10%/30%) | picked real AP 0.374 vs median detector 0.328 | most picked {'MCD': 0.3, 'AUTOENCODER': 0.23, 'LOF': 0.18}
+  noise       rho +0.09 [+0.05,+0.14] | pick is test-best 20% top-3 40% (chance 10%/30%) | picked real AP 0.353 vs median detector 0.328 | most picked {'KNN': 0.31, 'AUTOENCODER': 0.2, 'MCD': 0.15}
+  cutoff      rho +0.11 [+0.06,+0.15] | pick is test-best 20% top-3 41% (chance 10%/30%) | picked real AP 0.366 vs median detector 0.328 | most picked {'KNN': 0.26, 'AUTOENCODER': 0.23, 'MCD': 0.18}
+  contextual  rho +0.17 [+0.12,+0.21] | pick is test-best 18% top-3 46% (chance 10%/30%) | picked real AP 0.387 vs median detector 0.328 | most picked {'MCD': 0.26, 'AUTOENCODER': 0.22, 'LOF': 0.18}
+  speedup     rho +0.03 [-0.01,+0.07] | pick is test-best 18% top-3 35% (chance 10%/30%) | picked real AP 0.318 vs median detector 0.328 | most picked {'KNN': 0.45, 'MCD': 0.16, 'HBOS': 0.11}

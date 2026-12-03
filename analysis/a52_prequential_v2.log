@@ -1,0 +1,43 @@
+static greedy reproduces stored greedy weights: max abs diff 0.0000 on 79% of series exact
+
+== 5 blocks == series with at least one re-fit: 58 | mean re-fits 3.0
+PR-AUC: uniform 0.369 | CMA-ES static 0.411 | greedy static 0.394 | cumulative 0.404 | past test only 0.402 | latest anomaly blocks 0.400
+per-block PR-AUC (blocks with anomalies): static 0.483 | cumulative 0.475 | past test only 0.468 | latest 0.469 | n=67
+VUS-PR:                                 greedy static 0.398 | cumulative 0.407 | past test only 0.401 | latest anomaly blocks 0.398
+  cumul   minus static, vus: +0.010 CI[-0.001,+0.023] p=0.943 W/L 19/22
+  cumul   minus static, ap: +0.009 CI[-0.004,+0.026] p=0.933 W/L 20/21
+  cumul   minus static, pb: -0.008 CI[-0.025,+0.005] p=0.694 W/L 13/13
+  recent  minus static, vus: +0.004 CI[-0.008,+0.017] p=0.760 W/L 26/27
+  recent  minus static, ap: +0.008 CI[-0.012,+0.032] p=0.649 W/L 22/30
+  recent  minus static, pb: -0.015 CI[-0.036,+0.003] p=0.105 W/L 15/22
+  last    minus static, vus: +0.001 CI[-0.010,+0.013] p=0.821 W/L 28/27
+  last    minus static, ap: +0.005 CI[-0.013,+0.029] p=0.467 W/L 23/31
+  last    minus static, pb: -0.014 CI[-0.033,+0.005] p=0.100 W/L 15/24
+
+== 10 blocks == series with at least one re-fit: 62 | mean re-fits 6.8
+PR-AUC: uniform 0.369 | CMA-ES static 0.411 | greedy static 0.402 | cumulative 0.406 | past test only 0.420 | latest anomaly blocks 0.413
+per-block PR-AUC (blocks with anomalies): static 0.524 | cumulative 0.518 | past test only 0.511 | latest 0.519 | n=67
+VUS-PR:                                 greedy static 0.408 | cumulative 0.412 | past test only 0.422 | latest anomaly blocks 0.414
+  cumul   minus static, vus: +0.004 CI[-0.013,+0.020] p=0.788 W/L 19/25
+  cumul   minus static, ap: +0.004 CI[-0.014,+0.023] p=0.552 W/L 19/25
+  cumul   minus static, pb: -0.006 CI[-0.022,+0.007] p=0.631 W/L 13/14
+  recent  minus static, vus: +0.014 CI[-0.011,+0.042] p=0.538 W/L 29/28
+  recent  minus static, ap: +0.018 CI[-0.013,+0.052] p=0.659 W/L 27/30
+  recent  minus static, pb: -0.013 CI[-0.032,+0.004] p=0.387 W/L 18/21
+  last    minus static, vus: +0.007 CI[-0.016,+0.029] p=0.645 W/L 29/30
+  last    minus static, ap: +0.011 CI[-0.017,+0.041] p=0.792 W/L 25/34
+  last    minus static, pb: -0.005 CI[-0.026,+0.015] p=0.488 W/L 18/23
+
+== 20 blocks == series with at least one re-fit: 62 | mean re-fits 14.1
+PR-AUC: uniform 0.369 | CMA-ES static 0.411 | greedy static 0.405 | cumulative 0.417 | past test only 0.430 | latest anomaly blocks 0.406
+per-block PR-AUC (blocks with anomalies): static 0.577 | cumulative 0.576 | past test only 0.565 | latest 0.571 | n=67
+VUS-PR:                                 greedy static 0.409 | cumulative 0.422 | past test only 0.428 | latest anomaly blocks 0.420
+  cumul   minus static, vus: +0.013 CI[-0.006,+0.033] p=0.267 W/L 26/21
+  cumul   minus static, ap: +0.013 CI[-0.009,+0.035] p=0.315 W/L 25/22
+  cumul   minus static, pb: -0.001 CI[-0.014,+0.010] p=0.644 W/L 17/13
+  recent  minus static, vus: +0.019 CI[-0.011,+0.052] p=0.369 W/L 32/27
+  recent  minus static, ap: +0.025 CI[-0.011,+0.064] p=0.538 W/L 30/28
+  recent  minus static, pb: -0.012 CI[-0.027,+0.002] p=0.085 W/L 18/27
+  last    minus static, vus: +0.011 CI[-0.017,+0.041] p=0.969 W/L 29/33
+  last    minus static, ap: +0.001 CI[-0.031,+0.035] p=0.293 W/L 25/36
+  last    minus static, pb: -0.006 CI[-0.024,+0.011] p=0.107 W/L 17/31

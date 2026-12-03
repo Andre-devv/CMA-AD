@@ -1,0 +1,18 @@
+shared entities 47
+
+== (1) CMA-ES minus uniform on the shared entities (VUS-PR) ==
+  injected labels, AP surrogate (proxy study)          mean +0.003 [-0.007,+0.014] p=0.6954 wins/losses 28/19
+  real labels, AP surrogate                            mean +0.044 [+0.022,+0.068] p=0.0004 wins/losses 32/15
+  real labels, exact PR-AUC                            mean +0.043 [+0.020,+0.070] p=0.0017 wins/losses 32/15
+  mean VUS-PR on shared entities: proxy CMA 0.324 uniform 0.321 | real(AP) CMA 0.398 uniform 0.354
+  gain real(AP) minus gain proxy: +0.040 [+0.016,+0.067] p=0.0038
+  CMA-ES minus best_single: proxy +0.034 | real (AP) +0.016
+  CMA-ES minus greedy_forward: proxy +0.028 | real (AP) +0.008
+
+== (2) each method at its own best objective, 67 real-label entities (VUS-PR) ==
+  cma_linear_range_pr_auc - greedy_forward_ap: +0.011 [-0.006,+0.029] p=0.0436 (means 0.432, 0.421)
+  cma_linear_range_pr_auc - best_single_ap: +0.041 [+0.014,+0.071] p=0.0002 (means 0.432, 0.392)
+  cma_linear_ap - greedy_forward_ap: +0.008 [-0.003,+0.020] p=0.1813 (means 0.429, 0.421)
+
+== (3) wadi-02: autoencoder weight over the five CMA-ES seeds (exact PR-AUC) ==
+  AE weights by seed [0.014 0.02  0.019 0.014 0.501] | median 0.019, lower quartile 0.014, upper quartile 0.020

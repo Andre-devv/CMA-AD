@@ -1,0 +1,55 @@
+entity-runs 5880 of 5880
+
+== realized injected share of training points (mean over entity-runs, informative modes) ==
+arm
+x0.1       0.0573
+x0.3       0.0631
+x0.5       0.0766
+x1         0.1117
+x2         0.2173
+x3.5       0.3672
+matched    0.1522
+
+== reproducibility: 10 % arm vs HOLDMO seed 42: 840 pairs, max |diff VUS-PR| 0.00e+00 ==
+
+== VUS-PR by injection rate, six modes pooled (120 entities); uniform 0.389 ==
+  1 %      VUS 0.382 | minus uniform -0.007 [-0.021,+0.007] p=0.6374 | minus 10 % -0.011 [-0.018,-0.005] pHolm=0.011 | random-mode control 0.342
+  3 %      VUS 0.387 | minus uniform -0.002 [-0.016,+0.011] p=0.8157 | minus 10 % -0.006 [-0.013,-0.000] pHolm=0.553 | random-mode control 0.334
+  5 %      VUS 0.389 | minus uniform +0.000 [-0.013,+0.012] p=0.9332 | minus 10 % -0.004 [-0.009,+0.000] pHolm=0.037 | random-mode control 0.350
+  10 %     VUS 0.393 | minus uniform +0.004 [-0.008,+0.016] p=0.5417 | random-mode control 0.349
+  20 %     VUS 0.395 | minus uniform +0.007 [-0.005,+0.018] p=0.2355 | minus 10 % +0.002 [-0.004,+0.008] pHolm=0.702 | random-mode control 0.366
+  35 %     VUS 0.388 | minus uniform -0.001 [-0.013,+0.011] p=0.6505 | minus 10 % -0.006 [-0.012,+0.001] pHolm=0.553 | random-mode control 0.350
+  matched  VUS 0.384 | minus uniform -0.005 [-0.019,+0.008] p=0.6543 | minus 10 % -0.009 [-0.017,-0.002] pHolm=0.239 | random-mode control 0.364
+
+== by dataset: CMA-ES minus uniform per rate ==
+  SKAB      (n=34) 1 %: +0.023 3 %: +0.038 5 %: +0.039 10 %: +0.040 20 %: +0.047 35 %: +0.015 matched: +0.027
+  SMD       (n=28) 1 %: -0.059 3 %: -0.058 5 %: -0.052 10 %: -0.035 20 %: -0.029 35 %: -0.030 matched: -0.058
+  UCR-Ind   (n=11) 1 %: +0.001 3 %: +0.001 5 %: +0.001 10 %: -0.000 20 %: -0.000 35 %: -0.001 matched: +0.001
+  TSB-AD-M  (n=47) 1 %: +0.001 3 %: +0.001 5 %: +0.003 10 %: +0.003 20 %: +0.000 35 %: +0.004 matched: +0.002
+
+== realized injected share per mode (mean over entities) ==
+arm          x0.1   x0.3   x0.5     x1     x2   x3.5  matched
+mode                                                         
+contextual  0.067  0.069  0.080  0.110  0.220  0.362    0.154
+cutoff      0.067  0.071  0.084  0.115  0.210  0.372    0.155
+noise       0.067  0.070  0.082  0.114  0.233  0.363    0.167
+random      0.010  0.030  0.050  0.100  0.200  0.350    0.125
+scale       0.067  0.069  0.081  0.115  0.220  0.378    0.156
+speedup     0.067  0.069  0.081  0.115  0.220  0.378    0.156
+spike       0.011  0.031  0.052  0.101  0.201  0.351    0.125
+
+== realized share at target 1 %, by dataset and mode ==
+mode      contextual  cutoff  noise  random  scale  speedup  spike
+ds                                                                
+SKAB           0.102   0.102  0.102   0.011  0.102    0.102  0.011
+SMD            0.038   0.038  0.038   0.010  0.038    0.038  0.011
+TSB-AD-M       0.058   0.058  0.058   0.010  0.058    0.058  0.011
+UCR-Ind        0.067   0.067  0.067   0.010  0.067    0.067  0.012
+
+== median real test anomaly rate per dataset (basis of the matched arm; from the 10 % arm, anomaly_rate_test) ==
+ds
+SKAB        0.356522
+SMD         0.039654
+TSB-AD-M    0.035320
+UCR-Ind     0.006700
+all entities median 0.0506 mean 0.1362

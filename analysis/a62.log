@@ -1,0 +1,2 @@
+ga_rf_pr_auc: fitted 48 | failed 19 | failed with one training event 16 | failed entities with an admissible cut 0 | fitted entities without one 1
+ga_rf_ap: fitted 48 | failed 19 | failed with one training event 16 | failed entities with an admissible cut 0 | fitted entities without one 1

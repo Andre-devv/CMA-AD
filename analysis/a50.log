@@ -1,0 +1,88 @@
+entity-runs 46163 entities 120
+per family: entities, median train (held-out half) and test length, test anomaly rate:
+           n     ntr      nte   rate
+ds                                  
+SKAB      34   471.0    115.0  0.357
+SMD       28  1186.0   2371.0  0.040
+TSB-AD-M  47  1416.0  15001.0  0.035
+UCR-Ind   11   801.0   1594.0  0.007
+
+== main table (pooled over six real modes; random control separately) ==
+  cma_linear         VUS 0.374 PR 0.364 F1 0.296 | random-label VUS 0.391
+  cma_threshold      VUS 0.375 PR 0.365 F1 0.299 | random-label VUS 0.389 | CMA - it -0.001 [-0.004,+0.002] p=0.6411
+  cma_linear_cap     VUS 0.380 PR 0.369 F1 0.303 | random-label VUS 0.394 | CMA - it -0.007 [-0.011,-0.002] p=0.0092
+  zero_iter_linear   VUS 0.394 PR 0.366 F1 0.302 | random-label VUS 0.395 | CMA - it -0.021 [-0.031,-0.010] p=0.0005
+  uniform            VUS 0.389 PR 0.375 F1 0.298 | random-label VUS 0.389 | CMA - it -0.015 [-0.026,-0.005] p=0.0082
+  random_k_subset    VUS 0.379 PR 0.359 F1 0.302 | random-label VUS 0.379 | CMA - it -0.005 [-0.014,+0.004] p=0.3593
+  greedy_forward     VUS 0.363 PR 0.347 F1 0.314 | random-label VUS 0.358 | CMA - it +0.011 [-0.000,+0.022] p=0.1155
+  best_single        VUS 0.362 PR 0.341 F1 0.309 | random-label VUS 0.342 | CMA - it +0.012 [-0.003,+0.027] p=0.0483
+  ga                 VUS 0.257 PR 0.191 F1 0.160 | random-label VUS 0.251 | CMA - it +0.117 [+0.090,+0.145] p=0.0000
+  Holm CMA - zero_iter_linear: 0.0026
+  Holm CMA - uniform: 0.0329
+  Holm CMA - random_k_subset: 0.3593
+  Holm CMA - greedy_forward: 0.2310
+  Holm CMA - best_single: 0.1449
+  Holm CMA - ga: 0.0000
+  PR-AUC CMA - uniform: -0.011 [-0.022,+0.001] p=0.0419
+  PR-AUC CMA - best_single: +0.023 [+0.006,+0.040] p=0.0058
+  F1 CMA - uniform: -0.002 [-0.012,+0.008] p=0.7061
+  F1 CMA - best_single: -0.013 [-0.024,-0.002] p=0.0802
+
+== knob 1 (pooled real modes, VUS) ==
+  cma_threshold - cma_linear: +0.001 [-0.002,+0.004] p=0.6411
+  cma_linear_cap - cma_linear: +0.007 [+0.002,+0.011] p=0.0092
+  zero_iter_linear - cma_linear: +0.021 [+0.010,+0.031] p=0.0005
+  cma_linear real modes - random control: VUS -0.017 [-0.027,-0.007] p=0.0305 | PR -0.011 p=0.0529
+  greedy_forward real modes - random control: VUS +0.005 [-0.003,+0.013] p=0.0230 | PR +0.021 p=0.0003
+  best_single real modes - random control: VUS +0.020 [+0.010,+0.030] p=0.0001 | PR +0.034 p=0.0000
+  ga real modes - random control: VUS +0.006 [-0.005,+0.018] p=0.1791 | PR +0.007 p=0.0863
+
+== by mode (VUS): CMA, best single, CMA - uniform, CMA - zero-iter, CMA - random control; Holm over modes ==
+  random      CMA 0.391 best single 0.342 | -uniform +0.001 | -zero-iter -0.004
+  spike       CMA 0.384 best single 0.355 | -uniform -0.004 (Holm 1.000) | -zero-iter -0.010 (Holm 0.998) | -random -0.006 (Holm 0.547)
+  scale       CMA 0.367 best single 0.363 | -uniform -0.022 (Holm 0.017) | -zero-iter -0.027 (Holm 0.001) | -random -0.023 (Holm 0.079)
+  noise       CMA 0.369 best single 0.354 | -uniform -0.020 (Holm 0.017) | -zero-iter -0.026 (Holm 0.001) | -random -0.022 (Holm 0.056)
+  cutoff      CMA 0.385 best single 0.363 | -uniform -0.004 (Holm 1.000) | -zero-iter -0.009 (Holm 0.451) | -random -0.005 (Holm 0.848)
+  contextual  CMA 0.367 best single 0.377 | -uniform -0.023 (Holm 0.081) | -zero-iter -0.028 (Holm 0.002) | -random -0.024 (Holm 0.079)
+  speedup     CMA 0.371 best single 0.357 | -uniform -0.018 (Holm 0.017) | -zero-iter -0.024 (Holm 0.001) | -random -0.020 (Holm 0.012)
+
+== chain: rank correlations over the ten detectors, per run, mean per entity ==
+  weights ~ injected quality   +0.38 [+0.36,+0.39] n=120
+  injected ~ real quality      +0.13 [+0.10,+0.17] n=120
+  weights ~ real quality       +0.05 [+0.01,+0.10] n=120
+  weight on 3 best on injected 61% | on 3 best on real 38% | on worse half (real) 44% | chance 30%
+  by mode w~inj: {'contextual': 0.39, 'cutoff': 0.37, 'noise': 0.4, 'random': 0.13, 'scale': 0.35, 'speedup': 0.36, 'spike': 0.39}
+  by mode inj~real: {'contextual': 0.17, 'cutoff': 0.11, 'noise': 0.09, 'random': -0.02, 'scale': 0.2, 'speedup': 0.03, 'spike': 0.2}
+
+== per family (pooled real modes, VUS), Holm over 4 families ==
+  CMA - uniform      SKAB      n=34 -0.035 W/L 10/24 Holm 0.008
+  CMA - uniform      SMD       n=28 -0.029 W/L 9/19 Holm 0.121
+  CMA - uniform      TSB-AD-M  n=47 +0.003 W/L 28/19 Holm 1.000
+  CMA - uniform      UCR-Ind   n=11 +0.001 W/L 6/5 Holm 1.000
+  CMA - best_single  SKAB      n=34 -0.051 W/L 10/24 Holm 0.018
+  CMA - best_single  SMD       n=28 +0.056 W/L 24/4 Holm 0.000
+  CMA - best_single  TSB-AD-M  n=47 +0.034 W/L 33/14 Holm 0.005
+  CMA - best_single  UCR-Ind   n=11 +0.001 W/L 7/4 Holm 0.520
+
+== SKAB: per-detector test quality (AP / anomaly rate) and CMA weight; injected quality ==
+       real lift  below random share  CMA weight  injected AP rank
+LOF         1.82                0.06        0.02               3.0
+KNN         1.08                0.74        0.30               5.0
+CBLOF       1.82                0.06        0.01               1.0
+IFOR        1.09                0.26        0.06               8.0
+RM          1.29                0.12        0.06              10.0
+RNN         1.13                0.24        0.05               9.0
+AE          1.88                0.06        0.08               2.0
+HBOS        1.08                0.18        0.09               7.0
+LODA        1.00                0.50        0.14               6.0
+MCD         2.06                0.03        0.21               4.0
+  SKAB rho(weight on LOF, CMA - uniform) +0.03 p=0.879
+  SKAB rho(weight on KNN, CMA - uniform) +0.03 p=0.875
+  SKAB rho(weight on CBLOF, CMA - uniform) +0.02 p=0.901
+  SKAB rho(weight on IFOR, CMA - uniform) +0.01 p=0.969
+  SKAB rho(weight on RM, CMA - uniform) -0.10 p=0.584
+  SKAB rho(weight on RNN, CMA - uniform) +0.08 p=0.668
+  SKAB rho(weight on AE, CMA - uniform) +0.14 p=0.427
+  SKAB rho(weight on HBOS, CMA - uniform) -0.13 p=0.447
+  SKAB rho(weight on LODA, CMA - uniform) -0.02 p=0.898
+  SKAB rho(weight on MCD, CMA - uniform) -0.03 p=0.869

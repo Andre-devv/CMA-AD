@@ -1,0 +1,37 @@
+# file | start marker | end marker | logs
+# Plan of 2026-11-20 after the restructuring (no 05_experimental_setup.tex; results chapter reordered: real labels first).
+# Expected misses (not results): layout widths in 01_introduction (1.4, 1.2); software versions (3.11, 4.4, 2.5) and the cap arithmetic (1.5) in the setup;
+# the speed-up factor 2.5 of the injection table; '95 %' of interval captions; 6.5e5 (log prints 6.5e+05); step size 0.2 in tab:app-warm.
+# Not checked: Methodology parameters (design constants) and the constructed Worked Example (Section 4.3, no experiment).
+chapters/abstract.tex |  |  | a48.log,a50.log,a54.log,a49.log,a57.log,a81.log
+chapters/abstract_de.tex |  |  | a48.log,a50.log,a54.log,a49.log,a57.log,a81.log
+chapters/01_introduction.tex |  |  | a48.log,a50.log,a54.log,a49.log,a57.log,a81.log,a63.log,a64.log
+chapters/03_problem_definition.tex |  |  | a48.log,a50.log,a81.log,a64.log
+chapters/06_results.tex | \chapter{Experiments and Results} | \section{With Real Labels | a48.log,a50.log,a58.log,a63.log,a64.log,a66.log,a81.log,a91.log,a92.log,a62.log
+chapters/06_results.tex | \section{With Real Labels | \subsection{Transfer and the Number | a48.log,a64.log,a63.log,a53.log,a56.log,a52.log,case_study.log,a79.log,a80.log,a62.log,a86.log,a68.log,a68b.log
+chapters/06_results.tex | \subsection{Transfer and the Number | \section{CMA-ES Is Fast | a51_transfer_diag_v2.log,a48.log,a68.log,a68b.log
+chapters/06_results.tex | \section{CMA-ES Is Fast | \section{The Weights Are Readable | a48.log,a57.log,a88_summary.log,a77.log,a77b.log
+chapters/06_results.tex | \section{The Weights Are Readable | \section{Injected Labels Do Not Beat | a48.log,a57.log,a89.log,a72.log,a61.log,a77.log,a49.log
+chapters/06_results.tex | \section{Injected Labels Do Not Beat | \section{Why the Injected Labels | a50.log,a54.log,a63.log,a64.log,a82.log,a81.log,a86.log,a90.log
+chapters/06_results.tex | \section{Why the Injected Labels | \section{Real Labels Bring | a50.log,a54.log,a55.log,a43.log,a63.log,a64.log,a82.log,a81.log,a70.log,a85.log,a65.log
+chapters/06_results.tex | \section{Real Labels Bring | \section{The Fitness Function Matters | a49.log,a48.log,a52_prequential_v2.log,a51_transfer_diag_v2.log
+chapters/06_results.tex | \section{The Fitness Function Matters |  | a48.log,a52.log,a49.log,a13.log,a66.log,a53_labelfree_v2.log,a54_cross_series_v2.log,a75.log,a76.log
+chapters/07_discussion.tex |  |  | a48.log,a50.log,a49.log,a52.log,a54.log,a59.log,a60.log,a63.log,a64.log,a81.log,a51_transfer_diag_v2.log,a89.log,a72.log
+chapters/A_appendix.tex | \section{Overview of the Tested | \section{Multi-Copy Input} | a48.log
+chapters/A_appendix.tex | \section{Multi-Copy Input} | \section{Label-Free Signals | a63.log
+chapters/A_appendix.tex | \section{Label-Free Signals | \section{Output Blend | a53_labelfree_v2.log
+chapters/A_appendix.tex | \section{Output Blend | \section{Injection Rate} | a69.log
+chapters/A_appendix.tex | \section{Injection Rate} | \section{GA-Ens Meta-Learners} | a90.log,a102.log
+chapters/A_appendix.tex | \section{GA-Ens Meta-Learners} | \section{The Oracle Ensemble} | a48.log
+chapters/A_appendix.tex | \section{The Oracle Ensemble} | \section{Strength of the L1 | a49.log,a61.log,a48.log
+chapters/A_appendix.tex | \section{Strength of the L1 | \section{Target Size and Weight Cap} | a75.log
+chapters/A_appendix.tex | \section{Target Size and Weight Cap} | \section{Warm Start} | a76.log
+chapters/A_appendix.tex | \section{Warm Start} | \section{Detailed Results} | a77.log,a77b.log
+chapters/A_appendix.tex | \section{Detailed Results} | \label{tab:results-events} | a48.log,a79.log
+chapters/A_appendix.tex | \label{tab:results-events} | \label{tab:app-memory} | a51_transfer_diag_v2.log,a68.log,a68b.log
+chapters/A_appendix.tex | \label{tab:app-memory} | \label{tab:results-modes} | a88_summary.log,a100.log,a82.log
+chapters/A_appendix.tex | \label{tab:results-modes} | \label{tab:results-ceiling-splits} | a82.log,a49.log
+chapters/A_appendix.tex | \label{tab:results-ceiling-splits} | \label{tab:results-reopt} | a49.log,a100.log
+chapters/A_appendix.tex | \label{tab:results-reopt} | \label{tab:results-ablation} | a52_prequential_v2.log
+chapters/A_appendix.tex | \label{tab:results-ablation} | \label{tab:results-objective-behavior} | a48.log,a52.log
+chapters/A_appendix.tex | \label{tab:results-objective-behavior} |  | a52.log,a66.log,a48.log

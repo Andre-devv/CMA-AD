@@ -1,0 +1,29 @@
+sources: {'TSB:MITDB': np.int64(8), 'TSB:SMD': np.int64(8), 'TSB:GHL': np.int64(8), 'TSB:Exathlon': np.int64(8), 'TSB:SVDB': np.int64(8), 'SWAT': np.int64(8), 'TSB:CATSv2': np.int64(6), 'WADI': np.int64(5), 'TSB:LTDB': np.int64(3), 'TSB:SWaT': np.int64(2), 'TSB:Daphnet': np.int64(1), 'TSB:PSM': np.int64(1), 'TSB:GECCO': np.int64(1)}
+
+== series with at least one other series from the same source (n=64) ==
+signal                                 rho with own test quality    top-3 hit   PR-AUC of pick
+own training labels                    +0.45 [+0.35,+0.55] n=64        61%      0.357
+other series, same source              +0.49 [+0.42,+0.56] n=64        58%      0.384
+other series, all sources              +0.18 [+0.09,+0.27] n=64        33%      0.330
+other series, different sources only   +0.10 [+0.02,+0.19] n=64        16%      0.295
+own labels + same source               +0.52 [+0.44,+0.60] n=64        66%      0.398
+(uniform average 0.366 | best detector, oracle 0.472)
+
+== TSB-AD-M only, independent series (n=51) ==
+signal                                 rho with own test quality    top-3 hit   PR-AUC of pick
+own training labels                    +0.51 [+0.39,+0.62] n=51        71%      0.371
+other series, same source              +0.49 [+0.41,+0.58] n=51        55%      0.351
+other series, all sources              +0.16 [+0.06,+0.27] n=51        33%      0.325
+other series, different sources only   +0.10 [-0.00,+0.20] n=51        12%      0.281
+own labels + same source               +0.54 [+0.44,+0.63] n=51        67%      0.368
+(uniform average 0.369 | best detector, oracle 0.424)
+
+same source minus own labels (rho): +0.04 CI[-0.05,+0.13] p=0.712
+combined minus own labels (rho): +0.07 CI[+0.03,+0.11] p=0.020
+other series, same source minus own labels (PR-AUC of pick): +0.027 CI[-0.011,+0.072] p=0.837 W/L 18/25
+own labels + same source minus own labels (PR-AUC of pick): +0.041 CI[+0.002,+0.088] p=0.156 W/L 15/12
+
+by number of other same-source series:
+  1-2  n=5   rho +0.48 | top-3 60% | pick 0.319
+  3-6  n=11  rho +0.42 | top-3 55% | pick 0.309
+  7+   n=48  rho +0.51 | top-3 58% | pick 0.408

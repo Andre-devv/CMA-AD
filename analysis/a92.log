@@ -1,0 +1,22 @@
+{'ds': 'SKAB', 'entity': 'other-11', 'n_ds': 67, 'pr_auc_ds': 0.0005, 'ap_ds': 0.0, 'profiled_sigmoid_f1_ds': 0.0001, 'win_ds': 3, 'vus_ds': 0.0409, 'n_raw': 665, 'pr_auc_raw': 0.0005, 'ap_raw': 0.0003, 'profiled_sigmoid_f1_raw': 0.0013, 'win_raw': 13, 'vus_raw': 0.1653}
+{'ds': 'SMD', 'entity': 'machine-3-4', 'n_ds': 2369, 'pr_auc_ds': 0.0007, 'ap_ds': 0.0005, 'profiled_sigmoid_f1_ds': 0.006, 'win_ds': 21, 'vus_ds': 0.5601, 'n_raw': 23687, 'pr_auc_raw': 0.0032, 'ap_raw': 0.0162, 'profiled_sigmoid_f1_raw': 0.0557, 'win_raw': 21, 'vus_raw': 1.4171}
+{'ds': 'SWAT', 'entity': 'swat-02', 'n_ds': 544, 'pr_auc_ds': 0.0005, 'ap_ds': 0.0002, 'profiled_sigmoid_f1_ds': 0.0011, 'win_ds': 27, 'vus_ds': 0.3653, 'n_raw': 5436, 'pr_auc_raw': 0.001, 'ap_raw': 0.0158, 'profiled_sigmoid_f1_raw': 0.0159, 'win_raw': 125, 'vus_raw': 2.7745}
+{'ds': 'TSB-AD-M', 'entity': '171_SWaT_id_1_Sensor_tr_3749_1st_9522', 'n_ds': 1125, 'pr_auc_ds': 0.0006, 'ap_ds': 0.0004, 'profiled_sigmoid_f1_ds': 0.0022, 'win_ds': 56, 'vus_ds': 0.8923, 'n_raw': 11247, 'pr_auc_raw': 0.0016, 'ap_raw': 0.0109, 'profiled_sigmoid_f1_raw': 0.029, 'win_raw': 125, 'vus_raw': 4.9459}
+{'ds': 'UCR-Ind', 'entity': '047_UCR_Anomaly_DISTORTEDPowerDemand4', 'n_ds': 1194, 'pr_auc_ds': 0.0006, 'ap_ds': 0.0, 'profiled_sigmoid_f1_ds': 0.0023, 'win_ds': 17, 'vus_ds': 0.2305, 'n_raw': 11931, 'pr_auc_raw': 0.0017, 'ap_raw': 0.002, 'profiled_sigmoid_f1_raw': 0.0254, 'win_raw': 168, 'vus_raw': 5.4195}
+{'ds': 'WADI', 'entity': 'wadi-02', 'n_ds': 925, 'pr_auc_ds': 0.0005, 'ap_ds': 0.0003, 'profiled_sigmoid_f1_ds': 0.0018, 'win_ds': 46, 'vus_ds': 0.6787, 'n_raw': 9240, 'pr_auc_raw': 0.0014, 'ap_raw': 0.0107, 'profiled_sigmoid_f1_raw': 0.0192, 'win_raw': 125, 'vus_raw': 3.843}
+{'ds': 'SKAB', 'entity': 'other-19', 'n_ds': 133, 'pr_auc_ds': 0.0005, 'ap_ds': 0.0, 'profiled_sigmoid_f1_ds': 0.0002, 'win_ds': 6, 'vus_ds': 0.0751, 'n_raw': 1326, 'pr_auc_raw': 0.0006, 'ap_raw': 0.0009, 'profiled_sigmoid_f1_raw': 0.0025, 'win_raw': 18, 'vus_raw': 0.2457}
+{'ds': 'SMD', 'entity': 'machine-2-6', 'n_ds': 2875, 'pr_auc_ds': 0.0007, 'ap_ds': 0.0003, 'profiled_sigmoid_f1_ds': 0.0063, 'win_ds': 140, 'vus_ds': 3.4978, 'n_raw': 28743, 'pr_auc_raw': 0.0038, 'ap_raw': 0.011, 'profiled_sigmoid_f1_raw': 0.0721, 'win_raw': 125, 'vus_raw': 8.8196}
+{'ds': 'SWAT', 'entity': 'swat-05', 'n_ds': 8586, 'pr_auc_ds': 0.0013, 'ap_ds': 0.0107, 'profiled_sigmoid_f1_ds': 0.0168, 'win_ds': 143, 'vus_ds': 4.0276, 'n_raw': 85858, 'pr_auc_raw': 0.0111, 'ap_raw': 0.0121, 'profiled_sigmoid_f1_raw': 0.1967, 'win_raw': 125, 'vus_raw': 20.3248}
+{'ds': 'TSB-AD-M', 'entity': '020_MITDB_id_2_Medical_tr_50000_1st_52315', 'n_ds': 60001, 'pr_auc_ds': 0.0079, 'ap_ds': 0.0115, 'profiled_sigmoid_f1_ds': 0.1387, 'win_ds': 59, 'vus_ds': 6.9096, 'n_raw': 600000, 'pr_auc_raw': 0.0969, 'ap_raw': 0.0154, 'profiled_sigmoid_f1_raw': 1.3587, 'win_raw': 125, 'vus_raw': 137.4717}
+{'ds': 'UCR-Ind', 'entity': '210_UCR_Anomaly_Italianpowerdemand', 'n_ds': 8370, 'pr_auc_ds': 0.0013, 'ap_ds': 0.0002, 'profiled_sigmoid_f1_ds': 0.0168, 'win_ds': 67, 'vus_ds': 1.7285, 'n_raw': 83696, 'pr_auc_raw': 0.0113, 'ap_raw': 0.0144, 'profiled_sigmoid_f1_raw': 0.1927, 'win_raw': 96, 'vus_raw': 14.6776}
+{'ds': 'WADI', 'entity': 'wadi-04', 'n_ds': 5905, 'pr_auc_ds': 0.0011, 'ap_ds': 0.0004, 'profiled_sigmoid_f1_ds': 0.013, 'win_ds': 125, 'vus_ds': 2.8417, 'n_raw': 59047, 'pr_auc_raw': 0.0076, 'ap_raw': 0.0118, 'profiled_sigmoid_f1_raw': 0.1375, 'win_raw': 125, 'vus_raw': 14.2291}
+
+== seconds; CMA-ES run = 2,000 fitness evaluations ==
+TSB-AD-M     171_SWaT_id_1_Sensor_tr_3749_1st_9522  1125  11247      56      125           1.16            3.29    0.89     4.95
+TSB-AD-M 020_MITDB_id_2_Medical_tr_50000_1st_52315 60001 600000      59      125          15.87          193.73    6.91   137.47
+
+== summary (12 entities, seconds; CMA-ES run = 2,000 fitness evaluations) ==
+  pr_auc               run: ds median     1.3 max    15.9 | raw median     4.9 max   193.7 | ratio median   3.7
+  ap                   run: ds median     0.6 max    23.0 | raw median    22.8 max    32.4 | ratio median  31.2
+  profiled_sigmoid_f1  run: ds median     8.3 max   277.3 | raw median    84.8 max  2717.3 | ratio median  11.4
+  VUS-PR eval: ds median 0.79 max 6.91 | raw median 5.18 max 137.47 | ratio median 5.3

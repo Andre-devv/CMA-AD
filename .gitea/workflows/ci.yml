@@ -1,0 +1,35 @@
+name: CI
+
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+
+jobs:
+  python-tests:
+    name: python-tests
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      # Only the packages the tests import; torch from the CPU-only index.
+      - name: Install test dependencies
+        run: |
+          pip install numpy==2.0.1 scipy==1.16.2 scikit-learn==1.7.2 loguru cma==4.4.4 pandas==2.3.3 matplotlib tqdm statsmodels==0.14.4 PyYAML==6.0.2 Pillow==11.3.0 psutil==6.1.1 pyod==2.0.5
+          pip install torch==2.5.1 --index-url https://download.pytorch.org/whl/cpu
+
+      # Each test module is a standalone script that exits 1 on a failed check.
+      - name: Run test suite
+        run: |
+          set -e
+          for mod in tests/test_*.py; do
+            name="tests.$(basename "$mod" .py)"
+            echo "::group::$name"
+            python -m "$name"
+            echo "::endgroup::"
+          done

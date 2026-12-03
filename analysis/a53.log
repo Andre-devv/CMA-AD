@@ -1,0 +1,43 @@
+== mean VUS-PR per source (sorted by CMA-ES - uniform) ==
+                 CMA-ES  Greedy fwd.  Best single  Zero-iter.  Uniform  Random $k$  GA-Ens
+src                                                                                       
+Daphnet           0.945        0.945        0.810       0.466    0.560       0.513   0.787
+WADI              0.272        0.210        0.210       0.164    0.111       0.150   0.144
+MITDB             0.268        0.217        0.273       0.157    0.147       0.149   0.196
+SVDB              0.288        0.249        0.186       0.194    0.169       0.160   0.277
+LTDB              0.506        0.486        0.457       0.446    0.404       0.403   0.529
+SMD               0.666        0.588        0.525       0.682    0.630       0.601   0.490
+PSM               0.906        0.889        0.904       0.871    0.877       0.876     NaN
+GECCO             0.098        0.107        0.094       0.115    0.086       0.100   0.088
+GHL               0.019        0.020        0.021       0.020    0.022       0.024   0.075
+CATSv2            0.192        0.188        0.188       0.191    0.196       0.191   0.139
+Exathlon          0.976        0.969        0.958       0.970    0.984       0.975   0.969
+SWaT              0.495        0.494        0.397       0.533    0.533       0.502   0.441
+SWaT (TSB-AD-M)   0.345        0.379        0.378       0.381    0.406       0.394   0.119
+
+== per-source properties and CMA-ES gains ==
+                 n  events    rho   same  spread  g_unif  w_unif  g_greedy  w_greedy
+src                                                                                 
+Daphnet          1     5.0  0.539  0.000   0.367   0.385       1    -0.000         0
+WADI             5     1.0  0.159  0.200   0.505   0.161       4     0.062         2
+MITDB            8     8.5  0.623  0.625   0.121   0.121       8     0.051         8
+SVDB             8    17.0  0.697  0.500   0.133   0.120       8     0.039         6
+LTDB             3    18.0  0.887  0.667   0.096   0.101       3     0.020         1
+SMD              8     3.5  0.443  0.250   0.250   0.036       6     0.077         8
+PSM              1     5.0 -0.285  0.000   0.071   0.028       1     0.017         1
+GECCO            1    42.0  0.855  0.000   0.276   0.013       1    -0.009         0
+GHL              8     1.0 -0.068  0.125   0.033  -0.004       3    -0.001         2
+CATSv2           6     5.0  0.663  0.333   0.150  -0.004       3     0.004         3
+Exathlon         8     2.0  0.623  0.750   0.020  -0.008       3     0.007         4
+SWaT             8     1.0  0.261  0.125   0.311  -0.038       4     0.001         5
+SWaT (TSB-AD-M)  2     7.5  0.339  0.000   0.123  -0.061       0    -0.034         0
+  gain over uniform vs events : across sources rho +0.20 (p=0.512) | across entities rho +0.20 (p=0.100)
+  gain over uniform vs rho    : across sources rho +0.12 (p=0.694) | across entities rho +0.38 (p=0.002)
+  gain over uniform vs spread : across sources rho +0.34 (p=0.255) | across entities rho +0.19 (p=0.127)
+  gain over greedy  vs events : across sources rho -0.08 (p=0.787) | across entities rho +0.17 (p=0.175)
+  gain over greedy  vs rho    : across sources rho +0.03 (p=0.915) | across entities rho +0.25 (p=0.043)
+  gain over greedy  vs spread : across sources rho +0.06 (p=0.845) | across entities rho +0.19 (p=0.123)
+
+  best non-CMA method per source: {'Daphnet': 'Greedy fwd.', 'WADI': 'Greedy fwd.', 'MITDB': 'Best single', 'SVDB': 'GA-Ens', 'LTDB': 'GA-Ens', 'SMD': 'Zero-iter.', 'PSM': 'Best single', 'GECCO': 'Zero-iter.', 'GHL': 'GA-Ens', 'CATSv2': 'Uniform', 'Exathlon': 'Uniform', 'SWaT': 'Zero-iter.', 'SWaT (TSB-AD-M)': 'Uniform'}
+  CMA-ES best method on 3 of 13 sources
+  top-5 entities share of total gain over uniform: 57% [{'src': 'WADI', 'g_unif': 0.573}, {'src': 'Daphnet', 'g_unif': 0.385}, {'src': 'SVDB', 'g_unif': 0.321}, {'src': 'SVDB', 'g_unif': 0.294}, {'src': 'MITDB', 'g_unif': 0.249}]

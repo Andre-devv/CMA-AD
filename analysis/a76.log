@@ -1,0 +1,23 @@
+validation, k=5 vs stored cma_linear_ap: max |VUS diff| 0.00002 over 335 runs
+
+entities 67 | runs 3015
+arm         VUS     PR  size   eff redund   wmax | VUS minus k5
+k2        0.423  0.401   2.0   1.7  0.251   0.68 | -0.006 [-0.011,-0.001] p=0.042
+k3        0.428  0.409   2.9   2.2  0.268   0.60 | -0.001 [-0.004,+0.002] p=0.681
+k4        0.429  0.410   3.4   2.4  0.254   0.58 | +0.000 [-0.002,+0.002] p=0.055
+k5        0.429  0.410   3.7   2.4  0.247   0.58 | 
+k7        0.431  0.411   3.8   2.5  0.247   0.57 | +0.001 [-0.001,+0.004] p=0.640
+k10       0.431  0.413   3.8   2.4  0.250   0.59 | +0.002 [-0.000,+0.005] p=0.625
+k5_cap    0.424  0.415   4.7   4.0  0.277   0.30 | -0.005 [-0.023,+0.013] p=0.240
+k7_cap    0.423  0.414   5.1   4.1  0.279   0.30 | -0.006 [-0.022,+0.011] p=0.212
+k10_cap   0.422  0.413   5.1   4.0  0.280   0.30 | -0.007 [-0.023,+0.010] p=0.183
+
+== cap against no cap at the same k (paired over entities) ==
+  k=5: VUS -0.005 [-0.023,+0.013] p=0.240 | size +1.04 | redundancy +0.030 | effective number +1.52
+  k=7: VUS -0.008 [-0.024,+0.010] p=0.095 | size +1.33 | redundancy +0.033 | effective number +1.58
+  k=10: VUS -0.009 [-0.024,+0.007] p=0.079 | size +1.28 | redundancy +0.030 | effective number +1.62
+
+== smaller k against capped ensembles with the same number of detectors (redundancy and VUS) ==
+  k4 minus k5_cap: VUS +0.005 [-0.014,+0.023] p=0.258 | size 3.44 vs 4.74
+  k5 minus k5_cap: VUS +0.005 [-0.013,+0.023] p=0.240 | size 3.70 vs 4.74
+done

@@ -1,0 +1,23 @@
+== (1) per-event detector quality: similarity between events (entity-level means) ==
+events per series: train median 2, test median 3
+test-test    n entities 45  rank corr of detector quality +0.46 | same best detector 33%
+train-train  n entities 40  rank corr of detector quality +0.44 | same best detector 36%
+train-test   n entities 67  rank corr of detector quality +0.31 | same best detector 31%
+test events, adjacent vs non-adjacent (n=37 entities with both): rho 0.51 vs 0.37 (p=0.000) | same best 46% vs 31% (p=0.001)
+within-entity corr(time gap, similarity): mean -0.19, median -0.12, n=30, sign test p=0.011
+same series: train-test similarity 0.34 vs test-test similarity 0.46 (n=45, p=0.150)
+
+== (2) transfer vs number of training events ==
+rho(#train events, train-test rank corr of detectors) = +0.42 (p=0.000)
+rho(#train events, CMA-ES gain over uniform PR-AUC) = +0.34 (p=0.005)
+  1 event  n=27  train-test rank corr +0.29 | same best 37% | CMA-ES 0.344 uniform 0.320 gain +0.024 | VUS gain +0.044
+  2-3      n=12  train-test rank corr +0.41 | same best 33% | CMA-ES 0.511 uniform 0.502 gain +0.010 | VUS gain +0.011
+  4-9      n=13  train-test rank corr +0.39 | same best 23% | CMA-ES 0.565 uniform 0.533 gain +0.031 | VUS gain +0.024
+  10+      n=15  train-test rank corr +0.79 | same best 47% | CMA-ES 0.320 uniform 0.210 gain +0.110 | VUS gain +0.109
+
+== (3) blend lambda*CMA-ES + (1-lambda)*uniform ==
+PR-AUC: 0:0.369 0.1:0.380 0.2:0.391 0.3:0.395 0.4:0.399 0.5:0.402 0.6:0.405 0.7:0.409 0.8:0.412 0.9:0.413 1:0.411
+VUS-PR: 0:0.375 0.25:0.400 0.5:0.410 0.75:0.420 1:0.424
+  VUS lambda=0.5 minus pure CMA-ES: -0.014 CI[-0.031,+0.002] p=0.134 W/L 29/38
+  VUS lambda=0.75 minus pure CMA-ES: -0.004 CI[-0.014,+0.007] p=0.140 W/L 25/42
+per-series best lambda (PR-AUC): share at 0: 13%, interior: 33%, at 1: 54% ; oracle-lambda PR-AUC 0.436

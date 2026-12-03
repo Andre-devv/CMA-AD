@@ -1,0 +1,19 @@
+entities 140
+loaded 140 entities
+
+== all entities: 1468 raw anomaly segments ==
+  shorter than 10 points: 206 (14.0%)
+  gaps shorter than 10 points: 10; segments after downsampling 1456 (merged away: 12, 0.8%)
+  median segment length (median over entities): 356 points
+  anomaly rate raw 0.1320, downsampled 0.1349 (mean over entities); ratio median 1.020
+  entities with any segment shorter than 10: 33 of 140; with any merge: 3
+
+== by dataset ==
+           n  segs  short  segs_ds  rate_raw  rate_ds  med_len  short_%  merged_%
+ds                                                                               
+SKAB      34    34      0       34    0.3548   0.3592   399.50      0.0       0.0
+SMD       28   327    150      326    0.0421   0.0465    26.00     45.9       0.3
+SWAT       8    21      0       21    0.1631   0.1651   542.25      0.0       0.0
+TSB-AD-M  54  1062     56     1051    0.0617   0.0634   443.25      5.3       1.0
+UCR-Ind   11    11      0       11    0.0094   0.0098    96.00      0.0       0.0
+WADI       5    13      0       13    0.1011   0.1024   640.00      0.0       0.0

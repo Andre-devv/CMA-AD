@@ -1,0 +1,13 @@
+jobs 840
+entity-runs 840 entities 120
+validation lambda=1 vs stored VUS: median |diff| 0.00e+00, >0.01 on 0 rows
+
+== informative modes, mean over modes per entity (seed 1), n = 120 ==
+VUS-PR by lambda: 0:0.389 0.5:0.382 0.75:0.373 1:0.365
+PR-AUC by lambda: 0:0.375 0.5:0.372 0.75:0.364 1:0.355
+  blend 0.5 minus uniform: VUS -0.007 [-0.014,-0.001] p=0.0679
+  blend 0.75 minus uniform: VUS -0.016 [-0.026,-0.006] p=0.0116
+  blend 1 minus uniform: VUS -0.024 [-0.037,-0.012] p=0.0010
+  blend 0.5 minus CMA-ES: VUS +0.017 [+0.010,+0.025] p=0.0001
+  blend 0.75 minus CMA-ES: VUS +0.008 [+0.004,+0.013] p=0.0023
+finished

@@ -1,0 +1,6 @@
+validation, lambda 0.02 seed 1 against stored cma_polynomial_ap: max |VUS diff| 0.0000 over 67 entities
+
+entities 67 | runs 603
+  lambda 0.0    VUS interactions 0.4284 linear 0.4291 diff -0.0007 [-0.017,+0.016] p=0.635 | PR-AUC diff -0.0107 | sum|W_int| 31.245, coefficients above 0.001: 45.0 of 45 | train PR-AUC gain 0.679
+  lambda 0.002  VUS interactions 0.4319 linear 0.4291 diff +0.0028 [+0.000,+0.006] p=0.051 | PR-AUC diff +0.0020 | sum|W_int| 0.432, coefficients above 0.001: 5.7 of 45 | train PR-AUC gain 0.561
+  lambda 0.02   VUS interactions 0.4290 linear 0.4291 diff -0.0001 [-0.000,+0.000] p=0.448 | PR-AUC diff -0.0001 | sum|W_int| 0.008, coefficients above 0.001: 0.3 of 45 | train PR-AUC gain 0.544

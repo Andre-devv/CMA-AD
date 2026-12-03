@@ -1,0 +1,5 @@
+runs 335
+share of total variance of C along the all-ones direction (mean): 0.126 | mean off-diagonal correlation before 0.056, after projection -0.070
+original   corr_final vs detector score corr: +0.01 [-0.02,+0.04] | seed reproducibility 0.30
+projected  corr_final vs detector score corr: +0.03 [+0.01,+0.06] | seed reproducibility 0.35
+median condition number: original 6.5e+05, projected (9-dim subspace) 5.9e+05

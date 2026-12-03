@@ -1,0 +1,5 @@
+1           n=27  rho 0.30 same best 37% CMA-ES PR-AUC 0.342 gain PR-AUC +0.023 gain VUS +0.043
+2 to 3      n=12  rho 0.38 same best 33% CMA-ES PR-AUC 0.505 gain PR-AUC +0.004 gain VUS +0.009
+4 to 9      n=13  rho 0.39 same best 23% CMA-ES PR-AUC 0.564 gain PR-AUC +0.031 gain VUS +0.025
+10 or more  n=15  rho 0.79 same best 47% CMA-ES PR-AUC 0.319 gain PR-AUC +0.109 gain VUS +0.108
+all: CMA-ES PR-AUC seed-avg 0.410

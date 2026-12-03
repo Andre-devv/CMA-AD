@@ -1,0 +1,20 @@
+check: frozen recomputed vs stored, max |diff| per run 0.17646783077463968 | mean |diff| per run 0.00014510645626684824
+arm                      n_ent  oracle F1   frozen F1 (recomputed)   frozen F1 (stored)
+cma_linear_pr_auc           67      0.602                    0.414                0.413
+greedy_forward_pr_auc       67      0.593                    0.438                0.438
+zero_iter_linear            67      0.601                    0.406                0.406
+uniform                     67      0.586                    0.454                0.454
+best_single_pr_auc          67      0.573                    0.404                0.404
+random_k_subset             67      0.571                    0.412                0.412
+best_single                 67      0.613                    0.437                0.437
+greedy_forward              67      0.608                    0.409                0.409
+best_single_ap              67      0.542                    0.370                0.370
+greedy_forward_ap           67      0.597                    0.418                0.418
+cma_linear_ap               67      0.605                    0.407                0.407
+ges_replacement             67      0.611                    0.440                  nan
+ga_rf_pr_auc                48      0.573                      nan                0.371
+ga_rf_ap                    48      0.554                      nan                0.379
+ga_lr_ap                    48      0.567                      nan                0.426
+ga_gbm_ap                   48      0.508                      nan                0.374
+ga_svm_ap                   48      0.545                      nan                0.363
+done

@@ -1,0 +1,12 @@
+
+== injected labels (proxy-label study): 3600 runs, 120 entities ==
+  all runs: Spearman(training-fit gain, test VUS change) = -0.100 (p=2.02e-09); mean training-fit gain +0.116, mean test VUS change -0.021
+  after removing entity means: -0.144 (p=5.04e-18)
+  within entities: mean -0.088 [-0.152,-0.023] over 120 entities, negative in 60%
+  across entity means: -0.043 (p=0.64)
+
+== real labels (real-label study, AP surrogate): 335 runs, 67 entities ==
+  all runs: Spearman(training-fit gain, test VUS change) = +0.067 (p=0.219); mean training-fit gain +0.175, mean test VUS change +0.042
+  after removing entity means: -0.076 (p=0.168)
+  within entities: mean +0.022 [-0.181,+0.225] over 44 entities, negative in 50%
+  across entity means: +0.091 (p=0.462)

@@ -1,0 +1,495 @@
+{
+  "per_source_cap": 8,
+  "min_half_raw": 2560,
+  "sampling_rng_seed": 1,
+  "n_candidates_feasible": 95,
+  "n_sampled": 54,
+  "entities": [
+    {
+      "entity": "138_CATSv2_id_1_Sensor_tr_16568_1st_16668",
+      "source": "CATSv2",
+      "domain": "Sensor",
+      "train_end": 16568,
+      "cut_index": 44446,
+      "n_total": 100000,
+      "n_test_segs": 3
+    },
+    {
+      "entity": "139_CATSv2_id_2_Sensor_tr_5592_1st_5692",
+      "source": "CATSv2",
+      "domain": "Sensor",
+      "train_end": 5592,
+      "cut_index": 110794,
+      "n_total": 195000,
+      "n_test_segs": 10
+    },
+    {
+      "entity": "140_CATSv2_id_3_Sensor_tr_28307_1st_28407",
+      "source": "CATSv2",
+      "domain": "Sensor",
+      "train_end": 28307,
+      "cut_index": 207893,
+      "n_total": 400000,
+      "n_test_segs": 25
+    },
+    {
+      "entity": "141_CATSv2_id_4_Sensor_tr_41727_1st_41827",
+      "source": "CATSv2",
+      "domain": "Sensor",
+      "train_end": 41727,
+      "cut_index": 129816,
+      "n_total": 195000,
+      "n_test_segs": 11
+    },
+    {
+      "entity": "142_CATSv2_id_5_Sensor_tr_30704_1st_30804",
+      "source": "CATSv2",
+      "domain": "Sensor",
+      "train_end": 30704,
+      "cut_index": 181213,
+      "n_total": 350000,
+      "n_test_segs": 13
+    },
+    {
+      "entity": "143_CATSv2_id_6_Sensor_tr_50000_1st_60232",
+      "source": "CATSv2",
+      "domain": "Sensor",
+      "train_end": 50000,
+      "cut_index": 125110,
+      "n_total": 200000,
+      "n_test_segs": 7
+    },
+    {
+      "entity": "018_Daphnet_id_1_HumanActivity_tr_9693_1st_20732",
+      "source": "Daphnet",
+      "domain": "HumanActivity",
+      "train_end": 9693,
+      "cut_index": 23670,
+      "n_total": 38774,
+      "n_test_segs": 6
+    },
+    {
+      "entity": "174_Exathlon_id_1_Facility_tr_10766_1st_12590",
+      "source": "Exathlon",
+      "domain": "Facility",
+      "train_end": 10766,
+      "cut_index": 20694,
+      "n_total": 43066,
+      "n_test_segs": 3
+    },
+    {
+      "entity": "177_Exathlon_id_4_Facility_tr_11665_1st_13484",
+      "source": "Exathlon",
+      "domain": "Facility",
+      "train_end": 11665,
+      "cut_index": 35497,
+      "n_total": 46660,
+      "n_test_segs": 3
+    },
+    {
+      "entity": "183_Exathlon_id_10_Facility_tr_11665_1st_13484",
+      "source": "Exathlon",
+      "domain": "Facility",
+      "train_end": 11665,
+      "cut_index": 35497,
+      "n_total": 46660,
+      "n_test_segs": 3
+    },
+    {
+      "entity": "184_Exathlon_id_11_Facility_tr_11665_1st_13484",
+      "source": "Exathlon",
+      "domain": "Facility",
+      "train_end": 11665,
+      "cut_index": 35497,
+      "n_total": 46660,
+      "n_test_segs": 3
+    },
+    {
+      "entity": "190_Exathlon_id_17_Facility_tr_12538_1st_12638",
+      "source": "Exathlon",
+      "domain": "Facility",
+      "train_end": 12538,
+      "cut_index": 77136,
+      "n_total": 129197,
+      "n_test_segs": 9
+    },
+    {
+      "entity": "195_Exathlon_id_22_Facility_tr_10766_1st_12590",
+      "source": "Exathlon",
+      "domain": "Facility",
+      "train_end": 10766,
+      "cut_index": 20694,
+      "n_total": 43066,
+      "n_test_segs": 3
+    },
+    {
+      "entity": "199_Exathlon_id_26_Facility_tr_12538_1st_12638",
+      "source": "Exathlon",
+      "domain": "Facility",
+      "train_end": 12538,
+      "cut_index": 77136,
+      "n_total": 129197,
+      "n_test_segs": 9
+    },
+    {
+      "entity": "200_Exathlon_id_27_Facility_tr_10766_1st_12590",
+      "source": "Exathlon",
+      "domain": "Facility",
+      "train_end": 10766,
+      "cut_index": 20694,
+      "n_total": 43066,
+      "n_test_segs": 3
+    },
+    {
+      "entity": "173_GECCO_id_1_Sensor_tr_16165_1st_16265",
+      "source": "GECCO",
+      "domain": "Sensor",
+      "train_end": 16165,
+      "cut_index": 77322,
+      "n_total": 138521,
+      "n_test_segs": 51
+    },
+    {
+      "entity": "032_GHL_id_1_Sensor_tr_50000_1st_65001",
+      "source": "GHL",
+      "domain": "Sensor",
+      "train_end": 50000,
+      "cut_index": 66135,
+      "n_total": 200001,
+      "n_test_segs": 2
+    },
+    {
+      "entity": "033_GHL_id_2_Sensor_tr_50000_1st_51001",
+      "source": "GHL",
+      "domain": "Sensor",
+      "train_end": 50000,
+      "cut_index": 52596,
+      "n_total": 200001,
+      "n_test_segs": 2
+    },
+    {
+      "entity": "036_GHL_id_5_Sensor_tr_50000_1st_67147",
+      "source": "GHL",
+      "domain": "Sensor",
+      "train_end": 50000,
+      "cut_index": 68994,
+      "n_total": 200001,
+      "n_test_segs": 2
+    },
+    {
+      "entity": "040_GHL_id_9_Sensor_tr_50000_1st_92001",
+      "source": "GHL",
+      "domain": "Sensor",
+      "train_end": 50000,
+      "cut_index": 93936,
+      "n_total": 200001,
+      "n_test_segs": 2
+    },
+    {
+      "entity": "047_GHL_id_16_Sensor_tr_50000_1st_77001",
+      "source": "GHL",
+      "domain": "Sensor",
+      "train_end": 50000,
+      "cut_index": 79772,
+      "n_total": 200001,
+      "n_test_segs": 3
+    },
+    {
+      "entity": "048_GHL_id_17_Sensor_tr_50000_1st_154001",
+      "source": "GHL",
+      "domain": "Sensor",
+      "train_end": 50000,
+      "cut_index": 155117,
+      "n_total": 200001,
+      "n_test_segs": 4
+    },
+    {
+      "entity": "053_GHL_id_22_Sensor_tr_50000_1st_126448",
+      "source": "GHL",
+      "domain": "Sensor",
+      "train_end": 50000,
+      "cut_index": 128390,
+      "n_total": 200001,
+      "n_test_segs": 5
+    },
+    {
+      "entity": "054_GHL_id_23_Sensor_tr_50000_1st_135001",
+      "source": "GHL",
+      "domain": "Sensor",
+      "train_end": 50000,
+      "cut_index": 135952,
+      "n_total": 200001,
+      "n_test_segs": 3
+    },
+    {
+      "entity": "079_LTDB_id_1_Medical_tr_3618_1st_3718",
+      "source": "LTDB",
+      "domain": "Medical",
+      "train_end": 3618,
+      "cut_index": 50999,
+      "n_total": 100000,
+      "n_test_segs": 116
+    },
+    {
+      "entity": "082_LTDB_id_4_Medical_tr_4456_1st_4556",
+      "source": "LTDB",
+      "domain": "Medical",
+      "train_end": 4456,
+      "cut_index": 52400,
+      "n_total": 100000,
+      "n_test_segs": 100
+    },
+    {
+      "entity": "083_LTDB_id_5_Medical_tr_15502_1st_15602",
+      "source": "LTDB",
+      "domain": "Medical",
+      "train_end": 15502,
+      "cut_index": 58588,
+      "n_total": 100000,
+      "n_test_segs": 6
+    },
+    {
+      "entity": "020_MITDB_id_2_Medical_tr_50000_1st_52315",
+      "source": "MITDB",
+      "domain": "Medical",
+      "train_end": 50000,
+      "cut_index": 52942,
+      "n_total": 650000,
+      "n_test_segs": 2
+    },
+    {
+      "entity": "021_MITDB_id_3_Medical_tr_50000_1st_57595",
+      "source": "MITDB",
+      "domain": "Medical",
+      "train_end": 50000,
+      "cut_index": 207956,
+      "n_total": 500000,
+      "n_test_segs": 18
+    },
+    {
+      "entity": "022_MITDB_id_4_Medical_tr_50000_1st_54253",
+      "source": "MITDB",
+      "domain": "Medical",
+      "train_end": 50000,
+      "cut_index": 176070,
+      "n_total": 300000,
+      "n_test_segs": 25
+    },
+    {
+      "entity": "025_MITDB_id_7_Medical_tr_37500_1st_88864",
+      "source": "MITDB",
+      "domain": "Medical",
+      "train_end": 37500,
+      "cut_index": 98030,
+      "n_total": 150000,
+      "n_test_segs": 6
+    },
+    {
+      "entity": "026_MITDB_id_8_Medical_tr_30495_1st_30595",
+      "source": "MITDB",
+      "domain": "Medical",
+      "train_end": 30495,
+      "cut_index": 204184,
+      "n_total": 400000,
+      "n_test_segs": 48
+    },
+    {
+      "entity": "029_MITDB_id_11_Medical_tr_50000_1st_518037",
+      "source": "MITDB",
+      "domain": "Medical",
+      "train_end": 50000,
+      "cut_index": 550938,
+      "n_total": 600000,
+      "n_test_segs": 5
+    },
+    {
+      "entity": "030_MITDB_id_12_Medical_tr_50000_1st_84572",
+      "source": "MITDB",
+      "domain": "Medical",
+      "train_end": 50000,
+      "cut_index": 336140,
+      "n_total": 620000,
+      "n_test_segs": 59
+    },
+    {
+      "entity": "031_MITDB_id_13_Medical_tr_50000_1st_79433",
+      "source": "MITDB",
+      "domain": "Medical",
+      "train_end": 50000,
+      "cut_index": 249713,
+      "n_total": 450000,
+      "n_test_segs": 28
+    },
+    {
+      "entity": "115_PSM_id_1_Facility_tr_50000_1st_129872",
+      "source": "PSM",
+      "domain": "Facility",
+      "train_end": 50000,
+      "cut_index": 133901,
+      "n_total": 217624,
+      "n_test_segs": 72
+    },
+    {
+      "entity": "057_SMD_id_1_Facility_tr_4529_1st_4629",
+      "source": "SMD",
+      "domain": "Facility",
+      "train_end": 4529,
+      "cut_index": 15479,
+      "n_total": 23694,
+      "n_test_segs": 10
+    },
+    {
+      "entity": "060_SMD_id_4_Facility_tr_7176_1st_10609",
+      "source": "SMD",
+      "domain": "Facility",
+      "train_end": 7176,
+      "cut_index": 17997,
+      "n_total": 28705,
+      "n_test_segs": 5
+    },
+    {
+      "entity": "062_SMD_id_6_Facility_tr_7180_1st_15131",
+      "source": "SMD",
+      "domain": "Facility",
+      "train_end": 7180,
+      "cut_index": 17600,
+      "n_total": 28722,
+      "n_test_segs": 10
+    },
+    {
+      "entity": "066_SMD_id_10_Facility_tr_2634_1st_2734",
+      "source": "SMD",
+      "domain": "Facility",
+      "train_end": 2634,
+      "cut_index": 12634,
+      "n_total": 23687,
+      "n_test_segs": 8
+    },
+    {
+      "entity": "069_SMD_id_13_Facility_tr_5925_1st_12760",
+      "source": "SMD",
+      "domain": "Facility",
+      "train_end": 5925,
+      "cut_index": 15076,
+      "n_total": 23700,
+      "n_test_segs": 11
+    },
+    {
+      "entity": "072_SMD_id_16_Facility_tr_7119_1st_15849",
+      "source": "SMD",
+      "domain": "Facility",
+      "train_end": 7119,
+      "cut_index": 17794,
+      "n_total": 28479,
+      "n_test_segs": 8
+    },
+    {
+      "entity": "073_SMD_id_17_Facility_tr_5926_1st_10620",
+      "source": "SMD",
+      "domain": "Facility",
+      "train_end": 5926,
+      "cut_index": 14296,
+      "n_total": 23706,
+      "n_test_segs": 7
+    },
+    {
+      "entity": "074_SMD_id_18_Facility_tr_7174_1st_21230",
+      "source": "SMD",
+      "domain": "Facility",
+      "train_end": 7174,
+      "cut_index": 24560,
+      "n_total": 28696,
+      "n_test_segs": 3
+    },
+    {
+      "entity": "085_SVDB_id_2_Medical_tr_50000_1st_54982",
+      "source": "SVDB",
+      "domain": "Medical",
+      "train_end": 50000,
+      "cut_index": 142934,
+      "n_total": 230400,
+      "n_test_segs": 57
+    },
+    {
+      "entity": "089_SVDB_id_6_Medical_tr_50000_1st_83083",
+      "source": "SVDB",
+      "domain": "Medical",
+      "train_end": 50000,
+      "cut_index": 144617,
+      "n_total": 230400,
+      "n_test_segs": 8
+    },
+    {
+      "entity": "092_SVDB_id_9_Medical_tr_2674_1st_2774",
+      "source": "SVDB",
+      "domain": "Medical",
+      "train_end": 2674,
+      "cut_index": 112378,
+      "n_total": 230400,
+      "n_test_segs": 26
+    },
+    {
+      "entity": "094_SVDB_id_11_Medical_tr_20100_1st_23611",
+      "source": "SVDB",
+      "domain": "Medical",
+      "train_end": 20100,
+      "cut_index": 42404,
+      "n_total": 80400,
+      "n_test_segs": 8
+    },
+    {
+      "entity": "100_SVDB_id_17_Medical_tr_17803_1st_17903",
+      "source": "SVDB",
+      "domain": "Medical",
+      "train_end": 17803,
+      "cut_index": 75063,
+      "n_total": 130400,
+      "n_test_segs": 25
+    },
+    {
+      "entity": "103_SVDB_id_20_Medical_tr_12167_1st_12267",
+      "source": "SVDB",
+      "domain": "Medical",
+      "train_end": 12167,
+      "cut_index": 123099,
+      "n_total": 230400,
+      "n_test_segs": 61
+    },
+    {
+      "entity": "107_SVDB_id_24_Medical_tr_32805_1st_32905",
+      "source": "SVDB",
+      "domain": "Medical",
+      "train_end": 32805,
+      "cut_index": 137050,
+      "n_total": 230400,
+      "n_test_segs": 53
+    },
+    {
+      "entity": "113_SVDB_id_30_Medical_tr_4552_1st_4652",
+      "source": "SVDB",
+      "domain": "Medical",
+      "train_end": 4552,
+      "cut_index": 119004,
+      "n_total": 230400,
+      "n_test_segs": 59
+    },
+    {
+      "entity": "171_SWaT_id_1_Sensor_tr_3749_1st_9522",
+      "source": "SWaT",
+      "domain": "Sensor",
+      "train_end": 3749,
+      "cut_index": 9762,
+      "n_total": 14996,
+      "n_test_segs": 6
+    },
+    {
+      "entity": "172_SWaT_id_2_Sensor_tr_23700_1st_23800",
+      "source": "SWaT",
+      "domain": "Sensor",
+      "train_end": 23700,
+      "cut_index": 221424,
+      "n_total": 399919,
+      "n_test_segs": 27
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+48 entities | CMA-ES: VUS 0.435 PR-AUC 0.432 oracle F1 0.623 | GA-Ens: VUS 0.375 PR-AUC 0.347 oracle F1 0.573
+  vus     diff +0.061 [+0.020,+0.107] p=0.0203 Holm over three 0.0407
+  ap      diff +0.086 [+0.039,+0.138] p=0.0019 Holm over three 0.0057
+  oracle  diff +0.049 [-0.002,+0.108] p=0.1318 Holm over three 0.1318
+done

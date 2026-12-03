@@ -1,0 +1,46 @@
+# Complete, verified environment of the thesis code (Python 3.11): the direct
+# dependencies at the versions used for the thesis runs and every transitive
+# dependency pinned, so that a later install resolves to the same versions.
+# On Linux, torch==2.5.1 from PyPI also pulls its CUDA libraries; see the README
+# for the smaller CPU-only build.
+certifi==2026.11.20
+charset-normalizer==3.5.3
+cma==4.4.4
+contourpy==1.3.3
+cycler==0.12.1
+filelock==4.2.4
+fonttools==4.69.1
+fsspec==2026.9.0
+idna==3.20
+Jinja2==3.1.6
+joblib==1.5.1
+kiwisolver==1.5.1
+llvmlite==0.49.0
+loguru==0.7.3
+MarkupSafe==3.0.3
+matplotlib==3.10.7
+mpmath==1.3.0
+networkx==3.6.1
+numba==0.67.0
+numpy==2.0.1
+packaging==26.4
+pandas==2.3.3
+patsy==1.0.3
+pillow==11.3.0
+psutil==6.1.1
+pyod==2.0.5
+pyparsing==3.3.3
+python-dateutil==4.0.0
+pytz==2026.6
+PyYAML==6.0.2
+requests==2.32.5
+scikit-learn==1.7.2
+scipy==1.16.2
+statsmodels==0.14.4
+sympy==1.13.1
+threadpoolctl==3.8.0
+torch==2.5.1
+tqdm==4.67.1
+typing_extensions==4.16.0
+tzdata==2026.6
+urllib3==2.8.0

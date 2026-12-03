@@ -1,0 +1,2 @@
+cma_linear_pr_auc      three largest 0.615 0.213 0.098 | detectors>0.01 3.57 | effective 2.42
+greedy_forward_pr_auc  three largest 0.572 0.303 0.094 | detectors>0.01 2.18 | effective 2.18

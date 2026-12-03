@@ -1,0 +1,40 @@
+                 train                 test                n_evals              
+                  mean    min    max   mean    min    max     mean    min    max
+case config                                                                     
+P    linear      0.105  0.092  0.136  0.100  0.082  0.129   1994.0   1980   2000
+     polynomial  0.328  0.115  1.000  0.324  0.112  0.998  12707.0   7555  14000
+     threshold   0.114  0.095  0.151  0.100  0.084  0.112   2400.0   2400   2400
+T    linear      0.769  0.749  0.790  0.772  0.708  0.810   1910.0   1750   2000
+     polynomial  0.819  0.788  0.875  0.804  0.750  0.832  13910.0  13750  14000
+     threshold   0.915  0.892  0.928  0.916  0.871  0.941   2400.0   2400   2400
+   case      config  seed      test     tau_A       wAB
+0     T      linear     1  0.708202       NaN       NaN
+1     T      linear     2  0.804290       NaN       NaN
+2     T      linear     3  0.773217       NaN       NaN
+3     T      linear     4  0.765195       NaN       NaN
+4     T      linear     5  0.809686       NaN       NaN
+5     T   threshold     1  0.871351  0.521290       NaN
+6     T   threshold     2  0.941132  0.521258       NaN
+7     T   threshold     3  0.916977  0.520261       NaN
+8     T   threshold     4  0.920730  0.517671       NaN
+9     T   threshold     5  0.931352  0.517094       NaN
+10    T  polynomial     1  0.749673       NaN -0.996517
+11    T  polynomial     2  0.825926       NaN -0.999999
+12    T  polynomial     3  0.796920       NaN -1.000000
+13    T  polynomial     4  0.817410       NaN -0.995005
+14    T  polynomial     5  0.832492       NaN -1.000000
+15    P      linear     1  0.097008       NaN       NaN
+16    P      linear     2  0.101234       NaN       NaN
+17    P      linear     3  0.088975       NaN       NaN
+18    P      linear     4  0.129114       NaN       NaN
+19    P      linear     5  0.082287       NaN       NaN
+20    P   threshold     1  0.112320  0.638706       NaN
+21    P   threshold     2  0.096619  0.154494       NaN
+22    P   threshold     3  0.099950  0.156043       NaN
+23    P   threshold     4  0.084172  0.692588       NaN
+24    P   threshold     5  0.108557  0.211408       NaN
+25    P  polynomial     1  0.206016       NaN -0.999992
+26    P  polynomial     2  0.998136       NaN -0.993226
+27    P  polynomial     3  0.112344       NaN -1.000000
+28    P  polynomial     4  0.190987       NaN -0.999997
+29    P  polynomial     5  0.114144       NaN  1.000000

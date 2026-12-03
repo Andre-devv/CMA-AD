@@ -1,0 +1,46 @@
+LOO tau picks (vus_train): {0.075: 58, 0.05: 7, 0.035: 2}
+LOO tau picks (ap_train): {0.05: 60, 0.01: 6, 0.3: 1}
+
+== means over 67 entities (VUS-PR / PR-AUC) ==
+  CMA-ES exact PR-AUC                  0.423 rho 0.57 / 0.409 rho 0.60
+  CMA-ES AP surrogate                  0.429 rho 0.61 / 0.410 rho 0.61
+  greedy forward (PR-AUC)              0.397 rho 0.42 / 0.390 rho 0.49
+  best single (PR-AUC)                 0.373 rho 0.28 / 0.362 rho 0.33
+  uniform                              0.375 rho 0.29 / 0.369 rho 0.37
+  OneShot paper_window tau=0.02        0.405 rho 0.46 / 0.395 rho 0.52
+  OneShot vus_train tau=0.02           0.397 rho 0.42 / 0.376 rho 0.41
+  OneShot vus_train tau=LOO            0.394 rho 0.40 / 0.381 rho 0.44
+  OneShot ap_train tau=0.02            0.372 rho 0.27 / 0.365 rho 0.34
+  OneShot ap_train tau=LOO             0.358 rho 0.19 / 0.349 rho 0.25
+  top-2 average (train VUS-PR)         0.402 rho 0.44 / 0.379 rho 0.43
+  top-3 average (train VUS-PR)         0.408 rho 0.48 / 0.391 rho 0.50
+  top-5 average (train VUS-PR)         0.393 rho 0.39 / 0.385 rho 0.46
+
+== CMA-ES (exact PR-AUC) minus each OneShot variant / top-k; Holm over the rows of each metric ==
+  [vus]
+    - OneShot paper_window tau=0.02        +0.019 [+0.000,+0.039] W/L 41/26 p=0.0430 Holm 0.1251
+    - OneShot vus_train tau=0.02           +0.027 [+0.006,+0.050] W/L 45/22 p=0.0102 Holm 0.0512
+    - OneShot vus_train tau=LOO            +0.029 [+0.010,+0.049] W/L 45/22 p=0.0016 Holm 0.0099
+    - OneShot ap_train tau=0.02            +0.051 [+0.025,+0.080] W/L 45/22 p=0.0005 Holm 0.0034
+    - OneShot ap_train tau=LOO             +0.066 [+0.037,+0.097] W/L 49/18 p=0.0000 Holm 0.0001
+    - top-2 average (train VUS-PR)         +0.022 [+0.003,+0.042] W/L 39/28 p=0.0576 Holm 0.1251
+    - top-3 average (train VUS-PR)         +0.016 [-0.004,+0.035] W/L 42/25 p=0.0417 Holm 0.1251
+    - top-5 average (train VUS-PR)         +0.030 [+0.004,+0.059] W/L 44/23 p=0.0165 Holm 0.0658
+  [ap]
+    - OneShot paper_window tau=0.02        +0.014 [-0.006,+0.036] W/L 41/26 p=0.1213 Holm 0.1213
+    - OneShot vus_train tau=0.02           +0.033 [+0.009,+0.061] W/L 49/18 p=0.0038 Holm 0.0130
+    - OneShot vus_train tau=LOO            +0.029 [+0.007,+0.054] W/L 48/19 p=0.0026 Holm 0.0130
+    - OneShot ap_train tau=0.02            +0.045 [+0.018,+0.075] W/L 49/18 p=0.0006 Holm 0.0044
+    - OneShot ap_train tau=LOO             +0.061 [+0.034,+0.091] W/L 50/17 p=0.0000 Holm 0.0001
+    - top-2 average (train VUS-PR)         +0.030 [+0.006,+0.055] W/L 47/20 p=0.0045 Holm 0.0130
+    - top-3 average (train VUS-PR)         +0.018 [-0.005,+0.042] W/L 49/18 p=0.0029 Holm 0.0130
+    - top-5 average (train VUS-PR)         +0.024 [-0.002,+0.050] W/L 52/15 p=0.0010 Holm 0.0058
+
+== main variant against the other baselines (VUS-PR) ==
+  OneShot - greedy_forward_pr_auc  -0.001 [-0.029,+0.024] W/L 35/31 p=0.4645
+  OneShot - best_single_pr_auc     +0.024 [+0.001,+0.047] W/L 38/25 p=0.0214
+  OneShot - uniform                +0.021 [-0.009,+0.052] W/L 46/21 p=0.0039
+  OneShot - zero_iter_linear       +0.009 [-0.023,+0.041] W/L 42/25 p=0.0601
+
+== by number of train events: CMA-ES - OneShot VUS-PR | single event n=27 +0.037 | several n=40 +0.020
+OneShot weights (tau=0.02): effective number 2.55, max weight 0.70, one-hot (max>0.99) 24% of entities

@@ -1,0 +1,38 @@
+cma_linear_ap: runs with weights in (0, 1e-4): 1 | runs where weights < 1e-4 change train PR-AUC by > 0.01: 0 on 0 entities
+Empty DataFrame
+Columns: [entity, seed, main, wmax, tied_share, tr_clean, tr_full, te_clean, te_full]
+Index: []
+cma_linear_ap_cap: runs with weights in (0, 1e-4): 1 | runs where weights < 1e-4 change train PR-AUC by > 0.01: 0 on 0 entities
+Empty DataFrame
+Columns: [entity, seed, main, wmax, tied_share, tr_clean, tr_full, te_clean, te_full]
+Index: []
+cma_linear_f1: runs with weights in (0, 1e-4): 2 | runs where weights < 1e-4 change train PR-AUC by > 0.01: 0 on 0 entities
+Empty DataFrame
+Columns: [entity, seed, main, wmax, tied_share, tr_clean, tr_full, te_clean, te_full]
+Index: []
+cma_linear_pr_auc: runs with weights in (0, 1e-4): 5 | runs where weights < 1e-4 change train PR-AUC by > 0.01: 0 on 0 entities
+Empty DataFrame
+Columns: [entity, seed, main, wmax, tied_share, tr_clean, tr_full, te_clean, te_full]
+Index: []
+cma_linear_profiled_sigmoid_f1: runs with weights in (0, 1e-4): 8 | runs where weights < 1e-4 change train PR-AUC by > 0.01: 0 on 0 entities
+Empty DataFrame
+Columns: [entity, seed, main, wmax, tied_share, tr_clean, tr_full, te_clean, te_full]
+Index: []
+cma_linear_range_pr_auc: runs with weights in (0, 1e-4): 8 | runs where weights < 1e-4 change train PR-AUC by > 0.01: 0 on 0 entities
+Empty DataFrame
+Columns: [entity, seed, main, wmax, tied_share, tr_clean, tr_full, te_clean, te_full]
+Index: []
+
+all arms: entities where tiny weights change train PR-AUC by > 0.01: 0 | mean change over all such runs: train -0.0000 test +0.0000
+
+== share of tied training scores per detector (1 - unique/length), median over entities, float64 scores ==
+LOF      0.003
+KNN      0.984
+CBLOF    0.001
+IFOR     0.041
+RM       0.003
+RNN      0.000
+AE       0.002
+HBOS     0.789
+LODA     0.283
+MCD      0.001

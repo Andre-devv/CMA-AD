@@ -1,0 +1,27 @@
+GA-Ens entities 48 | GA runs 240 | CMA runs on these entities 240
+check: forests reproduce their stored test predictions in 240 runs, max abs difference 2.94e-08 (run 20261008-231242-ga-baseline-rf-227)
+
+=== influence on the detectors that are best on the test split (per entity, seeds averaged; mean [95% bootstrap CI over entities]) ===
+  mass on test-best 3 detectors          GA-Ens 0.339 [0.285, 0.392]   CMA-ES 0.532 [0.441, 0.623]
+  mass on the worse half of the pool     GA-Ens 0.477 [0.424, 0.532]   CMA-ES 0.317 [0.242, 0.396]
+  effective number of detectors          GA-Ens 4.320 [4.010, 4.634]   CMA-ES 2.387 [2.125, 2.657]
+  GA - CMA top3 mass         -0.193 [-0.296, -0.089] p=0.0010 Holm(3) 0.0019 W/L 15/33 n=48
+  GA - CMA worse-half mass   +0.160 [+0.055, +0.263] p=0.0043 Holm(3) 0.0043 W/L 36/12 n=48
+  GA - CMA effective number  +1.934 [+1.565, +2.327] p=0.0000 Holm(3) 0.0000 W/L 43/5 n=48
+
+=== agreement between the two methods (pairs of seeds averaged per entity) ===
+  same main detector (largest influence)       0.205 [0.114, 0.306]
+  Jaccard, GA subset vs CMA detectors > 0.01   0.288 [0.248, 0.327]
+  Spearman over the 10 detectors               0.071 [-0.008, 0.149]
+  main detector among test-best 3: GA-Ens 0.438 [0.321, 0.554]  CMA-ES 0.588 [0.458, 0.713]
+
+=== size and stability ===
+  detectors with influence: GA-Ens subset 5.608 [5.212, 6.004]   CMA-ES (> 0.01) 3.596 [3.237, 3.950]
+  GA-Ens subset size over all runs: {np.int64(2): np.int64(10), np.int64(3): np.int64(31), np.int64(4): np.int64(31), np.int64(5): np.int64(43), np.int64(6): np.int64(48), np.int64(7): np.int64(30), np.int64(8): np.int64(32), np.int64(9): np.int64(10), np.int64(10): np.int64(5)} | runs with a single detector (importance 1.0 by construction): 0 of 240
+  across seeds, Jaccard of the detector sets: GA-Ens 0.572 [0.529, 0.615]  CMA-ES 0.747 [0.696, 0.797]
+  across seeds, same main detector:           GA-Ens 0.573 [0.475, 0.673]  CMA-ES 0.800 [0.715, 0.881]
+
+=== without GA-Ens runs of size 1 (entities with at least one run of size >= 2, size-1 runs dropped) ===
+  entities 48; mass on test-best 3: GA-Ens 0.339 [0.285, 0.392] CMA-ES 0.532 [0.441, 0.623]; effective number GA-Ens 4.320 [4.010, 4.634]
+
+NOTE: impurity importance is computed on the training fit, splits among correlated detectors and is not a weight in a sum; compare mass and ranks, not magnitudes.

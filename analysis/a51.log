@@ -1,0 +1,3 @@
+cma runs 140 | entity files 4200 | stored baseline rows 8400
+validation best_single: rows 4200 | same weights 100.0% | |VUS - stored| median 0.00e+00, >0.01 on 0 rows | mean recomputed 0.3588 stored 0.3588
+validation greedy_forward: rows 4200 | same weights 100.0% | |VUS - stored| median 0.00e+00, >0.01 on 0 rows | mean recomputed 0.3623 stored 0.3623

@@ -1,0 +1,30 @@
+== VUS-PR by method x objective ==
+  Range-aware PR-AUC   cma_linear 0.432  greedy_forward 0.415  best_single 0.392
+  AP surrogate         cma_linear 0.429  greedy_forward 0.421  best_single 0.392
+  Exact PR-AUC         cma_linear 0.423  greedy_forward 0.397  best_single 0.373
+  Sigmoid-F1           cma_linear 0.400  greedy_forward 0.395  best_single 0.377
+  Hard F1              cma_linear 0.385  greedy_forward 0.354  best_single 0.348
+  point-adj F1 baselines: greedy 0.351 best single 0.339
+== spread across the five objectives (max - min VUS) ==
+  cma_linear       0.047
+  greedy_forward   0.067
+  best_single      0.044
+== ranking vs threshold objectives (CMA-ES): pairwise VUS, Holm over all 10 pairs ==
+  range_pr_auc         - ap                   +0.003 [-0.015,+0.022] Holm 0.935
+  range_pr_auc         - pr_auc               +0.009 [-0.008,+0.028] Holm 0.376
+  range_pr_auc         - profiled_sigmoid_f1  +0.032 [+0.003,+0.065] Holm 0.243
+  range_pr_auc         - f1                   +0.047 [+0.025,+0.071] Holm 0.000
+  ap                   - pr_auc               +0.006 [-0.006,+0.018] Holm 1.000
+  ap                   - profiled_sigmoid_f1  +0.029 [+0.002,+0.058] Holm 1.000
+  ap                   - f1                   +0.044 [+0.023,+0.067] Holm 0.005
+  pr_auc               - profiled_sigmoid_f1  +0.024 [+0.000,+0.047] Holm 0.535
+  pr_auc               - f1                   +0.039 [+0.017,+0.062] Holm 0.001
+  profiled_sigmoid_f1  - f1                   +0.015 [-0.012,+0.040] Holm 0.130
+== landscape and generalization per objective (CMA-ES linear, all seeds) ==
+                      tie   uniq     ngen   size     tr     te    gap
+obj                                                                  
+Range-aware PR-AUC  0.157  0.888  154.806  3.666  0.550  0.407  0.143
+AP surrogate        0.340  0.719  190.188  3.701  0.544  0.410  0.133
+Exact PR-AUC        0.170  0.882  158.227  3.570  0.592  0.410  0.183
+Sigmoid-F1          0.141  0.941  187.922  3.152  0.530  0.391  0.139
+Hard F1             0.521  0.491   39.615  4.639  0.452  0.380  0.072

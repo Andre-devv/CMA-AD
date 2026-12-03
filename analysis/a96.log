@@ -1,0 +1,12 @@
+runs 335
+generations median 200 | sigma/sigma0 at gen 10 median 1.50, at end median 0.131
+decoded mean within 0.05 (total variation) of final weights from generation: median 21, IQR 13-33
+unique fitness ratio per generation median 1.00 (last 10 gens 0.65) | share of population tied at best, median 0.10
+final per-coordinate std: kept detectors 0.327, dropped 0.290, diff -0.037 [-0.089,+0.004] | rank corr std vs weight (mean) -0.32
+snapshot gens available (first run): [np.int64(1), np.int64(5), np.int64(10), np.int64(15), np.int64(20), np.int64(25), np.int64(30), np.int64(35), np.int64(40), np.int64(45), np.int64(50), np.int64(55)] ...
+  C snapshot gen   1: runs 335 | agreement with detector score corr -0.02 [-0.04,-0.01] | seed reproducibility -0.02
+  C snapshot gen   5: runs 332 | agreement with detector score corr +0.02 [-0.01,+0.05] | seed reproducibility 0.09
+  C snapshot gen  10: runs 330 | agreement with detector score corr +0.04 [+0.01,+0.07] | seed reproducibility 0.15
+  C snapshot gen  20: runs 320 | agreement with detector score corr +0.04 [+0.01,+0.07] | seed reproducibility 0.18
+  C snapshot gen  50: runs 290 | agreement with detector score corr +0.00 [-0.02,+0.03] | seed reproducibility 0.17
+  C snapshot gen 100: runs 272 | agreement with detector score corr -0.01 [-0.04,+0.02] | seed reproducibility 0.17

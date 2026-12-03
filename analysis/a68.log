@@ -1,0 +1,21 @@
+entities 67 | seeds per entity {5: 67}
+
+== groups by number of training events: seed-averaged vs seed 1 ==
+  1 event  n=27  train-test rank corr +0.30 | gain over uniform seed-avg PR-AUC +0.023 VUS +0.043 | seed 1 PR-AUC +0.024 VUS +0.044
+  2-3      n=12  train-test rank corr +0.38 | gain over uniform seed-avg PR-AUC +0.004 VUS +0.009 | seed 1 PR-AUC +0.010 VUS +0.011
+  4-9      n=13  train-test rank corr +0.39 | gain over uniform seed-avg PR-AUC +0.031 VUS +0.025 | seed 1 PR-AUC +0.031 VUS +0.024
+  10+      n=15  train-test rank corr +0.79 | gain over uniform seed-avg PR-AUC +0.109 VUS +0.108 | seed 1 PR-AUC +0.110 VUS +0.109
+overall mean gain PR-AUC seed-avg +0.040, seed 1 +0.042
+rho(#train events, train-test rank corr) = +0.41 (p=0.001)
+rho(#train events, seed-avg PR-AUC gain) = +0.37 (p=0.002)
+
+== source composition of the 10+ group ==
+{'SVDB': 6, 'MITDB': 4, 'LTDB': 2, 'CATSv2': 1, 'SWaT': 1, 'GECCO': 1}
+ECG entities (MITDB, SVDB, LTDB): 19, of which 10+ events: 12; median training events ECG 17, non-ECG 2
+
+== same groups without the ECG collections ==
+  1 event  n=22  train-test rank corr +0.25 | seed-avg PR-AUC gain +0.021 VUS gain +0.028
+  2-3      n=11  train-test rank corr +0.35 | seed-avg PR-AUC gain -0.000 VUS gain +0.008
+  4-9      n=12  train-test rank corr +0.42 | seed-avg PR-AUC gain +0.033 VUS gain +0.027
+  10+      n=3   train-test rank corr +0.73 | seed-avg PR-AUC gain +0.028 VUS gain -0.019
+non-ECG: rho(#train events, train-test rank corr) = +0.21 (p=0.145); rho(#train events, PR-AUC gain) = +0.05 (p=0.731); n=48

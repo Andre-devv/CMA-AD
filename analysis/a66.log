@@ -1,0 +1,12 @@
+== Table tab:results-objective-behavior, Generations column: median over all runs (5 seeds x 67 entities) ==
+  Range-aware PR-AUC   runs 335 | median generations 191 | stopped before 200 generations 54%
+  AP surrogate         runs 335 | median generations 200 | stopped before 200 generations 20%
+  Exact PR-AUC         runs 335 | median generations 200 | stopped before 200 generations 43%
+  Sigmoid-F1           runs 335 | median generations 200 | stopped before 200 generations 9%
+  Hard F1              runs 335 | median generations 12 | stopped before 200 generations 96%
+
+== Setup, number of distinct entities over both studies ==
+  real-label 67 | proxy-label 120 | in both 47 | distinct 140
+
+== Setup, reproducibility: stored PR-AUC recomputed from weights x score matrix (suite_audit.pkl, a45_suite_audit.py [B]) ==
+  linear-weight runs checked 5864 | off by more than 0.001: 20 runs on 5 entities

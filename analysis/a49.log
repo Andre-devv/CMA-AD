@@ -1,0 +1,28 @@
+== adjusted ceiling, alternating tenths ==
+n = 46
+  leaked               0.571 | minus adjusted +0.110 [+0.078,+0.145] p=0.000
+  adjusted             0.461 | minus adjusted +0.000 [+0.000,+0.000] p=1.000
+  CMA-ES pr_auc        0.452 | minus adjusted -0.009 [-0.034,+0.014] p=0.634
+  greedy pr_auc        0.430 | minus adjusted -0.031 [-0.067,+0.001] p=0.404
+  best single pr_auc   0.418 | minus adjusted -0.043 [-0.082,-0.008] p=0.068
+  uniform              0.398 | minus adjusted -0.063 [-0.092,-0.035] p=0.000
+  best single F1       0.365 | minus adjusted -0.096 [-0.140,-0.054] p=0.000
+  margin adjusted ceiling over uniform 0.063 | halves agree on main detector 48%
+  first/second half        n=38 ceiling 0.426 CMA 0.480 uniform 0.416 | CMA - ceiling +0.054 [+0.025,+0.089] p=0.001 | margin over uniform 0.010
+  alternating twentieths   n=52 ceiling 0.508 CMA 0.464 uniform 0.422 | CMA - ceiling -0.044 [-0.072,-0.017] p=0.011 | margin over uniform 0.086
+  4-fold (fit 3/4)         n=29 ceiling 0.546 CMA 0.507 uniform 0.444 | CMA - ceiling -0.039 [-0.076,-0.010] p=0.084 | margin over uniform 0.102
+
+== oracle on full test labels ==
+  oracle PR-AUC 0.554 (best single detector on test 0.479)
+  oracle profile (array([0.67, 0.21, 0.07]), np.float64(3.5970149253731343), np.float64(2.1136072645892185)) | CMA profile (seed-mean weights) (array([0.61, 0.21, 0.1 ]), np.float64(3.582089552238806), np.float64(2.479831510018101))
+  CMA pr_auc           same main as oracle 37% | weight on oracle detectors 61% | oracle detectors found 55%
+  greedy pr_auc        same main as oracle 33% | weight on oracle detectors 59% | oracle detectors found 37%
+  best single pr_auc   same main as oracle 24% | weight on oracle detectors 58% | oracle detectors found 18%
+  CMA ap               same main as oracle 36% | weight on oracle detectors 59% | oracle detectors found 56%
+  zero-iter            same main as oracle 9% | weight on oracle detectors 42% | oracle detectors found 58%
+  chance: weight on oracle detectors 36% | found 36%
+  oracle VUS-PR 0.540
+
+== gating capacity ==
+  fitted on test labels: linear 0.554 gated 0.566 gain +0.012 [+0.007,+0.018]
+  held-out halves n=46: linear 0.461 gated 0.465 gain +0.003 [-0.005,+0.014] p=0.935

@@ -1,0 +1,13 @@
+runs 4200
+                   min_sd  sd_rank  real_rank
+ds       labels                              
+SKAB     injected    0.52     2.95       2.62
+         random      1.00     0.00       1.29
+SMD      injected    0.56     1.07       2.66
+         random      0.94     0.09       3.21
+TSB-AD-M injected    0.52     1.49       3.84
+         random      0.86     0.16       4.54
+UCR-Ind  injected    0.62     1.41       4.12
+         random      1.00     0.00       4.09
+
+share of runs picking MCD on SKAB: {'injected': 0.52, 'random': 1.0}

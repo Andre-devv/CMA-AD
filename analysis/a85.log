@@ -1,0 +1,6 @@
+runs 3600 entities 120
+  weights ~ injected quality   +0.51 [+0.50,+0.52] n=120
+  injected ~ real quality      +0.13 [+0.10,+0.17] n=120
+  weights ~ real quality       +0.04 [+0.01,+0.08] n=120
+  weight on 3 best on injected 78% | on 3 best on real 36% | on worse half (real) 47% | chance 30%
+done

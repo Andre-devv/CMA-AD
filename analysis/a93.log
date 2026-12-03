@@ -1,0 +1,29 @@
+== (1) spread inflation on the training split (thesis real-label pool 20261008-231242, linear / exact PR-AUC, seed 1) ==
+constant detector columns on the test split in this pool (no clip, arcsinh): 0 of 670
+entities 67 | detector-entity columns 670 | IQR > 0 (ratio defined) 670 | IQR = 0 fallback 0
+SD / (IQR/1.349): median 1.61 | 90th pct 159.9 | max 276846737275
+  ratio >   10: 145 columns, 9 detectors (AUTOENCODER, CBLOF, IFOREST, KNN, LODA, LOF, MCD, RM, RNN), 58 entities
+  ratio >  100:  70 columns, 7 detectors (AUTOENCODER, CBLOF, KNN, LOF, MCD, RM, RNN), 41 entities
+  ratio > 1000:  52 columns, 4 detectors (AUTOENCODER, LOF, MCD, RM), 35 entities
+per detector, max ratio: {'AUTOENCODER': 11923500, 'CBLOF': 597, 'HBOS': 7, 'IFOREST': 16, 'KNN': 547, 'LODA': 56, 'LOF': 276846737275, 'MCD': 1567298, 'RM': 679473, 'RNN': 136}
+
+== (2) constant test scores with the detectors' clip at 1.2 (clip_effect.pkl) ==
+entities 67 | detector-entity pairs 670 | constant on test with clip: 41 pairs on 16 entities | without clip: 0 by construction check: 0
+per detector: {'AUTOENCODER': 12, 'CBLOF': 11, 'HBOS': 1, 'LOF': 11, 'MCD': 6}
+
+== (3) ensemble size under the initial distribution, M = 10, k = 5, sigma0 = 0.5 ==
+cut-off 0.5/k = 0.10 (= 1/M)
+  size  1: absolute cut-off   0.2 %  | rank-based trim   0.0 %
+  size  2: absolute cut-off   3.7 %  | rank-based trim   0.0 %
+  size  3: absolute cut-off  20.1 %  | rank-based trim   0.0 %
+  size  4: absolute cut-off  39.2 %  | rank-based trim   0.0 %
+  size  5: absolute cut-off  28.6 %  | rank-based trim 100.0 %
+  size  6: absolute cut-off   7.6 %  | rank-based trim   0.0 %
+  size  7: absolute cut-off   0.6 %  | rank-based trim   0.0 %
+  size  8: absolute cut-off   0.0 %  | rank-based trim   0.0 %
+absolute cut-off: mean size 4.18, share with size <= 1 0.2 %, share with size > 3 76.0 %
+absolute cut-off: share with size > k = 5: 8.3 % | sizes observed 1 to 8 | the mean m0 itself: 0 of 10 weights above the cut-off
+
+== (1b) plain ratio SD / IQR on the training split (same columns as (1)) ==
+  SD >  10 x IQR: 132 of 670 columns, 9 detectors, 55 entities
+  SD > 100 x IQR:  69 of 670 columns, 7 detectors, 41 entities

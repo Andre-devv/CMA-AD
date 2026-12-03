@@ -1,0 +1,5 @@
+GES with replacement (N=50): VUS 0.420 PR-AUC 0.405 | detectors above 0.01: 3.6, effective number 2.4
+  cma_linear_pr_auc      VUS 0.423 minus GES-repl: +0.003 [-0.005,+0.012] p=0.4824 | PR-AUC +0.004 [-0.008,+0.019] p=0.3526
+  greedy_forward_pr_auc  VUS 0.397 minus GES-repl: -0.023 [-0.041,-0.007] p=0.0097 | PR-AUC -0.015 [-0.036,+0.003] p=0.0763
+  best_single_pr_auc     VUS 0.373 minus GES-repl: -0.047 [-0.079,-0.018] p=0.0049 | PR-AUC -0.043 [-0.076,-0.013] p=0.0626
+  uniform                VUS 0.375 minus GES-repl: -0.045 [-0.078,-0.015] p=0.0136 | PR-AUC -0.036 [-0.067,-0.005] p=0.0006

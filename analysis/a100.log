@@ -1,0 +1,12 @@
+alternating tenths       n=46 oracle 0.461 cma 0.452 greedy 0.430 bs 0.418 uniform 0.398
+    greedy  minus reference -0.031 [-0.067, +0.001] p=0.404
+    bs      minus reference -0.043 [-0.082, -0.008] p=0.068
+first/second half        n=38 oracle 0.426 cma 0.480 greedy 0.470 bs 0.449 uniform 0.416
+    greedy  minus reference +0.044 [+0.014, +0.079] p=0.009
+    bs      minus reference +0.022 [-0.018, +0.062] p=0.301
+alternating twentieths   n=52 oracle 0.508 cma 0.464 greedy 0.437 bs 0.416 uniform 0.422
+    greedy  minus reference -0.071 [-0.110, -0.037] p=0.001
+    bs      minus reference -0.092 [-0.138, -0.050] p=0.001
+four folds (fit 3/4)     n=29 oracle 0.546 cma 0.507 greedy 0.477 bs 0.458 uniform 0.444
+    greedy  minus reference -0.068 [-0.119, -0.028] p=0.003
+    bs      minus reference -0.088 [-0.138, -0.046] p=0.001

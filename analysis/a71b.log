@@ -1,0 +1,18 @@
+
+== vus: CMA-ES (exact PR-AUC) minus method; Holm over 5 (validation) and over 6 (with GES) ==
+  Greedy forward         mean 0.397 | diff +0.026 [+0.010,+0.043] p=0.0010 Holm5 0.00304 Holm6 0.00406 W/L 40/26
+  Zero-iteration         mean 0.388 | diff +0.036 [+0.005,+0.069] p=0.0027 Holm5 0.00304 Holm6 0.00543 W/L 46/21
+  Uniform                mean 0.375 | diff +0.048 [+0.020,+0.079] p=0.0011 Holm5 0.00304 Holm6 0.00406 W/L 45/22
+  Best single            mean 0.373 | diff +0.050 [+0.023,+0.080] p=0.0005 Holm5 0.00202 Holm6 0.00252 W/L 46/20
+  Random k-subset        mean 0.368 | diff +0.055 [+0.028,+0.086] p=0.0003 Holm5 0.00146 Holm6 0.00175 W/L 47/20
+  GES with replacement   mean 0.420 | diff +0.003 [-0.005,+0.012] p=0.4824 Holm5 nan Holm6 0.48236 W/L 35/30
+
+== ap: CMA-ES (exact PR-AUC) minus method; Holm over 5 (validation) and over 6 (with GES) ==
+  Greedy forward         mean 0.390 | diff +0.019 [-0.001,+0.041] p=0.0707 Holm5 0.07070 Holm6 0.14141 W/L 37/26
+  Zero-iteration         mean 0.371 | diff +0.038 [+0.011,+0.068] p=0.0002 Holm5 0.00063 Holm6 0.00083 W/L 49/17
+  Uniform                mean 0.369 | diff +0.040 [+0.013,+0.068] p=0.0001 Holm5 0.00025 Holm6 0.00031 W/L 48/17
+  Best single            mean 0.362 | diff +0.047 [+0.018,+0.079] p=0.0052 Holm5 0.01037 Holm6 0.01555 W/L 41/23
+  Random k-subset        mean 0.358 | diff +0.052 [+0.028,+0.078] p=0.0000 Holm5 0.00011 Holm6 0.00013 W/L 51/16
+  GES with replacement   mean 0.405 | diff +0.004 [-0.008,+0.019] p=0.3526 Holm5 nan Holm6 0.35265 W/L 31/35
+
+F1 means: GES-with-replacement not computed (frozen F1 not used as evidence)

@@ -1,0 +1,88 @@
+entity-runs 134326 | entities 120 | arms 32
+
+== T1 main table, exact PR-AUC, six real modes pooled (120 entities) ==
+  cma_linear_pr_auc        VUS 0.373 PR 0.353 oracleF1 0.592 | random-label VUS 0.358
+  ga_rf_pr_auc             VUS 0.257 PR 0.190 oracleF1 0.359 | random-label VUS 0.249 | CMA - it +0.116 [+0.091,+0.143] p=0.0000 Holm=0.0000
+  ga_rf_ap                 VUS 0.257 PR 0.191 oracleF1 nan | random-label VUS 0.251
+  ges_replacement          VUS 0.367 PR 0.346 oracleF1 0.580 | random-label VUS 0.365 | CMA - it +0.006 [+0.002,+0.010] p=0.2223 Holm=0.6669
+  greedy_forward_pr_auc    VUS 0.367 PR 0.347 oracleF1 0.569 | random-label VUS 0.359 | CMA - it +0.006 [+0.002,+0.009] p=0.0040 Holm=0.0161
+  best_single_pr_auc       VUS 0.382 PR 0.361 oracleF1 0.562 | random-label VUS 0.356 | CMA - it -0.009 [-0.019,-0.001] p=0.2557 Holm=0.6669
+  zero_iter_linear         VUS 0.394 PR 0.366 oracleF1 0.608 | random-label VUS 0.395 | CMA - it -0.022 [-0.033,-0.010] p=0.0002 Holm=0.0012
+  uniform                  VUS 0.389 PR 0.375 oracleF1 0.628 | random-label VUS 0.389 | CMA - it -0.016 [-0.026,-0.006] p=0.0008 Holm=0.0038
+  random_k_subset          VUS 0.379 PR 0.359 oracleF1 0.616 | random-label VUS 0.379 | CMA - it -0.006 [-0.015,+0.003] p=0.2345 Holm=0.6669
+
+== T1b PR-AUC and oracle F1 differences (CMA minus method) ==
+  ga_rf_pr_auc             ap   +0.163 [+0.131,+0.196] p=0.0000
+  ga_rf_pr_auc             f1o  +0.233 [+0.197,+0.269] p=0.0000
+  ges_replacement          ap   +0.008 [+0.004,+0.011] p=0.0007
+  ges_replacement          f1o  +0.012 [+0.008,+0.017] p=0.0000
+  greedy_forward_pr_auc    ap   +0.006 [+0.002,+0.010] p=0.0160
+  greedy_forward_pr_auc    f1o  +0.023 [+0.016,+0.031] p=0.0000
+  best_single_pr_auc       ap   -0.008 [-0.020,+0.003] p=0.7773
+  best_single_pr_auc       f1o  +0.030 [+0.019,+0.041] p=0.0000
+  zero_iter_linear         ap   -0.013 [-0.031,+0.006] p=0.1223
+  zero_iter_linear         f1o  -0.016 [-0.036,+0.005] p=0.0811
+  uniform                  ap   -0.022 [-0.035,-0.009] p=0.0011
+  uniform                  f1o  -0.036 [-0.054,-0.017] p=0.0002
+  random_k_subset          ap   -0.006 [-0.020,+0.009] p=0.9728
+  random_k_subset          f1o  -0.024 [-0.040,-0.007] p=0.0041
+
+== T2 by injection mode, CMA-ES exact PR-AUC (VUS-PR) ==
+  spike       CMA 0.381 | minus uniform -0.008 p=0.2702 | minus zero-iter -0.013 p=0.4005 Holm 0.5405 / 0.4005
+  scale       CMA 0.369 | minus uniform -0.020 p=0.0128 | minus zero-iter -0.025 p=0.0009 Holm 0.0385 / 0.0026
+  noise       CMA 0.369 | minus uniform -0.020 p=0.0081 | minus zero-iter -0.025 p=0.0001 Holm 0.0324 / 0.0005
+  cutoff      CMA 0.369 | minus uniform -0.020 p=0.0047 | minus zero-iter -0.025 p=0.0001 Holm 0.0236 / 0.0005
+  contextual  CMA 0.367 | minus uniform -0.023 p=0.0016 | minus zero-iter -0.028 p=0.0002 Holm 0.0095 / 0.0008
+  speedup     CMA 0.382 | minus uniform -0.007 p=0.5076 | minus zero-iter -0.012 p=0.1268 Holm 0.5405 / 0.2536
+  random      CMA 0.358 | minus uniform -0.031 p=0.0000 | minus zero-iter -0.037 p=0.0000 (control)
+  random-label CMA (mean over entities) 0.358 | uniform 0.389
+  best single (exact PR-AUC) by mode: {'spike': np.float64(0.387), 'scale': np.float64(0.402), 'noise': np.float64(0.358), 'cutoff': np.float64(0.383), 'contextual': np.float64(0.403), 'speedup': np.float64(0.361), 'random': np.float64(0.356)}
+
+== T2b training objective and the random-label control (CMA-ES linear, mean VUS-PR over entities) ==
+  cma_linear_ap            six modes 0.374 | random labels 0.391 | difference -0.017 [-0.027,-0.007] p=0.0305
+  cma_linear_pr_auc        six modes 0.373 | random labels 0.358 | difference +0.015 [+0.008,+0.023] p=0.0000
+  best_single_pr_auc       six modes 0.382 | random labels 0.356 | difference +0.027 [+0.017,+0.037] p=0.0000
+  greedy_forward_pr_auc    six modes 0.367 | random labels 0.359 | difference +0.008 [+0.001,+0.016] p=0.0395
+  uniform                  six modes 0.389 | random labels 0.389 | difference -0.000 [-0.000,+0.000] p=0.1335
+  CMA six modes minus CMA random labels: +0.015 [+0.008,+0.023] p=0.0000
+
+== T3 all arms, six real modes pooled: VUS-PR, minus uniform, minus zero-iteration ==
+  best_single_f1                   VUS 0.376 | minus uniform -0.013 [-0.029,+0.002] p=0.0253 | minus zero-iter -0.019 p=0.0135
+  best_single_pr_auc               VUS 0.382 | minus uniform -0.007 [-0.021,+0.008] p=0.2304 | minus zero-iter -0.012 p=0.0704
+  best_single_range_pr_auc         VUS 0.371 | minus uniform -0.018 [-0.032,-0.005] p=0.0026 | minus zero-iter -0.024 p=0.0003
+  best_single_sigmoid_f1           VUS 0.357 | minus uniform -0.032 [-0.046,-0.019] p=0.0000 | minus zero-iter -0.038 p=0.0000
+  cma_linear_ap                    VUS 0.374 | minus uniform -0.015 [-0.026,-0.005] p=0.0082 | minus zero-iter -0.021 p=0.0005
+  cma_linear_f1                    VUS 0.375 | minus uniform -0.014 [-0.022,-0.005] p=0.0004 | minus zero-iter -0.019 p=0.0005
+  cma_linear_pr_auc                VUS 0.373 | minus uniform -0.016 [-0.026,-0.006] p=0.0008 | minus zero-iter -0.022 p=0.0002
+  cma_linear_range_pr_auc          VUS 0.372 | minus uniform -0.017 [-0.027,-0.007] p=0.0057 | minus zero-iter -0.022 p=0.0002
+  cma_linear_sigmoid_f1            VUS 0.361 | minus uniform -0.028 [-0.039,-0.016] p=0.0000 | minus zero-iter -0.033 p=0.0000
+  cma_polynomial_ap                VUS 0.374 | minus uniform -0.015 [-0.026,-0.006] p=0.0078 | minus zero-iter -0.021 p=0.0004
+  cma_polynomial_f1                VUS 0.365 | minus uniform -0.024 [-0.033,-0.014] p=0.0000 | minus zero-iter -0.029 p=0.0000
+  cma_polynomial_range_pr_auc      VUS 0.362 | minus uniform -0.027 [-0.038,-0.016] p=0.0001 | minus zero-iter -0.032 p=0.0000
+  cma_polynomial_sigmoid_f1        VUS 0.354 | minus uniform -0.035 [-0.047,-0.022] p=0.0000 | minus zero-iter -0.040 p=0.0000
+  cma_threshold_ap                 VUS 0.375 | minus uniform -0.014 [-0.025,-0.004] p=0.0271 | minus zero-iter -0.020 p=0.0028
+  cma_threshold_f1                 VUS 0.379 | minus uniform -0.010 [-0.017,-0.002] p=0.0048 | minus zero-iter -0.015 p=0.0043
+  cma_threshold_range_pr_auc       VUS 0.375 | minus uniform -0.014 [-0.026,-0.004] p=0.0443 | minus zero-iter -0.020 p=0.0018
+  cma_threshold_sigmoid_f1         VUS 0.363 | minus uniform -0.026 [-0.038,-0.014] p=0.0001 | minus zero-iter -0.031 p=0.0000
+  greedy_forward_f1                VUS 0.379 | minus uniform -0.010 [-0.022,+0.002] p=0.0432 | minus zero-iter -0.016 p=0.0202
+  greedy_forward_pr_auc            VUS 0.367 | minus uniform -0.022 [-0.033,-0.011] p=0.0001 | minus zero-iter -0.027 p=0.0000
+  greedy_forward_range_pr_auc      VUS 0.368 | minus uniform -0.021 [-0.031,-0.010] p=0.0005 | minus zero-iter -0.026 p=0.0000
+  greedy_forward_sigmoid_f1        VUS 0.360 | minus uniform -0.029 [-0.041,-0.017] p=0.0000 | minus zero-iter -0.035 p=0.0000
+
+== T4 by dataset family, CMA exact PR-AUC ==
+  SKAB      n=34  CMA minus best_single_pr_auc   -0.057 [-0.074,-0.041] W/L 3/31 p=0.0000
+  SKAB      n=34  CMA minus uniform              -0.022 [-0.042,-0.003] W/L 9/25 p=0.0227
+  SMD       n=28  CMA minus best_single_pr_auc   +0.022 [+0.007,+0.039] W/L 21/7 p=0.0012
+  SMD       n=28  CMA minus uniform              -0.039 [-0.067,-0.016] W/L 3/25 p=0.0000
+  UCR-Ind   n=11  CMA minus best_single_pr_auc   -0.000 [-0.001,+0.001] W/L 4/7 p=0.5771
+  UCR-Ind   n=11  CMA minus uniform              +0.001 [-0.001,+0.004] W/L 7/4 p=0.2061
+  TSB-AD-M  n=47  CMA minus best_single_pr_auc   +0.004 [-0.007,+0.014] W/L 28/19 p=0.1198
+  TSB-AD-M  n=47  CMA minus uniform              -0.002 [-0.016,+0.012] W/L 27/20 p=0.9831
+
+== T5 shared 47 TSB-AD-M entities: injected vs real labels, exact PR-AUC, CMA-ES minus uniform ==
+  shared 47
+  injected  mean -0.002 [-0.016,+0.012] p=0.9831 wins/losses 27/20
+  real      mean +0.043 [+0.020,+0.070] p=0.0017 wins/losses 32/15
+  gain real minus gain injected: +0.045 [+0.018,+0.074] p=0.0006
+  means on shared: injected CMA 0.319 uniform 0.321 | real CMA 0.397 uniform 0.354
+done

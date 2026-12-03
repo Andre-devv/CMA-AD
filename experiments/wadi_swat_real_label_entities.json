@@ -1,0 +1,151 @@
+{
+  "entities": [
+    {
+      "entity": "wadi-01",
+      "source": "WADI",
+      "train_end": 0,
+      "cut_index": 30268,
+      "n_total": 57084,
+      "seg_indices": [
+        0,
+        1
+      ]
+    },
+    {
+      "entity": "wadi-02",
+      "source": "WADI",
+      "train_end": 0,
+      "cut_index": 5130,
+      "n_total": 9240,
+      "seg_indices": [
+        3,
+        4
+      ]
+    },
+    {
+      "entity": "wadi-03",
+      "source": "WADI",
+      "train_end": 0,
+      "cut_index": 6397,
+      "n_total": 11780,
+      "seg_indices": [
+        5,
+        6
+      ]
+    },
+    {
+      "entity": "wadi-04",
+      "source": "WADI",
+      "train_end": 0,
+      "cut_index": 39636,
+      "n_total": 59047,
+      "seg_indices": [
+        7,
+        8
+      ]
+    },
+    {
+      "entity": "wadi-05",
+      "source": "WADI",
+      "train_end": 0,
+      "cut_index": 8215,
+      "n_total": 14273,
+      "seg_indices": [
+        11,
+        12,
+        13
+      ]
+    },
+    {
+      "entity": "swat-01",
+      "source": "SWAT",
+      "train_end": 0,
+      "cut_index": 3321,
+      "n_total": 5881,
+      "seg_indices": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "entity": "swat-02",
+      "source": "SWAT",
+      "train_end": 0,
+      "cut_index": 2876,
+      "n_total": 5436,
+      "seg_indices": [
+        6,
+        7
+      ]
+    },
+    {
+      "entity": "swat-03",
+      "source": "SWAT",
+      "train_end": 0,
+      "cut_index": 16348,
+      "n_total": 22624,
+      "seg_indices": [
+        12,
+        13
+      ]
+    },
+    {
+      "entity": "swat-04",
+      "source": "SWAT",
+      "train_end": 0,
+      "cut_index": 19506,
+      "n_total": 24989,
+      "seg_indices": [
+        16,
+        17
+      ]
+    },
+    {
+      "entity": "swat-05",
+      "source": "SWAT",
+      "train_end": 0,
+      "cut_index": 35914,
+      "n_total": 85858,
+      "seg_indices": [
+        20,
+        21
+      ]
+    },
+    {
+      "entity": "swat-06",
+      "source": "SWAT",
+      "train_end": 0,
+      "cut_index": 13362,
+      "n_total": 15922,
+      "seg_indices": [
+        22,
+        23
+      ]
+    },
+    {
+      "entity": "swat-07",
+      "source": "SWAT",
+      "train_end": 0,
+      "cut_index": 15717,
+      "n_total": 20740,
+      "seg_indices": [
+        26,
+        27
+      ]
+    },
+    {
+      "entity": "swat-08",
+      "source": "SWAT",
+      "train_end": 0,
+      "cut_index": 39240,
+      "n_total": 62870,
+      "seg_indices": [
+        29,
+        30
+      ]
+    }
+  ]
+}

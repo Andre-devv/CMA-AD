@@ -1,0 +1,3 @@
+GA-Ens entities: ap 48 | pr_auc 48 | identical True
+ap      CMA-ES all 16.1s (n=67) | CMA-ES on GA entities 19.1s | GA-Ens 48.7s | ratio matched 2.6
+pr_auc  CMA-ES all 11.8s (n=67) | CMA-ES on GA entities 11.8s | GA-Ens 86.7s | ratio matched 7.3

@@ -1,0 +1,18 @@
+[Parallel(n_jobs=40)]: Using backend LokyBackend with 40 concurrent workers.
+[Parallel(n_jobs=40)]: Done   82 out of 4200 | elapsed:    5.3s
+[Parallel(n_jobs=40)]: Done  208 out of 4200 | elapsed:    7.2s
+[Parallel(n_jobs=40)]: Done  370 out of 4200 | elapsed:    9.3s
+[Parallel(n_jobs=40)]: Done  568 out of 4200 | elapsed:   11.8s
+[Parallel(n_jobs=40)]: Done  802 out of 4200 | elapsed:   14.7s
+[Parallel(n_jobs=40)]: Done 1072 out of 4200 | elapsed:   18.1s
+[Parallel(n_jobs=40)]: Done 1378 out of 4200 | elapsed:   50.3s
+[Parallel(n_jobs=40)]: Done 1720 out of 4200 | elapsed:  1.7min
+[Parallel(n_jobs=40)]: Done 2098 out of 4200 | elapsed:  2.7min
+[Parallel(n_jobs=40)]: Done 2512 out of 4200 | elapsed:  3.1min
+[Parallel(n_jobs=40)]: Done 2962 out of 4200 | elapsed:  5.1min
+[Parallel(n_jobs=40)]: Done 3448 out of 4200 | elapsed:  7.5min
+[Parallel(n_jobs=40)]: Done 3970 out of 4200 | elapsed: 10.1min
+[Parallel(n_jobs=40)]: Done 4200 out of 4200 | elapsed: 11.8min finished
+runs 4200 entities 120 | best single recomputed vs stored: max |diff| 0.0097, share within 0.001: 0.997
+GES with replacement: mean VUS 0.367 PR-AUC 0.344 oracle F1 0.579 | detectors above 0.01: 3.2, effective number 2.2
+done

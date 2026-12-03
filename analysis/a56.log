@@ -1,0 +1,17 @@
+== deficit to the best method per source, GA-Ens excluded ==
+  CMA-ES       largest 0.061 | mean 0.012
+  Greedy fwd.  largest 0.094 | mean 0.030
+  Best single  largest 0.157 | mean 0.056
+  Zero-iter.   largest 0.480 | mean 0.072
+  Uniform      largest 0.385 | mean 0.077
+  Random $k$   largest 0.432 | mean 0.084
+== deficit to the best method per source, GA-Ens included ==
+  CMA-ES       largest 0.061 | mean 0.018
+  Greedy fwd.  largest 0.094 | mean 0.036
+  Best single  largest 0.157 | mean 0.062
+  Zero-iter.   largest 0.480 | mean 0.078
+  Uniform      largest 0.385 | mean 0.083
+  Random $k$   largest 0.432 | mean 0.090
+  GA-Ens       largest nan | mean nan
+== CMA-ES minus uniform per source (n=13) ==
+  ahead on 8 of 13 | mean +0.065 [+0.012,+0.133] | Wilcoxon p=0.094

@@ -1,0 +1,151 @@
+{
+  "_note": "Real-label ceiling experiment, following the bias-study finding that injected proxy labels do not transfer to real per-entity performance. Fits each arm on the FIRST HALF of the entity's own real labeled series (chronological split, no injection) and evaluates on the second half -- see experiments/real_label_split.py. Same detector pool and CMA-ES/GA-RF/naive arms as the injected-label bias study, so the two are directly comparable: the gap between this experiment's numbers and the bias study's injected-label numbers is the price of the missing real supervision. Seeds start at 1, not 0 -- pycma silently draws a random seed when given 0. GA-RF drops entities it cannot fit a validation fold for; comparisons must be paired on entities where every arm produced a value, with that n reported explicitly -- see experiments/real_label_report.py. [regenerated after tightening the feasibility threshold to match the codebase's own min_length=256-downsampled convention -- see experiments/scratch/tsb_ad_m_feasibility.py]",
+  "dataset": "TSB-AD-M",
+  "threshold_policy": "composite_f1_train",
+  "threshold_policy_note": "Switched from pot_clean 2026-09-18: chron_train carries real anomalies, contaminating POT/3-sigma tail fits (empirically: 51.8% of one entity's exceedance zone was anomalous at a 1.1% base rate). composite_f1_train searches chron_train's real labels directly instead. n=211 cached CMA-ES runs: mean F1 0.362->0.440, zero-rate 31.8%->13.7%, net +38 rescued vs broken.",
+  "detectors": [
+    "LOF_1",
+    "KNN_1",
+    "CBLOF_1",
+    "IFOREST_1",
+    "RM_1",
+    "RNN_1",
+    "AUTOENCODER_1",
+    "HBOS_1",
+    "LODA_1",
+    "MCD_1"
+  ],
+  "seeds": {
+    "_note": "pycma treats seed 0 as unset. Start at 1.",
+    "values": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ]
+  },
+  "entities": [
+    "138_CATSv2_id_1_Sensor_tr_16568_1st_16668",
+    "139_CATSv2_id_2_Sensor_tr_5592_1st_5692",
+    "140_CATSv2_id_3_Sensor_tr_28307_1st_28407",
+    "141_CATSv2_id_4_Sensor_tr_41727_1st_41827",
+    "142_CATSv2_id_5_Sensor_tr_30704_1st_30804",
+    "143_CATSv2_id_6_Sensor_tr_50000_1st_60232",
+    "018_Daphnet_id_1_HumanActivity_tr_9693_1st_20732",
+    "174_Exathlon_id_1_Facility_tr_10766_1st_12590",
+    "177_Exathlon_id_4_Facility_tr_11665_1st_13484",
+    "183_Exathlon_id_10_Facility_tr_11665_1st_13484",
+    "184_Exathlon_id_11_Facility_tr_11665_1st_13484",
+    "190_Exathlon_id_17_Facility_tr_12538_1st_12638",
+    "195_Exathlon_id_22_Facility_tr_10766_1st_12590",
+    "199_Exathlon_id_26_Facility_tr_12538_1st_12638",
+    "200_Exathlon_id_27_Facility_tr_10766_1st_12590",
+    "173_GECCO_id_1_Sensor_tr_16165_1st_16265",
+    "032_GHL_id_1_Sensor_tr_50000_1st_65001",
+    "033_GHL_id_2_Sensor_tr_50000_1st_51001",
+    "036_GHL_id_5_Sensor_tr_50000_1st_67147",
+    "040_GHL_id_9_Sensor_tr_50000_1st_92001",
+    "047_GHL_id_16_Sensor_tr_50000_1st_77001",
+    "048_GHL_id_17_Sensor_tr_50000_1st_154001",
+    "053_GHL_id_22_Sensor_tr_50000_1st_126448",
+    "054_GHL_id_23_Sensor_tr_50000_1st_135001",
+    "079_LTDB_id_1_Medical_tr_3618_1st_3718",
+    "082_LTDB_id_4_Medical_tr_4456_1st_4556",
+    "083_LTDB_id_5_Medical_tr_15502_1st_15602",
+    "020_MITDB_id_2_Medical_tr_50000_1st_52315",
+    "021_MITDB_id_3_Medical_tr_50000_1st_57595",
+    "022_MITDB_id_4_Medical_tr_50000_1st_54253",
+    "025_MITDB_id_7_Medical_tr_37500_1st_88864",
+    "026_MITDB_id_8_Medical_tr_30495_1st_30595",
+    "029_MITDB_id_11_Medical_tr_50000_1st_518037",
+    "030_MITDB_id_12_Medical_tr_50000_1st_84572",
+    "031_MITDB_id_13_Medical_tr_50000_1st_79433",
+    "115_PSM_id_1_Facility_tr_50000_1st_129872",
+    "057_SMD_id_1_Facility_tr_4529_1st_4629",
+    "060_SMD_id_4_Facility_tr_7176_1st_10609",
+    "062_SMD_id_6_Facility_tr_7180_1st_15131",
+    "066_SMD_id_10_Facility_tr_2634_1st_2734",
+    "069_SMD_id_13_Facility_tr_5925_1st_12760",
+    "072_SMD_id_16_Facility_tr_7119_1st_15849",
+    "073_SMD_id_17_Facility_tr_5926_1st_10620",
+    "074_SMD_id_18_Facility_tr_7174_1st_21230",
+    "085_SVDB_id_2_Medical_tr_50000_1st_54982",
+    "089_SVDB_id_6_Medical_tr_50000_1st_83083",
+    "092_SVDB_id_9_Medical_tr_2674_1st_2774",
+    "094_SVDB_id_11_Medical_tr_20100_1st_23611",
+    "100_SVDB_id_17_Medical_tr_17803_1st_17903",
+    "103_SVDB_id_20_Medical_tr_12167_1st_12267",
+    "107_SVDB_id_24_Medical_tr_32805_1st_32905",
+    "113_SVDB_id_30_Medical_tr_4552_1st_4652",
+    "171_SWaT_id_1_Sensor_tr_3749_1st_9522",
+    "172_SWaT_id_2_Sensor_tr_23700_1st_23800",
+    "wadi-01",
+    "wadi-02",
+    "wadi-03",
+    "wadi-04",
+    "wadi-05",
+    "swat-01",
+    "swat-02",
+    "swat-03",
+    "swat-04",
+    "swat-05",
+    "swat-06",
+    "swat-07",
+    "swat-08"
+  ],
+  "entities_source": "experiments/tsb_ad_m_real_label_entities.json (feasibility + stratified sample, see experiments/scratch/tsb_ad_m_feasibility.py) plus experiments/wadi_swat_real_label_entities.json's wadi-*/swat-* chunk-entities (real iTrust ICS attack data, chunked from the continuous WADI/SWaT attack runs -- dataset inferred from the entity name prefix by build_real_label_grid.py, not this protocol's own 'dataset' field).",
+  "arms": {
+    "_note": "Same arm set as bias_study_protocol.json's CMA-ES linear config and naive-baseline floor (best_single + greedy_forward), minus the injection-mode axis (there is no injection here) -- matching arms is what makes this comparable to the injected-label bias study at all.",
+    "cmaes_linear": {
+      "mode": "dataset",
+      "config": "linear",
+      "fitness": "ap"
+    },
+    "cmaes_linear_capped": {
+      "mode": "dataset",
+      "config": "linear",
+      "fitness": "ap",
+      "max_weight_share": 0.3,
+      "_note": "Same anti-concentration control as bias_study_protocol.json's max_weight_share_cap (0.3), added here to check whether it changes anything on real labels -- paired against cmaes_linear."
+    },
+    "cmaes_linear_100evals": {
+      "mode": "dataset",
+      "config": "linear",
+      "fitness": "ap",
+      "maxiter": 10,
+      "_note": "Budget-matching check: maxiter=10 x default popsize=10 (M=10) = ~100 evals, closer to GA-RF's real (deduplicated) eval count (~98, measured directly) than cmaes_linear's 2000. If this doesn't score meaningfully worse than cmaes_linear, the result isn't just a compute-budget artifact."
+    },
+    "ga_rf": {
+      "mode": "ga_baseline",
+      "meta_model_type": "rf",
+      "fitness_metric": "ap"
+    },
+    "zero_iter_linear": {
+      "mode": "naive_baseline",
+      "baseline_type": "zero_iter_linear",
+      "_note": "No-search control: cmaes_linear's own encoding decoded at its starting point (x0), zero CMA-ES iterations. If the optimised cmaes_linear result doesn't beat this, the search isn't doing the work."
+    },
+    "zero_iter_threshold": {
+      "mode": "naive_baseline",
+      "baseline_type": "zero_iter_threshold",
+      "_note": "Same no-search control for the threshold config (fitness_config_ablation's Config B)."
+    },
+    "best_single": {
+      "mode": "naive_baseline",
+      "baseline_type": "best_single"
+    },
+    "uniform": {
+      "mode": "naive_baseline",
+      "baseline_type": "uniform"
+    },
+    "random_k_subset": {
+      "mode": "naive_baseline",
+      "baseline_type": "random_k_subset"
+    },
+    "greedy_forward": {
+      "mode": "naive_baseline",
+      "baseline_type": "greedy_forward"
+    }
+  }
+}

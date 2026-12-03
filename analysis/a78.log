@@ -1,0 +1,15 @@
+proxy GA runs 140
+
+== injected labels (proxy-label study): 4163 GA-Ens runs, 120 entities ==
+  distinct score values: median 62 (2.3% of points) | share of points at the most frequent value: mean 34.0%, median 19.1%
+  share of (anomalous, normal) pairs tied: mean 23.9%, median 6.7% | runs with more than half of the pairs tied: 19%
+  test PR-AUC: as computed 0.191 | ties broken worst 0.156 | best 0.285 | plain average of the selected detectors 0.365 | mean over the ten detectors 0.342
+  stored VUS-PR 0.257; mean ensemble size 5.0
+  correlation of tied-pair share with PR-AUC: Spearman +0.16
+
+== real labels (real-label study): 240 GA-Ens runs, 48 entities ==
+  distinct score values: median 54 (1.0% of points) | share of points at the most frequent value: mean 54.0%, median 54.2%
+  share of (anomalous, normal) pairs tied: mean 23.3%, median 8.6% | runs with more than half of the pairs tied: 17%
+  test PR-AUC: as computed 0.341 | ties broken worst 0.327 | best 0.433 | plain average of the selected detectors 0.329 | mean over the ten detectors 0.299
+  stored VUS-PR 0.367; mean ensemble size 5.3
+  correlation of tied-pair share with PR-AUC: Spearman -0.58

@@ -1,0 +1,20 @@
+entities 67 | seeds [1, 2, 3, 4, 5] | runs per arm 335
+reproduction of arm A: max |w - stored best_w| 9.56e-01 | max |test PR-AUC - pool| 9.59e-02 | max |VUS-PR - pool| 5.54e-02
+
+== means over entities (seeds averaged per entity) ==
+          train_pr  test_pr    gap    vus  n_used  n_neg     gens
+arm                                                              
+A_thesis     0.596    0.409  0.187  0.423   3.567  0.000  158.039
+B_dense      0.593    0.405  0.189  0.420   3.866  0.000  156.872
+C_raw        0.741    0.376  0.365  0.407   9.913  4.104  159.639
+
+== paired, entity level (other arm minus thesis arm A) ==
+  B_dense  vus      -0.0029 CI[-0.0119,+0.0040] W/L 30/37 p=0.3392
+  B_dense  test_pr  -0.0044 CI[-0.0141,+0.0034] W/L 33/34 p=0.8465
+  B_dense  gap      +0.0013 CI[-0.0067,+0.0107] W/L 31/36 p=0.9751
+  C_raw    vus      -0.0158 CI[-0.0410,+0.0029] W/L 32/35 p=0.4649
+  C_raw    test_pr  -0.0331 CI[-0.0575,-0.0110] W/L 31/36 p=0.1580
+  C_raw    gap      +0.1778 CI[+0.1268,+0.2337] W/L 63/4 p=0.0000
+
+== reproduction detail (computed from a94_decoding_ablation.pkl) ==
+arm A runs 335 | |VUS-PR - pool| < 1e-4: 325 | > 0.01: 1 | mean signed diff VUS-PR -0.0002, test PR-AUC -0.0003 | weights within 1e-2: 332 (float32 telemetry inputs)

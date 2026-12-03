@@ -1,0 +1,7 @@
+runs 335 | entities 67
+seed weight correlation median 1.00 (mean 0.86)
+share of variance along all-ones direction (mean) 0.139
+original   agreement with detector score corr: -0.02 [-0.04,+0.01] | seed reproducibility 0.16
+projected  agreement with detector score corr: -0.01 [-0.03,+0.01] | seed reproducibility 0.19
+median condition number: stored 1.3e+04, recomputed 1.3e+04, projected 1.2e+04
+between-entity similarity of corr_final -0.00

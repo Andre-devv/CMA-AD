@@ -1,0 +1,54 @@
+# Virtual environments and IDE
+.venv
+.venv/
+.idea/
+.vscode/
+.claude/
+notes
+
+# Python cache / build files
+__pycache__/
+*.py[cod]
+*.egg-info/
+*.pkl
+*.log
+
+# Outputs / results
+myresults/
+results/
+telemetry/
+trained_models/
+.score_cache/
+
+# Local portable toolchain (node/python, not committed)
+.tools/
+.wheel_cache/
+.npmrc
+# Generated run/pool data (keep the directories, not their contents)
+experiments/runs/*
+!experiments/runs/.gitkeep
+experiments/pools/*
+!experiments/pools/.gitkeep
+experiments/saved_configs/*
+!experiments/saved_configs/.gitkeep
+
+# lab-web (also has its own nested .gitignore)
+lab-web/node_modules/
+lab-web/.next/
+lab-web/*.tsbuildinfo
+lab-web/next-env.d.ts
+
+# OS / Jupyter junk
+.DS_Store
+.ipynb_checkpoints/
+
+release-to-github.sh
+
+# Local data (symlink or folder with the datasets, see README)
+/data
+analysis/figures/
+analysis/memprobe/
+# Analysis logs are the record behind every thesis number; keep them.
+!analysis/*.log
+!analysis/provenance/*.log
+analysis/*.jsonl
